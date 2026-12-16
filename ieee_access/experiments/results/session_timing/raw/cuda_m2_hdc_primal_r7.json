@@ -1,0 +1,126 @@
+{
+  "task": "m2",
+  "method": "hdc_primal",
+  "device": "cuda",
+  "repetition": 7,
+  "configuration": {
+    "source": "state",
+    "dimension": 2048,
+    "scale": 1.0,
+    "lam": 1000.0
+  },
+  "benchmark_source_sha256": "45c9a876b3a7c47cbe04cef94674f6e2bea4cf66b193f8b4c11892271368d7c9",
+  "solver_source_sha256": "ebf0b68c4d6c02998b72a8fc7503d4afb7e0fbf28cd08a346726ddda3b20d1be",
+  "selection_file_sha256": "7d40a483bbad5a7f772b46fe2ab5b531c20028a22f70dd34f49ca531493c28f3",
+  "prefix_manifest_sha256": "388efa7c3b4456a1edf6830ca3904d301ef874c736b17281e23571e9598dce67",
+  "implementation_sha256": {
+    "engine.py": "4c87437e6c2b91d030064f466e5713d82b2b571f4906fc3e7317c92eac2c6ae9",
+    "run.py": "2b0910864355e37d1e41551d20f086934a4f972899f6bc4595a13e44fbfbbcac",
+    "model.py": "ab88ac37b410bea1a1113524995a971d36b973293de7d5f89881ea7d7cee3e9b",
+    "data.py": "89297f58c577f6649915dab21ff8e20cdb73f28ce3dfe6ee9cf60c819370ba9c"
+  },
+  "checkpoint_sha256": "ed7de3ea05da21f43ec0e7e314afbefaa68c2f1f879c09f3c52455c4be07a34c",
+  "prefix_cache_sha256": "ef1439bd61dd59ebb432132eed965508a5ee6775d2207dbe80154f323e38c6fa",
+  "software_versions": {
+    "python": "3.10.20",
+    "numpy": "2.2.6",
+    "torch": "2.5.1+cu124",
+    "cuda_runtime": "12.4"
+  },
+  "timing_source_sha256": "79c331e19bef17f16014b68eae4658c1846e75d9883463ad2952a85d0bc0ac87",
+  "seed": 101,
+  "threads": 4,
+  "order": [
+    3,
+    0,
+    1,
+    2
+  ],
+  "startup_first_forward_s": 0.35382364015094936,
+  "startup_gradient_s": 1.9198726490139961,
+  "startup_solver_s": 0.13726028916426003,
+  "rows": [
+    {
+      "name": "20201124",
+      "prefix_bins": 2282,
+      "labeled_bins": 2282,
+      "session_index": 3,
+      "position": 0,
+      "seconds": 0.38792602298781276,
+      "process_rss_base_bytes": 1213194240,
+      "process_rss_peak_bytes": 1245327360,
+      "process_rss_increment_bytes": 32133120,
+      "cuda_baseline_allocated_bytes": 20912640,
+      "cuda_peak_allocated_bytes": 532227072,
+      "cuda_increment_allocated_bytes": 511314432,
+      "cuda_peak_reserved_bytes": 759169024
+    },
+    {
+      "name": "20201030",
+      "prefix_bins": 2638,
+      "labeled_bins": 2638,
+      "session_index": 0,
+      "position": 1,
+      "seconds": 0.3347007629927248,
+      "process_rss_base_bytes": 1246674944,
+      "process_rss_peak_bytes": 1251897344,
+      "process_rss_increment_bytes": 5222400,
+      "cuda_baseline_allocated_bytes": 20912640,
+      "cuda_peak_allocated_bytes": 545317376,
+      "cuda_increment_allocated_bytes": 524404736,
+      "cuda_peak_reserved_bytes": 803209216
+    },
+    {
+      "name": "20201118",
+      "prefix_bins": 1258,
+      "labeled_bins": 1258,
+      "session_index": 1,
+      "position": 2,
+      "seconds": 0.20114946784451604,
+      "process_rss_base_bytes": 1246089216,
+      "process_rss_peak_bytes": 1250885632,
+      "process_rss_increment_bytes": 4796416,
+      "cuda_baseline_allocated_bytes": 20912640,
+      "cuda_peak_allocated_bytes": 495693824,
+      "cuda_increment_allocated_bytes": 474781184,
+      "cuda_peak_reserved_bytes": 614465536
+    },
+    {
+      "name": "20201119",
+      "prefix_bins": 1522,
+      "labeled_bins": 1522,
+      "session_index": 2,
+      "position": 3,
+      "seconds": 0.2521723438985646,
+      "process_rss_base_bytes": 1250893824,
+      "process_rss_peak_bytes": 1250893824,
+      "process_rss_increment_bytes": 0,
+      "cuda_baseline_allocated_bytes": 20912640,
+      "cuda_peak_allocated_bytes": 505977856,
+      "cuda_increment_allocated_bytes": 485065216,
+      "cuda_peak_reserved_bytes": 658505728
+    }
+  ],
+  "platform": "Linux-7.0.0-28-generic-x86_64-with-glibc2.39",
+  "measurement_environment": {
+    "cpu_model": "Intel(R) Core(TM) i9-14900HX",
+    "cpu_affinity": [
+      0,
+      2,
+      4,
+      6
+    ]
+  },
+  "system_load_start": [
+    9.65380859375,
+    9.19970703125,
+    8.63720703125
+  ],
+  "system_load_end": [
+    9.28076171875,
+    9.1298828125,
+    8.6171875
+  ],
+  "gpu": "NVIDIA GeForce RTX 4080 Laptop GPU",
+  "protocol": "fresh process; pretrained model; normalized prefixes prepared before timing; start-up pass on random arrays before the first timed session: two AdamW training steps on a model copy with a 256-bin batch (startup_gradient_s, of which startup_first_forward_s is the first forward pass), then FHRR encode, float64 Gram product, Cholesky factorization and solve of order 2048 (startup_solver_s); session order starts at repetition mod sessions and wraps; isolated session update; empty feature cache; prefix only; method initialization, forward pass and update timed; no evaluation suffix; data loading and normalization excluded equally for all methods"
+}

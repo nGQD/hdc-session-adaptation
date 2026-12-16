@@ -1,0 +1,35 @@
+{
+ "task": "m1",
+ "method": "closed_linear",
+ "seed": 127,
+ "dose": [
+  0.125,
+  0.25,
+  0.5
+ ],
+ "acc_held_out": [
+  0.5750090281168619,
+  0.5944296518961588,
+  0.6125418146451315
+ ],
+ "acc": [
+  0.6972529377256121,
+  0.7055760622024536,
+  0.713338417666299
+ ],
+ "source_result": "ieee_access/experiments/results/revised_study/dose/m1/closed_linear_s127.json",
+ "source_sha256": "9297433afb5555fbb71ffca1aaf55a7abd674b40a9d269f3cefc78875df6c895",
+ "design": "duration",
+ "variant": "full",
+ "config": {
+  "kind": "linear",
+  "lam": 30.0
+ },
+ "checkpoint_sha256": "d9770bde477c26f77582d5a7be3ff40819ed5bbbb8662851a6bcca15b96a3900",
+ "main_summary": {
+  "source": "ieee_access/experiments/results/revised_study/stream/m1/full/closed_linear_s127.json",
+  "sha256": "be50d73ddebeb3cb3b8dfa65a39c332dfebc5d534353d807be20c82366f8ef76",
+  "max_abs_difference": 0.0,
+  "tolerance": 1e-06
+ }
+}

@@ -1,0 +1,5430 @@
+[
+  {
+    "device": "cpu",
+    "task": "h1",
+    "method": "closed_linear",
+    "repetitions": 14,
+    "complete_rotation": true,
+    "sessions": [
+      {
+        "session": "S6",
+        "first_runs": 2,
+        "recurring_runs": 12,
+        "first_s": 0.26332623057533056,
+        "recurring_s": 0.4349908420117572,
+        "max_peak_bytes": 621707264,
+        "max_increment_bytes": 41082880
+      },
+      {
+        "session": "S7",
+        "first_runs": 2,
+        "recurring_runs": 12,
+        "first_s": 1.031807987485081,
+        "recurring_s": 0.3158018779940903,
+        "max_peak_bytes": 621780992,
+        "max_increment_bytes": 41361408
+      },
+      {
+        "session": "S8",
+        "first_runs": 2,
+        "recurring_runs": 12,
+        "first_s": 0.2401636284776032,
+        "recurring_s": 0.26064160792157054,
+        "max_peak_bytes": 621780992,
+        "max_increment_bytes": 40841216
+      },
+      {
+        "session": "S9",
+        "first_runs": 2,
+        "recurring_runs": 12,
+        "first_s": 0.3386196595383808,
+        "recurring_s": 0.2630683135939762,
+        "max_peak_bytes": 621834240,
+        "max_increment_bytes": 40951808
+      },
+      {
+        "session": "S10",
+        "first_runs": 2,
+        "recurring_runs": 12,
+        "first_s": 0.3197008294519037,
+        "recurring_s": 0.35248765686992556,
+        "max_peak_bytes": 621776896,
+        "max_increment_bytes": 40964096
+      },
+      {
+        "session": "S11",
+        "first_runs": 2,
+        "recurring_runs": 12,
+        "first_s": 0.2604692835593596,
+        "recurring_s": 0.24804077402222902,
+        "max_peak_bytes": 621694976,
+        "max_increment_bytes": 41365504
+      },
+      {
+        "session": "S12",
+        "first_runs": 2,
+        "recurring_runs": 12,
+        "first_s": 0.26330082095228136,
+        "recurring_s": 0.2947299500228837,
+        "max_peak_bytes": 621649920,
+        "max_increment_bytes": 42967040
+      }
+    ],
+    "threads": 4,
+    "configuration": {
+      "lam": 300.0
+    },
+    "benchmark_source_sha256": "45c9a876b3a7c47cbe04cef94674f6e2bea4cf66b193f8b4c11892271368d7c9",
+    "solver_source_sha256": "ebf0b68c4d6c02998b72a8fc7503d4afb7e0fbf28cd08a346726ddda3b20d1be",
+    "selection_file_sha256": "0fb81ac4430b7f1a78727248bb295e51f3a9ef38b8ff08ac47b5270e181cf2c0",
+    "prefix_manifest_sha256": "a19f4647a53a08d6fd2b2542f533c969e2ec4d6e82e16cb24adf675b30902552",
+    "implementation_sha256": {
+      "engine.py": "4c87437e6c2b91d030064f466e5713d82b2b571f4906fc3e7317c92eac2c6ae9",
+      "run.py": "2b0910864355e37d1e41551d20f086934a4f972899f6bc4595a13e44fbfbbcac",
+      "model.py": "ab88ac37b410bea1a1113524995a971d36b973293de7d5f89881ea7d7cee3e9b",
+      "data.py": "89297f58c577f6649915dab21ff8e20cdb73f28ce3dfe6ee9cf60c819370ba9c"
+    },
+    "checkpoint_sha256": "b3dcbccd8f7d1ecadf3ebb09b6218f1ddbaa799e1ac7f0a9cfb90df3162bca39",
+    "prefix_cache_sha256": "109ce76054342b1f00a9709a9ac213c30942da05cffbe9f74dd7392c91ab6bfb",
+    "software_versions": {
+      "python": "3.10.20",
+      "numpy": "2.2.6",
+      "torch": "2.5.1+cu124",
+      "cuda_runtime": "12.4"
+    },
+    "timing_source_sha256": "79c331e19bef17f16014b68eae4658c1846e75d9883463ad2952a85d0bc0ac87",
+    "measurement_environment": {
+      "cpu_model": "Intel(R) Core(TM) i9-14900HX",
+      "cpu_affinity": [
+        0,
+        2,
+        4,
+        6
+      ]
+    },
+    "system_load_by_repetition": [
+      {
+        "repetition": 0,
+        "start": [
+          11.16943359375,
+          9.49462890625,
+          8.83203125
+        ],
+        "end": [
+          11.63671875,
+          9.61962890625,
+          8.8759765625
+        ]
+      },
+      {
+        "repetition": 1,
+        "start": [
+          13.119140625,
+          10.53076171875,
+          9.25634765625
+        ],
+        "end": [
+          12.80615234375,
+          10.54638671875,
+          9.275390625
+        ]
+      },
+      {
+        "repetition": 2,
+        "start": [
+          9.99560546875,
+          10.2822265625,
+          9.3505859375
+        ],
+        "end": [
+          9.59521484375,
+          10.1943359375,
+          9.3271484375
+        ]
+      },
+      {
+        "repetition": 3,
+        "start": [
+          11.1708984375,
+          10.38818359375,
+          9.46826171875
+        ],
+        "end": [
+          10.99658203125,
+          10.36474609375,
+          9.46533203125
+        ]
+      },
+      {
+        "repetition": 4,
+        "start": [
+          10.2509765625,
+          10.28564453125,
+          9.51708984375
+        ],
+        "end": [
+          10.150390625,
+          10.26416015625,
+          9.51416015625
+        ]
+      },
+      {
+        "repetition": 5,
+        "start": [
+          11.1845703125,
+          10.6533203125,
+          9.7646484375
+        ],
+        "end": [
+          10.466796875,
+          10.51611328125,
+          9.72900390625
+        ]
+      },
+      {
+        "repetition": 6,
+        "start": [
+          9.353515625,
+          10.056640625,
+          9.630859375
+        ],
+        "end": [
+          9.40576171875,
+          10.0556640625,
+          9.63330078125
+        ]
+      },
+      {
+        "repetition": 7,
+        "start": [
+          10.5302734375,
+          10.23681640625,
+          9.71728515625
+        ],
+        "end": [
+          10.27587890625,
+          10.19482421875,
+          9.70947265625
+        ]
+      },
+      {
+        "repetition": 8,
+        "start": [
+          10.8349609375,
+          10.48388671875,
+          9.86865234375
+        ],
+        "end": [
+          10.4599609375,
+          10.41796875,
+          9.85400390625
+        ]
+      },
+      {
+        "repetition": 9,
+        "start": [
+          10.1005859375,
+          10.3349609375,
+          9.84130859375
+        ],
+        "end": [
+          9.93212890625,
+          10.2958984375,
+          9.8310546875
+        ]
+      },
+      {
+        "repetition": 10,
+        "start": [
+          9.435546875,
+          10.14892578125,
+          9.7919921875
+        ],
+        "end": [
+          10.15673828125,
+          10.27685546875,
+          9.837890625
+        ]
+      },
+      {
+        "repetition": 11,
+        "start": [
+          11.38720703125,
+          10.6376953125,
+          9.99658203125
+        ],
+        "end": [
+          11.35595703125,
+          10.64404296875,
+          10.00244140625
+        ]
+      },
+      {
+        "repetition": 12,
+        "start": [
+          11.4892578125,
+          10.71728515625,
+          10.03955078125
+        ],
+        "end": [
+          11.18603515625,
+          10.6767578125,
+          10.033203125
+        ]
+      },
+      {
+        "repetition": 13,
+        "start": [
+          10.77880859375,
+          10.61669921875,
+          10.02685546875
+        ],
+        "end": [
+          11.59765625,
+          10.78955078125,
+          10.0859375
+        ]
+      }
+    ],
+    "raw_records_sha256": {
+      "cpu_h1_closed_linear_r0.json": "7fee84bfd0abcb288d3df47d855a0039821cdf50cc74449c49a0e89f5fcdf3a8",
+      "cpu_h1_closed_linear_r1.json": "cbb6156e71af80de0838295818c231aa7073c49bf797c811d2ef0f3c6f73b044",
+      "cpu_h1_closed_linear_r2.json": "6128e861f9695a082ad43e9b30ab9b146fb3a3e7e3eef4cab196ff28391c0c23",
+      "cpu_h1_closed_linear_r3.json": "f876d443b1d7ff779cb6b16edfb22ceed972f8b85065d99425792b112edc7c31",
+      "cpu_h1_closed_linear_r4.json": "61be0a786e2b9de5792bcfed8b5bac4fe160de310e7dd85e3c03bb15f915aeb3",
+      "cpu_h1_closed_linear_r5.json": "ac97cba3ee8eeb98065dafe052410e2b065a0914c7269211b8313a08a22c7e24",
+      "cpu_h1_closed_linear_r6.json": "d5235928f823b21042734908ff09222aa08076f7d25063044b2cf2cb98a575a6",
+      "cpu_h1_closed_linear_r7.json": "31a629943fd3ace643c885c0b17d6c15e502ccc06bc96af883bcefaf916485cb",
+      "cpu_h1_closed_linear_r8.json": "9c8e7d784e78055c36259f88595073b8cbe24263f18c2b01405d15f6d8f53963",
+      "cpu_h1_closed_linear_r9.json": "06cf9819f67097cf4ede58b9edef3b5495ee005f4cc4b4f889f603ee636ac698",
+      "cpu_h1_closed_linear_r10.json": "130fa940e9e6b1daddb2797d0be08b2f8086b5ee8cc64800b98545861f86880f",
+      "cpu_h1_closed_linear_r11.json": "1f186399e3421bf623183844e1dfef0212a061ef5a4b9c1710eb0288f58372e7",
+      "cpu_h1_closed_linear_r12.json": "6fbeeb9d8738bf121fbccd9d3d78a2d49988bea0c6c09307826addf17792ea5a",
+      "cpu_h1_closed_linear_r13.json": "3fce93b8ba3611bf7d8f2f8c250ab5193e4727ae3086430072c72512e1392661"
+    },
+    "first_s": 0.3881983485771343,
+    "recurring_s": 0.3099658603480618,
+    "startup_first_forward_s": 0.2908887679222971,
+    "startup_gradient_s": 2.311861868016422,
+    "startup_solver_s": 0.4049710873514414,
+    "max_peak_bytes": 621834240,
+    "max_increment_bytes": 42967040
+  },
+  {
+    "device": "cpu",
+    "task": "h1",
+    "method": "hdc",
+    "repetitions": 14,
+    "complete_rotation": true,
+    "sessions": [
+      {
+        "session": "S6",
+        "first_runs": 2,
+        "recurring_runs": 12,
+        "first_s": 1.2872335964348167,
+        "recurring_s": 1.1670338400872424,
+        "max_peak_bytes": 839712768,
+        "max_increment_bytes": 246206464
+      },
+      {
+        "session": "S7",
+        "first_runs": 2,
+        "recurring_runs": 12,
+        "first_s": 1.8311143630417064,
+        "recurring_s": 1.3976364351110533,
+        "max_peak_bytes": 884781056,
+        "max_increment_bytes": 296951808
+      },
+      {
+        "session": "S8",
+        "first_runs": 2,
+        "recurring_runs": 12,
+        "first_s": 1.4473763044225052,
+        "recurring_s": 1.7115784995257854,
+        "max_peak_bytes": 843309056,
+        "max_increment_bytes": 250781696
+      },
+      {
+        "session": "S9",
+        "first_runs": 2,
+        "recurring_runs": 12,
+        "first_s": 1.4414939029375091,
+        "recurring_s": 1.3693512451136485,
+        "max_peak_bytes": 870596608,
+        "max_increment_bytes": 286687232
+      },
+      {
+        "session": "S10",
+        "first_runs": 2,
+        "recurring_runs": 12,
+        "first_s": 1.3755193625111133,
+        "recurring_s": 1.2184881335124373,
+        "max_peak_bytes": 829456384,
+        "max_increment_bytes": 236355584
+      },
+      {
+        "session": "S11",
+        "first_runs": 2,
+        "recurring_runs": 12,
+        "first_s": 1.9611870205262676,
+        "recurring_s": 1.3301843894878402,
+        "max_peak_bytes": 842326016,
+        "max_increment_bytes": 254799872
+      },
+      {
+        "session": "S12",
+        "first_runs": 2,
+        "recurring_runs": 12,
+        "first_s": 1.5852176899788901,
+        "recurring_s": 1.6599468640051782,
+        "max_peak_bytes": 905699328,
+        "max_increment_bytes": 318816256
+      }
+    ],
+    "threads": 4,
+    "configuration": {
+      "source": "state",
+      "dimension": 2048,
+      "scale": 1.0,
+      "lam": 3000.0
+    },
+    "benchmark_source_sha256": "45c9a876b3a7c47cbe04cef94674f6e2bea4cf66b193f8b4c11892271368d7c9",
+    "solver_source_sha256": "ebf0b68c4d6c02998b72a8fc7503d4afb7e0fbf28cd08a346726ddda3b20d1be",
+    "selection_file_sha256": "0fb81ac4430b7f1a78727248bb295e51f3a9ef38b8ff08ac47b5270e181cf2c0",
+    "prefix_manifest_sha256": "a19f4647a53a08d6fd2b2542f533c969e2ec4d6e82e16cb24adf675b30902552",
+    "implementation_sha256": {
+      "engine.py": "4c87437e6c2b91d030064f466e5713d82b2b571f4906fc3e7317c92eac2c6ae9",
+      "run.py": "2b0910864355e37d1e41551d20f086934a4f972899f6bc4595a13e44fbfbbcac",
+      "model.py": "ab88ac37b410bea1a1113524995a971d36b973293de7d5f89881ea7d7cee3e9b",
+      "data.py": "89297f58c577f6649915dab21ff8e20cdb73f28ce3dfe6ee9cf60c819370ba9c"
+    },
+    "checkpoint_sha256": "b3dcbccd8f7d1ecadf3ebb09b6218f1ddbaa799e1ac7f0a9cfb90df3162bca39",
+    "prefix_cache_sha256": "109ce76054342b1f00a9709a9ac213c30942da05cffbe9f74dd7392c91ab6bfb",
+    "software_versions": {
+      "python": "3.10.20",
+      "numpy": "2.2.6",
+      "torch": "2.5.1+cu124",
+      "cuda_runtime": "12.4"
+    },
+    "timing_source_sha256": "79c331e19bef17f16014b68eae4658c1846e75d9883463ad2952a85d0bc0ac87",
+    "measurement_environment": {
+      "cpu_model": "Intel(R) Core(TM) i9-14900HX",
+      "cpu_affinity": [
+        0,
+        2,
+        4,
+        6
+      ]
+    },
+    "system_load_by_repetition": [
+      {
+        "repetition": 0,
+        "start": [
+          9.8701171875,
+          9.12060546875,
+          8.69775390625
+        ],
+        "end": [
+          11.880859375,
+          9.6044921875,
+          8.86376953125
+        ]
+      },
+      {
+        "repetition": 1,
+        "start": [
+          12.0908203125,
+          10.541015625,
+          9.30078125
+        ],
+        "end": [
+          11.10986328125,
+          10.39990234375,
+          9.27392578125
+        ]
+      },
+      {
+        "repetition": 2,
+        "start": [
+          10.6953125,
+          10.423828125,
+          9.375
+        ],
+        "end": [
+          10.34375,
+          10.35498046875,
+          9.369140625
+        ]
+      },
+      {
+        "repetition": 3,
+        "start": [
+          9.984375,
+          10.13525390625,
+          9.36865234375
+        ],
+        "end": [
+          10.83740234375,
+          10.31005859375,
+          9.43798828125
+        ]
+      },
+      {
+        "repetition": 4,
+        "start": [
+          10.19091796875,
+          10.263671875,
+          9.5302734375
+        ],
+        "end": [
+          10.46630859375,
+          10.3173828125,
+          9.5595703125
+        ]
+      },
+      {
+        "repetition": 5,
+        "start": [
+          11.03125,
+          10.5791015625,
+          9.72119140625
+        ],
+        "end": [
+          11.1845703125,
+          10.6533203125,
+          9.7646484375
+        ]
+      },
+      {
+        "repetition": 6,
+        "start": [
+          8.9443359375,
+          10.02734375,
+          9.61181640625
+        ],
+        "end": [
+          9.73291015625,
+          10.14208984375,
+          9.65625
+        ]
+      },
+      {
+        "repetition": 7,
+        "start": [
+          11.12060546875,
+          10.38232421875,
+          9.7783203125
+        ],
+        "end": [
+          11.96337890625,
+          10.619140625,
+          9.86962890625
+        ]
+      },
+      {
+        "repetition": 8,
+        "start": [
+          10.376953125,
+          10.38720703125,
+          9.82861328125
+        ],
+        "end": [
+          10.8349609375,
+          10.48388671875,
+          9.86865234375
+        ]
+      },
+      {
+        "repetition": 9,
+        "start": [
+          10.1826171875,
+          10.36083984375,
+          9.83837890625
+        ],
+        "end": [
+          10.19677734375,
+          10.35791015625,
+          9.84619140625
+        ]
+      },
+      {
+        "repetition": 10,
+        "start": [
+          10.02978515625,
+          10.24609375,
+          9.8349609375
+        ],
+        "end": [
+          10.76220703125,
+          10.39794921875,
+          9.8916015625
+        ]
+      },
+      {
+        "repetition": 11,
+        "start": [
+          11.39501953125,
+          10.5791015625,
+          9.96337890625
+        ],
+        "end": [
+          11.8564453125,
+          10.71630859375,
+          10.0185546875
+        ]
+      },
+      {
+        "repetition": 12,
+        "start": [
+          11.3271484375,
+          10.650390625,
+          10.0078125
+        ],
+        "end": [
+          11.4892578125,
+          10.71728515625,
+          10.03955078125
+        ]
+      },
+      {
+        "repetition": 13,
+        "start": [
+          11.89453125,
+          10.90283203125,
+          10.13818359375
+        ],
+        "end": [
+          11.65966796875,
+          10.89306640625,
+          10.14697265625
+        ]
+      }
+    ],
+    "raw_records_sha256": {
+      "cpu_h1_hdc_r0.json": "90c46d98b5628acfd5677cee2dea512909d5e41570bda695cc404667278fd164",
+      "cpu_h1_hdc_r1.json": "013528f7396fd7ed7f33eac5eccdd3c011df78920dcad15cf21124c3cc2ab7fe",
+      "cpu_h1_hdc_r2.json": "86ff2ae6cd6437f644de96a8fe20d4a2c461b57920a1b477225132cbd78cb637",
+      "cpu_h1_hdc_r3.json": "f95d3551c9bb81a43a8329681ac25b0f70a1e8ca06c0ca3a3625cfb23a57381f",
+      "cpu_h1_hdc_r4.json": "8b9b07ab3b68d36492e958ab8e8172a38bc4652fce3c460d14b05fff0c94396b",
+      "cpu_h1_hdc_r5.json": "da255a3e849d68e9a84ffaec5752820a77a73db41d0f4b1a01bdea09e7526f2f",
+      "cpu_h1_hdc_r6.json": "6003dabc9fbf9551a18a57af1ea9a67f2e3750275f6f9545f53c21739f4e29ac",
+      "cpu_h1_hdc_r7.json": "068383817f858dd3ab1655d2652ef7efe7fe5726b6366a5b6bd6759c344c426b",
+      "cpu_h1_hdc_r8.json": "3bf3ff1a33523a96c0ab0eed6b5add27cec226701e22a3b792ee2a7c64cb72f1",
+      "cpu_h1_hdc_r9.json": "d16dbff90746f9bb2a2730c55c1ccc552d3f105ccd3a3364049ca0a5b77739ab",
+      "cpu_h1_hdc_r10.json": "229f96a8fbdc16daaae5dfff0101ae5ed1641be2607f23a04fd0712deb733f5a",
+      "cpu_h1_hdc_r11.json": "42cb0f5910aa7b95c8dba0709b4def2d3d5ce5416e899099112252a447dbf2a5",
+      "cpu_h1_hdc_r12.json": "38f54b7872919cf208e359bd5d3a51dfd22a6013c24239d998dbbd62c89442b6",
+      "cpu_h1_hdc_r13.json": "b69be8f99c4f154691eca76dab8a394ad0ab6007d4c26c3995e0283c3d3c06d9"
+    },
+    "first_s": 1.561306034264687,
+    "recurring_s": 1.4077456295490265,
+    "startup_first_forward_s": 0.877126338542439,
+    "startup_gradient_s": 2.772045992896892,
+    "startup_solver_s": 0.40650360647123307,
+    "max_peak_bytes": 905699328,
+    "max_increment_bytes": 318816256
+  },
+  {
+    "device": "cpu",
+    "task": "h1",
+    "method": "readout_tag",
+    "repetitions": 14,
+    "complete_rotation": true,
+    "sessions": [
+      {
+        "session": "S6",
+        "first_runs": 2,
+        "recurring_runs": 12,
+        "first_s": 1.1836695011006668,
+        "recurring_s": 0.9209062926238403,
+        "max_peak_bytes": 631144448,
+        "max_increment_bytes": 52011008
+      },
+      {
+        "session": "S7",
+        "first_runs": 2,
+        "recurring_runs": 12,
+        "first_s": 1.1312560014193878,
+        "recurring_s": 0.8472197249066085,
+        "max_peak_bytes": 635961344,
+        "max_increment_bytes": 53374976
+      },
+      {
+        "session": "S8",
+        "first_runs": 2,
+        "recurring_runs": 12,
+        "first_s": 1.144539178465493,
+        "recurring_s": 0.7411411654902622,
+        "max_peak_bytes": 629899264,
+        "max_increment_bytes": 52219904
+      },
+      {
+        "session": "S9",
+        "first_runs": 2,
+        "recurring_runs": 12,
+        "first_s": 0.6331389484694228,
+        "recurring_s": 0.8608667779481038,
+        "max_peak_bytes": 629469184,
+        "max_increment_bytes": 50831360
+      },
+      {
+        "session": "S10",
+        "first_runs": 2,
+        "recurring_runs": 12,
+        "first_s": 0.6641446530120447,
+        "recurring_s": 0.7329451099503785,
+        "max_peak_bytes": 629272576,
+        "max_increment_bytes": 49905664
+      },
+      {
+        "session": "S11",
+        "first_runs": 2,
+        "recurring_runs": 12,
+        "first_s": 0.9522708645090461,
+        "recurring_s": 0.7361460954416543,
+        "max_peak_bytes": 631533568,
+        "max_increment_bytes": 50487296
+      },
+      {
+        "session": "S12",
+        "first_runs": 2,
+        "recurring_runs": 12,
+        "first_s": 0.6996701685711741,
+        "recurring_s": 0.8500178623944521,
+        "max_peak_bytes": 634134528,
+        "max_increment_bytes": 56143872
+      }
+    ],
+    "threads": 4,
+    "configuration": {
+      "lr": 0.001,
+      "epochs": 20
+    },
+    "benchmark_source_sha256": "45c9a876b3a7c47cbe04cef94674f6e2bea4cf66b193f8b4c11892271368d7c9",
+    "solver_source_sha256": "ebf0b68c4d6c02998b72a8fc7503d4afb7e0fbf28cd08a346726ddda3b20d1be",
+    "selection_file_sha256": "0fb81ac4430b7f1a78727248bb295e51f3a9ef38b8ff08ac47b5270e181cf2c0",
+    "prefix_manifest_sha256": "a19f4647a53a08d6fd2b2542f533c969e2ec4d6e82e16cb24adf675b30902552",
+    "implementation_sha256": {
+      "engine.py": "4c87437e6c2b91d030064f466e5713d82b2b571f4906fc3e7317c92eac2c6ae9",
+      "run.py": "2b0910864355e37d1e41551d20f086934a4f972899f6bc4595a13e44fbfbbcac",
+      "model.py": "ab88ac37b410bea1a1113524995a971d36b973293de7d5f89881ea7d7cee3e9b",
+      "data.py": "89297f58c577f6649915dab21ff8e20cdb73f28ce3dfe6ee9cf60c819370ba9c"
+    },
+    "checkpoint_sha256": "b3dcbccd8f7d1ecadf3ebb09b6218f1ddbaa799e1ac7f0a9cfb90df3162bca39",
+    "prefix_cache_sha256": "109ce76054342b1f00a9709a9ac213c30942da05cffbe9f74dd7392c91ab6bfb",
+    "software_versions": {
+      "python": "3.10.20",
+      "numpy": "2.2.6",
+      "torch": "2.5.1+cu124",
+      "cuda_runtime": "12.4"
+    },
+    "timing_source_sha256": "79c331e19bef17f16014b68eae4658c1846e75d9883463ad2952a85d0bc0ac87",
+    "measurement_environment": {
+      "cpu_model": "Intel(R) Core(TM) i9-14900HX",
+      "cpu_affinity": [
+        0,
+        2,
+        4,
+        6
+      ]
+    },
+    "system_load_by_repetition": [
+      {
+        "repetition": 0,
+        "start": [
+          10.86474609375,
+          9.49267578125,
+          8.8388671875
+        ],
+        "end": [
+          11.67138671875,
+          9.732421875,
+          8.927734375
+        ]
+      },
+      {
+        "repetition": 1,
+        "start": [
+          12.6611328125,
+          10.55419921875,
+          9.28466796875
+        ],
+        "end": [
+          12.447265625,
+          10.583984375,
+          9.30810546875
+        ]
+      },
+      {
+        "repetition": 2,
+        "start": [
+          10.7060546875,
+          10.41162109375,
+          9.35400390625
+        ],
+        "end": [
+          11.01708984375,
+          10.48193359375,
+          9.38818359375
+        ]
+      },
+      {
+        "repetition": 3,
+        "start": [
+          10.51611328125,
+          10.275390625,
+          9.44091796875
+        ],
+        "end": [
+          11.2314453125,
+          10.4326171875,
+          9.50146484375
+        ]
+      },
+      {
+        "repetition": 4,
+        "start": [
+          9.89794921875,
+          10.2099609375,
+          9.50048828125
+        ],
+        "end": [
+          10.3818359375,
+          10.30224609375,
+          9.53857421875
+        ]
+      },
+      {
+        "repetition": 5,
+        "start": [
+          11.28515625,
+          10.59423828125,
+          9.71142578125
+        ],
+        "end": [
+          11.03125,
+          10.5791015625,
+          9.72119140625
+        ]
+      },
+      {
+        "repetition": 6,
+        "start": [
+          9.45361328125,
+          10.0546875,
+          9.6357421875
+        ],
+        "end": [
+          9.8642578125,
+          10.11962890625,
+          9.66162109375
+        ]
+      },
+      {
+        "repetition": 7,
+        "start": [
+          10.27587890625,
+          10.19482421875,
+          9.70947265625
+        ],
+        "end": [
+          11.12060546875,
+          10.38232421875,
+          9.7783203125
+        ]
+      },
+      {
+        "repetition": 8,
+        "start": [
+          10.65771484375,
+          10.42724609375,
+          9.83203125
+        ],
+        "end": [
+          10.75830078125,
+          10.46142578125,
+          9.849609375
+        ]
+      },
+      {
+        "repetition": 9,
+        "start": [
+          9.537109375,
+          10.20751953125,
+          9.8046875
+        ],
+        "end": [
+          9.4736328125,
+          10.16845703125,
+          9.79638671875
+        ]
+      },
+      {
+        "repetition": 10,
+        "start": [
+          10.15673828125,
+          10.27685546875,
+          9.837890625
+        ],
+        "end": [
+          10.20654296875,
+          10.2841796875,
+          9.84521484375
+        ]
+      },
+      {
+        "repetition": 11,
+        "start": [
+          11.421875,
+          10.541015625,
+          9.94091796875
+        ],
+        "end": [
+          11.603515625,
+          10.60595703125,
+          9.96875
+        ]
+      },
+      {
+        "repetition": 12,
+        "start": [
+          10.8505859375,
+          10.615234375,
+          10.0166015625
+        ],
+        "end": [
+          11.10791015625,
+          10.67822265625,
+          10.04345703125
+        ]
+      },
+      {
+        "repetition": 13,
+        "start": [
+          11.38916015625,
+          10.759765625,
+          10.080078125
+        ],
+        "end": [
+          11.6240234375,
+          10.83349609375,
+          10.11181640625
+        ]
+      }
+    ],
+    "raw_records_sha256": {
+      "cpu_h1_readout_tag_r0.json": "05be040835a96a69c1ced98ab109cd1b0432738ae60570095b9d7fc8776d90ab",
+      "cpu_h1_readout_tag_r1.json": "dc8c58db051f9f433abd2d7e5666d5f3b973d1c89edbf19f6a3710476354ba89",
+      "cpu_h1_readout_tag_r2.json": "87b044089f42da2759c44b05c49689c2d0c679e7866a3eab88c929c666f22d4c",
+      "cpu_h1_readout_tag_r3.json": "049953f0a041f867d6455223aba5443e94575448f1ce65b307183d750350c3f4",
+      "cpu_h1_readout_tag_r4.json": "dc08b38d1afc2f6c36c9ddc90faad7cb49feda5816337f37df557bdca0982d57",
+      "cpu_h1_readout_tag_r5.json": "c553fe401c96da1fb5328d2c5b3baa5f9810060b80e6f79b7af20d871f0e888d",
+      "cpu_h1_readout_tag_r6.json": "622447d2f08474c7681840f61652b49c0f9984ddbd5d9ad8d09eae3861a3c53e",
+      "cpu_h1_readout_tag_r7.json": "79a97f37854b415193144dfc40cf0c886876ac4ef6112f6b96e6dcf1bb9f61a8",
+      "cpu_h1_readout_tag_r8.json": "b743320f8b4e8422f6908d3e615ea07b0260a2cb4380295ec29d0bb4f5498632",
+      "cpu_h1_readout_tag_r9.json": "1d8df3a9ce080153b5a75a3a7d87443f0027de44e14bdbd1400d54ecb8020bb5",
+      "cpu_h1_readout_tag_r10.json": "fd54102de2486be9088a59d35be416a6ad11794960b6350721448b6db6fd9c1f",
+      "cpu_h1_readout_tag_r11.json": "0d59bac6c8b36be61abc9a375bd5bbbef78ef5814d62ec1f564f1d5f9791dfcd",
+      "cpu_h1_readout_tag_r12.json": "8b06a3964dd6c7f31f7061a4e64a84a61147726cea85d2d08113b9a72314a35c",
+      "cpu_h1_readout_tag_r13.json": "e4703caedb2a66f8b4346001c60e4a551bb3d0654aecfdbe36a787242f90ef4c"
+    },
+    "first_s": 0.9155270450781765,
+    "recurring_s": 0.8127490041079,
+    "startup_first_forward_s": 0.4752187851117924,
+    "startup_gradient_s": 2.151063468423672,
+    "startup_solver_s": 0.41006237897090614,
+    "max_peak_bytes": 635961344,
+    "max_increment_bytes": 56143872
+  },
+  {
+    "device": "cpu",
+    "task": "m1",
+    "method": "closed_linear",
+    "repetitions": 6,
+    "complete_rotation": true,
+    "sessions": [
+      {
+        "session": "20121004",
+        "first_runs": 2,
+        "recurring_runs": 4,
+        "first_s": 0.42172364599537104,
+        "recurring_s": 0.25038252864032984,
+        "max_peak_bytes": 625258496,
+        "max_increment_bytes": 49627136
+      },
+      {
+        "session": "20121017",
+        "first_runs": 2,
+        "recurring_runs": 4,
+        "first_s": 0.4585478100925684,
+        "recurring_s": 0.31213157798629254,
+        "max_peak_bytes": 623906816,
+        "max_increment_bytes": 49217536
+      },
+      {
+        "session": "20121024",
+        "first_runs": 2,
+        "recurring_runs": 4,
+        "first_s": 0.28813808399718255,
+        "recurring_s": 0.569150130962953,
+        "max_peak_bytes": 622432256,
+        "max_increment_bytes": 46829568
+      }
+    ],
+    "threads": 4,
+    "configuration": {
+      "lam": 30.0
+    },
+    "benchmark_source_sha256": "45c9a876b3a7c47cbe04cef94674f6e2bea4cf66b193f8b4c11892271368d7c9",
+    "solver_source_sha256": "ebf0b68c4d6c02998b72a8fc7503d4afb7e0fbf28cd08a346726ddda3b20d1be",
+    "selection_file_sha256": "c2973ffa0b2c471bf4681e1615fca802f742919683ca1ee44792a1e37872be7d",
+    "prefix_manifest_sha256": "b998820f169a14b0b9dbd14592fb8b6e7a8f0d793c24ad09c29a300fade29ee8",
+    "implementation_sha256": {
+      "engine.py": "4c87437e6c2b91d030064f466e5713d82b2b571f4906fc3e7317c92eac2c6ae9",
+      "run.py": "2b0910864355e37d1e41551d20f086934a4f972899f6bc4595a13e44fbfbbcac",
+      "model.py": "ab88ac37b410bea1a1113524995a971d36b973293de7d5f89881ea7d7cee3e9b",
+      "data.py": "89297f58c577f6649915dab21ff8e20cdb73f28ce3dfe6ee9cf60c819370ba9c"
+    },
+    "checkpoint_sha256": "4d3ca7d2819d46426fde6563986d4ac3ece16512c9caed4d648913d90fcbbcc4",
+    "prefix_cache_sha256": "24c07d42e0979f768ad529603e8c9a3a70202ffdf07cb15b1af7e778e040cdcc",
+    "software_versions": {
+      "python": "3.10.20",
+      "numpy": "2.2.6",
+      "torch": "2.5.1+cu124",
+      "cuda_runtime": "12.4"
+    },
+    "timing_source_sha256": "79c331e19bef17f16014b68eae4658c1846e75d9883463ad2952a85d0bc0ac87",
+    "measurement_environment": {
+      "cpu_model": "Intel(R) Core(TM) i9-14900HX",
+      "cpu_affinity": [
+        0,
+        2,
+        4,
+        6
+      ]
+    },
+    "system_load_by_repetition": [
+      {
+        "repetition": 0,
+        "start": [
+          12.94580078125,
+          10.07080078125,
+          9.046875
+        ],
+        "end": [
+          12.78955078125,
+          10.08642578125,
+          9.0576171875
+        ]
+      },
+      {
+        "repetition": 1,
+        "start": [
+          11.42138671875,
+          10.4765625,
+          9.3046875
+        ],
+        "end": [
+          11.14697265625,
+          10.43505859375,
+          9.29736328125
+        ]
+      },
+      {
+        "repetition": 2,
+        "start": [
+          9.24462890625,
+          10.0654296875,
+          9.3076171875
+        ],
+        "end": [
+          9.70556640625,
+          10.1474609375,
+          9.33837890625
+        ]
+      },
+      {
+        "repetition": 3,
+        "start": [
+          10.3427734375,
+          10.279296875,
+          9.4658203125
+        ],
+        "end": [
+          10.7158203125,
+          10.35791015625,
+          9.49560546875
+        ]
+      },
+      {
+        "repetition": 4,
+        "start": [
+          10.58935546875,
+          10.345703125,
+          9.57275390625
+        ],
+        "end": [
+          11.25537109375,
+          10.4990234375,
+          9.63134765625
+        ]
+      },
+      {
+        "repetition": 5,
+        "start": [
+          9.64990234375,
+          10.333984375,
+          9.6865234375
+        ],
+        "end": [
+          9.517578125,
+          10.294921875,
+          9.67724609375
+        ]
+      }
+    ],
+    "raw_records_sha256": {
+      "cpu_m1_closed_linear_r0.json": "ce951ef8523b40e3d503ac8b449a5a686f10ad2f5cb1e8726f49d8f786a84f65",
+      "cpu_m1_closed_linear_r1.json": "a7d37e45f417ea73f56e54010183e85ecfaf756ec0a2e9e3abed2e637e48137b",
+      "cpu_m1_closed_linear_r2.json": "560b8b3351fdb111a1b96d3dd91b9f4a2c9ddf896d57ccbdffaad77729e1aa3c",
+      "cpu_m1_closed_linear_r3.json": "56c4da08b321e436bb755ff13f1d10896d7a330cee6488ad1aaa7044d113b3cd",
+      "cpu_m1_closed_linear_r4.json": "59012c4b3c97338819442cde8b88f69b929b0926f3485e121ee19c3435b20391",
+      "cpu_m1_closed_linear_r5.json": "d87e9d3c48a8a0a98e172868675187f0b4939a27fec0efddfa36b1e2ad735a66"
+    },
+    "first_s": 0.38946984669504064,
+    "recurring_s": 0.37722141252985847,
+    "startup_first_forward_s": 0.3232276230119169,
+    "startup_gradient_s": 2.191156876506284,
+    "startup_solver_s": 0.39618230250198394,
+    "max_peak_bytes": 625258496,
+    "max_increment_bytes": 49627136
+  },
+  {
+    "device": "cpu",
+    "task": "m1",
+    "method": "hdc",
+    "repetitions": 6,
+    "complete_rotation": true,
+    "sessions": [
+      {
+        "session": "20121004",
+        "first_runs": 2,
+        "recurring_runs": 4,
+        "first_s": 0.7906787514220923,
+        "recurring_s": 0.3306166206020862,
+        "max_peak_bytes": 678825984,
+        "max_increment_bytes": 104042496
+      },
+      {
+        "session": "20121017",
+        "first_runs": 2,
+        "recurring_runs": 4,
+        "first_s": 1.1010210774838924,
+        "recurring_s": 0.37357313197571784,
+        "max_peak_bytes": 679202816,
+        "max_increment_bytes": 103444480
+      },
+      {
+        "session": "20121024",
+        "first_runs": 2,
+        "recurring_runs": 4,
+        "first_s": 0.6370275280205533,
+        "recurring_s": 0.4527017285581678,
+        "max_peak_bytes": 686092288,
+        "max_increment_bytes": 110837760
+      }
+    ],
+    "threads": 4,
+    "configuration": {
+      "source": "state",
+      "dimension": 4096,
+      "scale": 1.0,
+      "lam": 1000.0
+    },
+    "benchmark_source_sha256": "45c9a876b3a7c47cbe04cef94674f6e2bea4cf66b193f8b4c11892271368d7c9",
+    "solver_source_sha256": "ebf0b68c4d6c02998b72a8fc7503d4afb7e0fbf28cd08a346726ddda3b20d1be",
+    "selection_file_sha256": "c2973ffa0b2c471bf4681e1615fca802f742919683ca1ee44792a1e37872be7d",
+    "prefix_manifest_sha256": "b998820f169a14b0b9dbd14592fb8b6e7a8f0d793c24ad09c29a300fade29ee8",
+    "implementation_sha256": {
+      "engine.py": "4c87437e6c2b91d030064f466e5713d82b2b571f4906fc3e7317c92eac2c6ae9",
+      "run.py": "2b0910864355e37d1e41551d20f086934a4f972899f6bc4595a13e44fbfbbcac",
+      "model.py": "ab88ac37b410bea1a1113524995a971d36b973293de7d5f89881ea7d7cee3e9b",
+      "data.py": "89297f58c577f6649915dab21ff8e20cdb73f28ce3dfe6ee9cf60c819370ba9c"
+    },
+    "checkpoint_sha256": "4d3ca7d2819d46426fde6563986d4ac3ece16512c9caed4d648913d90fcbbcc4",
+    "prefix_cache_sha256": "24c07d42e0979f768ad529603e8c9a3a70202ffdf07cb15b1af7e778e040cdcc",
+    "software_versions": {
+      "python": "3.10.20",
+      "numpy": "2.2.6",
+      "torch": "2.5.1+cu124",
+      "cuda_runtime": "12.4"
+    },
+    "timing_source_sha256": "79c331e19bef17f16014b68eae4658c1846e75d9883463ad2952a85d0bc0ac87",
+    "measurement_environment": {
+      "cpu_model": "Intel(R) Core(TM) i9-14900HX",
+      "cpu_affinity": [
+        0,
+        2,
+        4,
+        6
+      ]
+    },
+    "system_load_by_repetition": [
+      {
+        "repetition": 0,
+        "start": [
+          11.67138671875,
+          9.732421875,
+          8.927734375
+        ],
+        "end": [
+          12.94580078125,
+          10.07080078125,
+          9.046875
+        ]
+      },
+      {
+        "repetition": 1,
+        "start": [
+          11.11474609375,
+          10.46337890625,
+          9.32470703125
+        ],
+        "end": [
+          11.11474609375,
+          10.46337890625,
+          9.32470703125
+        ]
+      },
+      {
+        "repetition": 2,
+        "start": [
+          9.13037109375,
+          10.06884765625,
+          9.30029296875
+        ],
+        "end": [
+          9.4404296875,
+          10.11767578125,
+          9.3203125
+        ]
+      },
+      {
+        "repetition": 3,
+        "start": [
+          11.052734375,
+          10.40869140625,
+          9.49853515625
+        ],
+        "end": [
+          10.80810546875,
+          10.36865234375,
+          9.490234375
+        ]
+      },
+      {
+        "repetition": 4,
+        "start": [
+          10.6875,
+          10.400390625,
+          9.6083984375
+        ],
+        "end": [
+          10.94384765625,
+          10.46875,
+          9.63916015625
+        ]
+      },
+      {
+        "repetition": 5,
+        "start": [
+          10.0546875,
+          10.42431640625,
+          9.7119140625
+        ],
+        "end": [
+          10.0546875,
+          10.42431640625,
+          9.7119140625
+        ]
+      }
+    ],
+    "raw_records_sha256": {
+      "cpu_m1_hdc_r0.json": "9e118cefd5af34e42b0de26fe57336bfdf3c91bb52b1fc12be8beff1bf2e2ba3",
+      "cpu_m1_hdc_r1.json": "bf6c5024513f64ab5d17704b0affd929cc78101d828c6f3c4277bd8ac62a1267",
+      "cpu_m1_hdc_r2.json": "36b7180b4c14a589ebfdbed803def965d46656221e53912cbc58a8057cd84ab0",
+      "cpu_m1_hdc_r3.json": "5f11832dddd35adb944742d1d4de78715c78a58e0e40eb04ccd646f517e0fe90",
+      "cpu_m1_hdc_r4.json": "10db3f6d5cf4df631104a2805b9f0d6dc00d8fa26fc054a26de5999cb24920bd",
+      "cpu_m1_hdc_r5.json": "264f586cae231f277c264aa2abec4f16a2434a640659c3f9793f80cbdc039f00"
+    },
+    "first_s": 0.8429091189755127,
+    "recurring_s": 0.3856304937119906,
+    "startup_first_forward_s": 0.3525296305306256,
+    "startup_gradient_s": 2.278791908523999,
+    "startup_solver_s": 0.39919987646862864,
+    "max_peak_bytes": 686092288,
+    "max_increment_bytes": 110837760
+  },
+  {
+    "device": "cpu",
+    "task": "m1",
+    "method": "readout_tag",
+    "repetitions": 6,
+    "complete_rotation": true,
+    "sessions": [
+      {
+        "session": "20121004",
+        "first_runs": 2,
+        "recurring_runs": 4,
+        "first_s": 0.6196497750934213,
+        "recurring_s": 0.7044559229398146,
+        "max_peak_bytes": 626597888,
+        "max_increment_bytes": 52912128
+      },
+      {
+        "session": "20121017",
+        "first_runs": 2,
+        "recurring_runs": 4,
+        "first_s": 0.5291059864684939,
+        "recurring_s": 0.4792094494914636,
+        "max_peak_bytes": 625377280,
+        "max_increment_bytes": 50163712
+      },
+      {
+        "session": "20121024",
+        "first_runs": 2,
+        "recurring_runs": 4,
+        "first_s": 0.9221970785874873,
+        "recurring_s": 0.8582162286620587,
+        "max_peak_bytes": 619782144,
+        "max_increment_bytes": 44142592
+      }
+    ],
+    "threads": 4,
+    "configuration": {
+      "lr": 0.001,
+      "epochs": 40
+    },
+    "benchmark_source_sha256": "45c9a876b3a7c47cbe04cef94674f6e2bea4cf66b193f8b4c11892271368d7c9",
+    "solver_source_sha256": "ebf0b68c4d6c02998b72a8fc7503d4afb7e0fbf28cd08a346726ddda3b20d1be",
+    "selection_file_sha256": "c2973ffa0b2c471bf4681e1615fca802f742919683ca1ee44792a1e37872be7d",
+    "prefix_manifest_sha256": "b998820f169a14b0b9dbd14592fb8b6e7a8f0d793c24ad09c29a300fade29ee8",
+    "implementation_sha256": {
+      "engine.py": "4c87437e6c2b91d030064f466e5713d82b2b571f4906fc3e7317c92eac2c6ae9",
+      "run.py": "2b0910864355e37d1e41551d20f086934a4f972899f6bc4595a13e44fbfbbcac",
+      "model.py": "ab88ac37b410bea1a1113524995a971d36b973293de7d5f89881ea7d7cee3e9b",
+      "data.py": "89297f58c577f6649915dab21ff8e20cdb73f28ce3dfe6ee9cf60c819370ba9c"
+    },
+    "checkpoint_sha256": "4d3ca7d2819d46426fde6563986d4ac3ece16512c9caed4d648913d90fcbbcc4",
+    "prefix_cache_sha256": "24c07d42e0979f768ad529603e8c9a3a70202ffdf07cb15b1af7e778e040cdcc",
+    "software_versions": {
+      "python": "3.10.20",
+      "numpy": "2.2.6",
+      "torch": "2.5.1+cu124",
+      "cuda_runtime": "12.4"
+    },
+    "timing_source_sha256": "79c331e19bef17f16014b68eae4658c1846e75d9883463ad2952a85d0bc0ac87",
+    "measurement_environment": {
+      "cpu_model": "Intel(R) Core(TM) i9-14900HX",
+      "cpu_affinity": [
+        0,
+        2,
+        4,
+        6
+      ]
+    },
+    "system_load_by_repetition": [
+      {
+        "repetition": 0,
+        "start": [
+          12.64599609375,
+          10.10205078125,
+          9.068359375
+        ],
+        "end": [
+          12.6748046875,
+          10.150390625,
+          9.08984375
+        ]
+      },
+      {
+        "repetition": 1,
+        "start": [
+          11.21533203125,
+          10.46142578125,
+          9.31201171875
+        ],
+        "end": [
+          11.03759765625,
+          10.43701171875,
+          9.31005859375
+        ]
+      },
+      {
+        "repetition": 2,
+        "start": [
+          9.54736328125,
+          10.17431640625,
+          9.3251953125
+        ],
+        "end": [
+          9.6640625,
+          10.1884765625,
+          9.33447265625
+        ]
+      },
+      {
+        "repetition": 3,
+        "start": [
+          10.578125,
+          10.3349609375,
+          9.49267578125
+        ],
+        "end": [
+          10.53173828125,
+          10.3291015625,
+          9.49560546875
+        ]
+      },
+      {
+        "repetition": 4,
+        "start": [
+          10.83447265625,
+          10.42431640625,
+          9.61181640625
+        ],
+        "end": [
+          10.6875,
+          10.400390625,
+          9.6083984375
+        ]
+      },
+      {
+        "repetition": 5,
+        "start": [
+          10.34912109375,
+          10.49072265625,
+          9.724609375
+        ],
+        "end": [
+          10.32080078125,
+          10.482421875,
+          9.7265625
+        ]
+      }
+    ],
+    "raw_records_sha256": {
+      "cpu_m1_readout_tag_r0.json": "2b595388f9134ccb87e52a50d79a95be6dd0da70628552b5621d7aff68df6c0a",
+      "cpu_m1_readout_tag_r1.json": "b8c5af76a153fdf9d1cfcc8db62da2c77f7d63188860604386f9d3940d256894",
+      "cpu_m1_readout_tag_r2.json": "10e99eb4cbb12dadef722280b47e74ccc51ee91adf007140614ef130303be6b7",
+      "cpu_m1_readout_tag_r3.json": "b57d74463ded6b185c189d2dcd68b63f067fe68f10fbe1ae385855be8794ca4b",
+      "cpu_m1_readout_tag_r4.json": "896b5fd63eab0a44e721629a88f8c49793e0c78d10848862e0842b95d47e87e5",
+      "cpu_m1_readout_tag_r5.json": "36a1c686fe17051090333a742a2f323af829ec4d589ffd506a30bbbf69f22675"
+    },
+    "first_s": 0.6903176133831342,
+    "recurring_s": 0.6806272003644457,
+    "startup_first_forward_s": 0.2178648825502023,
+    "startup_gradient_s": 2.0842980444431305,
+    "startup_solver_s": 0.38965452858246863,
+    "max_peak_bytes": 626597888,
+    "max_increment_bytes": 52912128
+  },
+  {
+    "device": "cpu",
+    "task": "m2",
+    "method": "closed_linear",
+    "repetitions": 8,
+    "complete_rotation": true,
+    "sessions": [
+      {
+        "session": "20201030",
+        "first_runs": 2,
+        "recurring_runs": 6,
+        "first_s": 0.5134836410870776,
+        "recurring_s": 0.3361657364293933,
+        "max_peak_bytes": 623640576,
+        "max_increment_bytes": 52387840
+      },
+      {
+        "session": "20201118",
+        "first_runs": 2,
+        "recurring_runs": 6,
+        "first_s": 0.4015383260557428,
+        "recurring_s": 0.25362801644951105,
+        "max_peak_bytes": 606228480,
+        "max_increment_bytes": 35385344
+      },
+      {
+        "session": "20201119",
+        "first_runs": 2,
+        "recurring_runs": 6,
+        "first_s": 0.213957209023647,
+        "recurring_s": 0.18438543449155986,
+        "max_peak_bytes": 619671552,
+        "max_increment_bytes": 50384896
+      },
+      {
+        "session": "20201124",
+        "first_runs": 2,
+        "recurring_runs": 6,
+        "first_s": 0.22608756588306278,
+        "recurring_s": 0.8288890814874321,
+        "max_peak_bytes": 622366720,
+        "max_increment_bytes": 53059584
+      }
+    ],
+    "threads": 4,
+    "configuration": {
+      "lam": 30.0
+    },
+    "benchmark_source_sha256": "45c9a876b3a7c47cbe04cef94674f6e2bea4cf66b193f8b4c11892271368d7c9",
+    "solver_source_sha256": "ebf0b68c4d6c02998b72a8fc7503d4afb7e0fbf28cd08a346726ddda3b20d1be",
+    "selection_file_sha256": "7d40a483bbad5a7f772b46fe2ab5b531c20028a22f70dd34f49ca531493c28f3",
+    "prefix_manifest_sha256": "388efa7c3b4456a1edf6830ca3904d301ef874c736b17281e23571e9598dce67",
+    "implementation_sha256": {
+      "engine.py": "4c87437e6c2b91d030064f466e5713d82b2b571f4906fc3e7317c92eac2c6ae9",
+      "run.py": "2b0910864355e37d1e41551d20f086934a4f972899f6bc4595a13e44fbfbbcac",
+      "model.py": "ab88ac37b410bea1a1113524995a971d36b973293de7d5f89881ea7d7cee3e9b",
+      "data.py": "89297f58c577f6649915dab21ff8e20cdb73f28ce3dfe6ee9cf60c819370ba9c"
+    },
+    "checkpoint_sha256": "ed7de3ea05da21f43ec0e7e314afbefaa68c2f1f879c09f3c52455c4be07a34c",
+    "prefix_cache_sha256": "ef1439bd61dd59ebb432132eed965508a5ee6775d2207dbe80154f323e38c6fa",
+    "software_versions": {
+      "python": "3.10.20",
+      "numpy": "2.2.6",
+      "torch": "2.5.1+cu124",
+      "cuda_runtime": "12.4"
+    },
+    "timing_source_sha256": "79c331e19bef17f16014b68eae4658c1846e75d9883463ad2952a85d0bc0ac87",
+    "measurement_environment": {
+      "cpu_model": "Intel(R) Core(TM) i9-14900HX",
+      "cpu_affinity": [
+        0,
+        2,
+        4,
+        6
+      ]
+    },
+    "system_load_by_repetition": [
+      {
+        "repetition": 0,
+        "start": [
+          12.98828125,
+          10.33984375,
+          9.1689453125
+        ],
+        "end": [
+          12.58837890625,
+          10.30078125,
+          9.16259765625
+        ]
+      },
+      {
+        "repetition": 1,
+        "start": [
+          10.705078125,
+          10.38916015625,
+          9.306640625
+        ],
+        "end": [
+          10.80908203125,
+          10.416015625,
+          9.3212890625
+        ]
+      },
+      {
+        "repetition": 2,
+        "start": [
+          9.79150390625,
+          10.10546875,
+          9.35009765625
+        ],
+        "end": [
+          9.80859375,
+          10.103515625,
+          9.35400390625
+        ]
+      },
+      {
+        "repetition": 3,
+        "start": [
+          10.48828125,
+          10.32958984375,
+          9.50927734375
+        ],
+        "end": [
+          10.44873046875,
+          10.32373046875,
+          9.51220703125
+        ]
+      },
+      {
+        "repetition": 4,
+        "start": [
+          11.10888671875,
+          10.51123046875,
+          9.6572265625
+        ],
+        "end": [
+          11.02001953125,
+          10.50244140625,
+          9.6591796875
+        ]
+      },
+      {
+        "repetition": 5,
+        "start": [
+          9.19482421875,
+          10.11328125,
+          9.634765625
+        ],
+        "end": [
+          8.93896484375,
+          10.044921875,
+          9.615234375
+        ]
+      },
+      {
+        "repetition": 6,
+        "start": [
+          9.94384765625,
+          10.12890625,
+          9.67236328125
+        ],
+        "end": [
+          9.7880859375,
+          10.09326171875,
+          9.6630859375
+        ]
+      },
+      {
+        "repetition": 7,
+        "start": [
+          11.40576171875,
+          10.525390625,
+          9.84326171875
+        ],
+        "end": [
+          11.45361328125,
+          10.55029296875,
+          9.85498046875
+        ]
+      }
+    ],
+    "raw_records_sha256": {
+      "cpu_m2_closed_linear_r0.json": "18331fceea89d9238572440c9eff1e1e17f6b6310eef0927fb69da58ecbb8ad8",
+      "cpu_m2_closed_linear_r1.json": "7dc8c738de6bfb81c2ea1e865887ce0508f8c034ecdd2394c335b5a6effd5aaa",
+      "cpu_m2_closed_linear_r2.json": "85b341023755a092ceb4b2676c062d8b743591661325a7558c67f26ff3ff7746",
+      "cpu_m2_closed_linear_r3.json": "28096daa70814c5839841b4b88affb0261afe46caf18e686716b6f9265931918",
+      "cpu_m2_closed_linear_r4.json": "0a8f8382e2cab995861ee1007c9f01bf961c21db4738ba834c9de5d2e2761349",
+      "cpu_m2_closed_linear_r5.json": "3dccc79160c75726b6b77fb4d5abb4c1a083ec681197fdeb7887dba1b6f8b988",
+      "cpu_m2_closed_linear_r6.json": "ed19b118ab5235673d3295917bcff2a9ec71beab57a4a5a3aef7da5a53d5c03b",
+      "cpu_m2_closed_linear_r7.json": "c660359b3e4abbb7cc23b42a6ee5eecf21ac80c3a67cf0d735f05ce75e06f845"
+    },
+    "first_s": 0.33876668551238254,
+    "recurring_s": 0.4007670672144741,
+    "startup_first_forward_s": 0.3881373460171744,
+    "startup_gradient_s": 2.3402071684831753,
+    "startup_solver_s": 0.4144506488228217,
+    "max_peak_bytes": 623640576,
+    "max_increment_bytes": 53059584
+  },
+  {
+    "device": "cpu",
+    "task": "m2",
+    "method": "hdc",
+    "repetitions": 8,
+    "complete_rotation": true,
+    "sessions": [
+      {
+        "session": "20201030",
+        "first_runs": 2,
+        "recurring_runs": 6,
+        "first_s": 1.3983328830217943,
+        "recurring_s": 1.5067028745543212,
+        "max_peak_bytes": 866320384,
+        "max_increment_bytes": 291704832
+      },
+      {
+        "session": "20201118",
+        "first_runs": 2,
+        "recurring_runs": 6,
+        "first_s": 0.8910731228534132,
+        "recurring_s": 0.439849266433157,
+        "max_peak_bytes": 706076672,
+        "max_increment_bytes": 130707456
+      },
+      {
+        "session": "20201119",
+        "first_runs": 2,
+        "recurring_runs": 6,
+        "first_s": 0.5450702790403739,
+        "recurring_s": 0.6471903830533847,
+        "max_peak_bytes": 714842112,
+        "max_increment_bytes": 139337728
+      },
+      {
+        "session": "20201124",
+        "first_runs": 2,
+        "recurring_runs": 6,
+        "first_s": 1.204844870022498,
+        "recurring_s": 1.5160552469315007,
+        "max_peak_bytes": 806408192,
+        "max_increment_bytes": 231505920
+      }
+    ],
+    "threads": 4,
+    "configuration": {
+      "source": "state",
+      "dimension": 2048,
+      "scale": 1.0,
+      "lam": 1000.0
+    },
+    "benchmark_source_sha256": "45c9a876b3a7c47cbe04cef94674f6e2bea4cf66b193f8b4c11892271368d7c9",
+    "solver_source_sha256": "ebf0b68c4d6c02998b72a8fc7503d4afb7e0fbf28cd08a346726ddda3b20d1be",
+    "selection_file_sha256": "7d40a483bbad5a7f772b46fe2ab5b531c20028a22f70dd34f49ca531493c28f3",
+    "prefix_manifest_sha256": "388efa7c3b4456a1edf6830ca3904d301ef874c736b17281e23571e9598dce67",
+    "implementation_sha256": {
+      "engine.py": "4c87437e6c2b91d030064f466e5713d82b2b571f4906fc3e7317c92eac2c6ae9",
+      "run.py": "2b0910864355e37d1e41551d20f086934a4f972899f6bc4595a13e44fbfbbcac",
+      "model.py": "ab88ac37b410bea1a1113524995a971d36b973293de7d5f89881ea7d7cee3e9b",
+      "data.py": "89297f58c577f6649915dab21ff8e20cdb73f28ce3dfe6ee9cf60c819370ba9c"
+    },
+    "checkpoint_sha256": "ed7de3ea05da21f43ec0e7e314afbefaa68c2f1f879c09f3c52455c4be07a34c",
+    "prefix_cache_sha256": "ef1439bd61dd59ebb432132eed965508a5ee6775d2207dbe80154f323e38c6fa",
+    "software_versions": {
+      "python": "3.10.20",
+      "numpy": "2.2.6",
+      "torch": "2.5.1+cu124",
+      "cuda_runtime": "12.4"
+    },
+    "timing_source_sha256": "79c331e19bef17f16014b68eae4658c1846e75d9883463ad2952a85d0bc0ac87",
+    "measurement_environment": {
+      "cpu_model": "Intel(R) Core(TM) i9-14900HX",
+      "cpu_affinity": [
+        0,
+        2,
+        4,
+        6
+      ]
+    },
+    "system_load_by_repetition": [
+      {
+        "repetition": 0,
+        "start": [
+          12.861328125,
+          10.23095703125,
+          9.1220703125
+        ],
+        "end": [
+          12.5517578125,
+          10.21044921875,
+          9.12109375
+        ]
+      },
+      {
+        "repetition": 1,
+        "start": [
+          10.17333984375,
+          10.29638671875,
+          9.2998046875
+        ],
+        "end": [
+          10.85498046875,
+          10.435546875,
+          9.35595703125
+        ]
+      },
+      {
+        "repetition": 2,
+        "start": [
+          9.31982421875,
+          10.04150390625,
+          9.31689453125
+        ],
+        "end": [
+          9.4248046875,
+          10.03955078125,
+          9.32470703125
+        ]
+      },
+      {
+        "repetition": 3,
+        "start": [
+          10.5693359375,
+          10.34033203125,
+          9.50390625
+        ],
+        "end": [
+          10.48828125,
+          10.32958984375,
+          9.50927734375
+        ]
+      },
+      {
+        "repetition": 4,
+        "start": [
+          10.88623046875,
+          10.49462890625,
+          9.669921875
+        ],
+        "end": [
+          11.28515625,
+          10.59423828125,
+          9.71142578125
+        ]
+      },
+      {
+        "repetition": 5,
+        "start": [
+          8.82373046875,
+          10.10009765625,
+          9.62255859375
+        ],
+        "end": [
+          8.9501953125,
+          10.0810546875,
+          9.62158203125
+        ]
+      },
+      {
+        "repetition": 6,
+        "start": [
+          10.03564453125,
+          10.15087890625,
+          9.67431640625
+        ],
+        "end": [
+          10.11328125,
+          10.1650390625,
+          9.681640625
+        ]
+      },
+      {
+        "repetition": 7,
+        "start": [
+          10.861328125,
+          10.4501953125,
+          9.82958984375
+        ],
+        "end": [
+          10.88916015625,
+          10.46826171875,
+          9.84228515625
+        ]
+      }
+    ],
+    "raw_records_sha256": {
+      "cpu_m2_hdc_r0.json": "ffc3bb740246955d437f44aa5250e6c8e98e7f371492cac1ce08bfd9ec393c96",
+      "cpu_m2_hdc_r1.json": "87bd02399551e50ba0c81f129d63e421ab32c3cc88769e9596773e79086c3733",
+      "cpu_m2_hdc_r2.json": "82061653aba5059e7309f18ccb82c8156c36cbc81d0c7dceeccb55121928ab12",
+      "cpu_m2_hdc_r3.json": "3e8ccf3dc7de73162024ddb47507206370faf1baeaf59041760b4e7c44352629",
+      "cpu_m2_hdc_r4.json": "b9717f9dc3546ebd0fe013938cdf66c946576506ebcc79b99471e99c837e0a66",
+      "cpu_m2_hdc_r5.json": "4fc150f55c55817cd25709d4972a4651291dd0d55fbfa6ffef115d50d91b99d5",
+      "cpu_m2_hdc_r6.json": "22625145118d55c97c9bf6873e72a9d11d62b72ff0b42ca9329bbf0c2021e89e",
+      "cpu_m2_hdc_r7.json": "7c7379e786053b38ef490194df111b0fa51cd8515a216e8fe16871a922947249"
+    },
+    "first_s": 1.0098302887345199,
+    "recurring_s": 1.027449442743091,
+    "startup_first_forward_s": 0.41707772202789783,
+    "startup_gradient_s": 2.6599607004318386,
+    "startup_solver_s": 0.4117894989904016,
+    "max_peak_bytes": 866320384,
+    "max_increment_bytes": 291704832
+  },
+  {
+    "device": "cpu",
+    "task": "m2",
+    "method": "readout_tag",
+    "repetitions": 8,
+    "complete_rotation": true,
+    "sessions": [
+      {
+        "session": "20201030",
+        "first_runs": 2,
+        "recurring_runs": 6,
+        "first_s": 0.7115691985236481,
+        "recurring_s": 0.5668757325038314,
+        "max_peak_bytes": 626221056,
+        "max_increment_bytes": 56344576
+      },
+      {
+        "session": "20201118",
+        "first_runs": 2,
+        "recurring_runs": 6,
+        "first_s": 0.2390025694621727,
+        "recurring_s": 0.5001453794538975,
+        "max_peak_bytes": 615030784,
+        "max_increment_bytes": 43806720
+      },
+      {
+        "session": "20201119",
+        "first_runs": 2,
+        "recurring_runs": 6,
+        "first_s": 1.0521534469444305,
+        "recurring_s": 0.37362946197390556,
+        "max_peak_bytes": 625307648,
+        "max_increment_bytes": 53780480
+      },
+      {
+        "session": "20201124",
+        "first_runs": 2,
+        "recurring_runs": 6,
+        "first_s": 1.1439524095039815,
+        "recurring_s": 0.3979216105071828,
+        "max_peak_bytes": 625422336,
+        "max_increment_bytes": 56082432
+      }
+    ],
+    "threads": 4,
+    "configuration": {
+      "lr": 0.003,
+      "epochs": 10
+    },
+    "benchmark_source_sha256": "45c9a876b3a7c47cbe04cef94674f6e2bea4cf66b193f8b4c11892271368d7c9",
+    "solver_source_sha256": "ebf0b68c4d6c02998b72a8fc7503d4afb7e0fbf28cd08a346726ddda3b20d1be",
+    "selection_file_sha256": "7d40a483bbad5a7f772b46fe2ab5b531c20028a22f70dd34f49ca531493c28f3",
+    "prefix_manifest_sha256": "388efa7c3b4456a1edf6830ca3904d301ef874c736b17281e23571e9598dce67",
+    "implementation_sha256": {
+      "engine.py": "4c87437e6c2b91d030064f466e5713d82b2b571f4906fc3e7317c92eac2c6ae9",
+      "run.py": "2b0910864355e37d1e41551d20f086934a4f972899f6bc4595a13e44fbfbbcac",
+      "model.py": "ab88ac37b410bea1a1113524995a971d36b973293de7d5f89881ea7d7cee3e9b",
+      "data.py": "89297f58c577f6649915dab21ff8e20cdb73f28ce3dfe6ee9cf60c819370ba9c"
+    },
+    "checkpoint_sha256": "ed7de3ea05da21f43ec0e7e314afbefaa68c2f1f879c09f3c52455c4be07a34c",
+    "prefix_cache_sha256": "ef1439bd61dd59ebb432132eed965508a5ee6775d2207dbe80154f323e38c6fa",
+    "software_versions": {
+      "python": "3.10.20",
+      "numpy": "2.2.6",
+      "torch": "2.5.1+cu124",
+      "cuda_runtime": "12.4"
+    },
+    "timing_source_sha256": "79c331e19bef17f16014b68eae4658c1846e75d9883463ad2952a85d0bc0ac87",
+    "measurement_environment": {
+      "cpu_model": "Intel(R) Core(TM) i9-14900HX",
+      "cpu_affinity": [
+        0,
+        2,
+        4,
+        6
+      ]
+    },
+    "system_load_by_repetition": [
+      {
+        "repetition": 0,
+        "start": [
+          13.18212890625,
+          10.4619140625,
+          9.22119140625
+        ],
+        "end": [
+          12.60693359375,
+          10.3876953125,
+          9.20361328125
+        ]
+      },
+      {
+        "repetition": 1,
+        "start": [
+          10.50390625,
+          10.35888671875,
+          9.30859375
+        ],
+        "end": [
+          10.6240234375,
+          10.38623046875,
+          9.3232421875
+        ]
+      },
+      {
+        "repetition": 2,
+        "start": [
+          9.32861328125,
+          10.0615234375,
+          9.31494140625
+        ],
+        "end": [
+          9.783203125,
+          10.1435546875,
+          9.345703125
+        ]
+      },
+      {
+        "repetition": 3,
+        "start": [
+          10.33251953125,
+          10.30126953125,
+          9.50927734375
+        ],
+        "end": [
+          10.62109375,
+          10.3583984375,
+          9.5361328125
+        ]
+      },
+      {
+        "repetition": 4,
+        "start": [
+          10.85791015625,
+          10.47705078125,
+          9.6552734375
+        ],
+        "end": [
+          10.7890625,
+          10.46875,
+          9.6572265625
+        ]
+      },
+      {
+        "repetition": 5,
+        "start": [
+          9.15576171875,
+          10.20654296875,
+          9.65185546875
+        ],
+        "end": [
+          8.82373046875,
+          10.10009765625,
+          9.62255859375
+        ]
+      },
+      {
+        "repetition": 6,
+        "start": [
+          9.80517578125,
+          10.09130859375,
+          9.6650390625
+        ],
+        "end": [
+          10.5302734375,
+          10.23681640625,
+          9.71728515625
+        ]
+      },
+      {
+        "repetition": 7,
+        "start": [
+          10.9365234375,
+          10.4580078125,
+          9.82861328125
+        ],
+        "end": [
+          10.861328125,
+          10.4501953125,
+          9.82958984375
+        ]
+      }
+    ],
+    "raw_records_sha256": {
+      "cpu_m2_readout_tag_r0.json": "ca41f4c1cc498b8ef10ea2a51d46a9fc1c5a4649af4e1dcda75dfb98392d738c",
+      "cpu_m2_readout_tag_r1.json": "66dff35e660f3e9eef46b638bfea5e4319da88ceca9f8517ca1a2decbaefebfd",
+      "cpu_m2_readout_tag_r2.json": "adf605d15676222ca3405155bed00606d79fd1e0a5eae47de106441302596343",
+      "cpu_m2_readout_tag_r3.json": "a31032d47450c6cd8b06257919f0fd1bafa9e79336cb99960a84c1d838d5f012",
+      "cpu_m2_readout_tag_r4.json": "463127151b8bbe34a1522f4fabe01f79698185ca6074b18e9315450d6566e8ff",
+      "cpu_m2_readout_tag_r5.json": "65da7034947a80695f9b9bc3f8d6c1f037184ea35bb76120f0bfbd0e34541ddd",
+      "cpu_m2_readout_tag_r6.json": "21650c8fb13708baa55b76369cc4bfa28582459dad11844cc1de1653d5e8451a",
+      "cpu_m2_readout_tag_r7.json": "0c0e305ad750a110320df681958acbbb177a9b744295a5bbde1e1b1435e48e16"
+    },
+    "first_s": 0.7866694061085582,
+    "recurring_s": 0.4596430461097043,
+    "startup_first_forward_s": 0.390235701110214,
+    "startup_gradient_s": 2.716904607368633,
+    "startup_solver_s": 0.4209082485176623,
+    "max_peak_bytes": 626221056,
+    "max_increment_bytes": 56344576
+  },
+  {
+    "device": "cuda",
+    "task": "h1",
+    "method": "closed_linear",
+    "repetitions": 14,
+    "complete_rotation": true,
+    "sessions": [
+      {
+        "session": "S6",
+        "first_runs": 2,
+        "recurring_runs": 12,
+        "first_s": 0.047863667481578887,
+        "recurring_s": 0.012182927457615733,
+        "max_peak_bytes": 62788608,
+        "max_increment_bytes": 40967680
+      },
+      {
+        "session": "S7",
+        "first_runs": 2,
+        "recurring_runs": 12,
+        "first_s": 0.05373472406063229,
+        "recurring_s": 0.011862179962918162,
+        "max_peak_bytes": 62788608,
+        "max_increment_bytes": 40967680
+      },
+      {
+        "session": "S8",
+        "first_runs": 2,
+        "recurring_runs": 12,
+        "first_s": 0.0640257119666785,
+        "recurring_s": 0.011150649515911937,
+        "max_peak_bytes": 62788608,
+        "max_increment_bytes": 40967680
+      },
+      {
+        "session": "S9",
+        "first_runs": 2,
+        "recurring_runs": 12,
+        "first_s": 0.05996617302298546,
+        "recurring_s": 0.011299564503133297,
+        "max_peak_bytes": 62788608,
+        "max_increment_bytes": 40967680
+      },
+      {
+        "session": "S10",
+        "first_runs": 2,
+        "recurring_runs": 12,
+        "first_s": 0.06143997248727828,
+        "recurring_s": 0.010825146920979023,
+        "max_peak_bytes": 62788608,
+        "max_increment_bytes": 40967680
+      },
+      {
+        "session": "S11",
+        "first_runs": 2,
+        "recurring_runs": 12,
+        "first_s": 0.05630666052456945,
+        "recurring_s": 0.011780222062952816,
+        "max_peak_bytes": 62788608,
+        "max_increment_bytes": 40967680
+      },
+      {
+        "session": "S12",
+        "first_runs": 2,
+        "recurring_runs": 12,
+        "first_s": 0.06108287151437253,
+        "recurring_s": 0.012613430037163198,
+        "max_peak_bytes": 62788608,
+        "max_increment_bytes": 40967680
+      }
+    ],
+    "threads": 4,
+    "configuration": {
+      "lam": 300.0
+    },
+    "benchmark_source_sha256": "45c9a876b3a7c47cbe04cef94674f6e2bea4cf66b193f8b4c11892271368d7c9",
+    "solver_source_sha256": "ebf0b68c4d6c02998b72a8fc7503d4afb7e0fbf28cd08a346726ddda3b20d1be",
+    "selection_file_sha256": "0fb81ac4430b7f1a78727248bb295e51f3a9ef38b8ff08ac47b5270e181cf2c0",
+    "prefix_manifest_sha256": "a19f4647a53a08d6fd2b2542f533c969e2ec4d6e82e16cb24adf675b30902552",
+    "implementation_sha256": {
+      "engine.py": "4c87437e6c2b91d030064f466e5713d82b2b571f4906fc3e7317c92eac2c6ae9",
+      "run.py": "2b0910864355e37d1e41551d20f086934a4f972899f6bc4595a13e44fbfbbcac",
+      "model.py": "ab88ac37b410bea1a1113524995a971d36b973293de7d5f89881ea7d7cee3e9b",
+      "data.py": "89297f58c577f6649915dab21ff8e20cdb73f28ce3dfe6ee9cf60c819370ba9c"
+    },
+    "checkpoint_sha256": "b3dcbccd8f7d1ecadf3ebb09b6218f1ddbaa799e1ac7f0a9cfb90df3162bca39",
+    "prefix_cache_sha256": "109ce76054342b1f00a9709a9ac213c30942da05cffbe9f74dd7392c91ab6bfb",
+    "software_versions": {
+      "python": "3.10.20",
+      "numpy": "2.2.6",
+      "torch": "2.5.1+cu124",
+      "cuda_runtime": "12.4"
+    },
+    "timing_source_sha256": "79c331e19bef17f16014b68eae4658c1846e75d9883463ad2952a85d0bc0ac87",
+    "measurement_environment": {
+      "cpu_model": "Intel(R) Core(TM) i9-14900HX",
+      "cpu_affinity": [
+        0,
+        2,
+        4,
+        6
+      ]
+    },
+    "system_load_by_repetition": [
+      {
+        "repetition": 0,
+        "start": [
+          7.8837890625,
+          7.68798828125,
+          7.76123046875
+        ],
+        "end": [
+          8.1337890625,
+          7.7431640625,
+          7.77880859375
+        ]
+      },
+      {
+        "repetition": 1,
+        "start": [
+          10.68798828125,
+          8.4150390625,
+          7.99365234375
+        ],
+        "end": [
+          10.232421875,
+          8.35791015625,
+          7.9775390625
+        ]
+      },
+      {
+        "repetition": 2,
+        "start": [
+          8.6611328125,
+          8.7041015625,
+          8.18798828125
+        ],
+        "end": [
+          8.7685546875,
+          8.72607421875,
+          8.19775390625
+        ]
+      },
+      {
+        "repetition": 3,
+        "start": [
+          9.1982421875,
+          8.78173828125,
+          8.27587890625
+        ],
+        "end": [
+          9.02197265625,
+          8.751953125,
+          8.2685546875
+        ]
+      },
+      {
+        "repetition": 4,
+        "start": [
+          9.337890625,
+          8.77587890625,
+          8.32275390625
+        ],
+        "end": [
+          9.337890625,
+          8.77587890625,
+          8.32275390625
+        ]
+      },
+      {
+        "repetition": 5,
+        "start": [
+          8.1328125,
+          8.4345703125,
+          8.248046875
+        ],
+        "end": [
+          8.0419921875,
+          8.41064453125,
+          8.2412109375
+        ]
+      },
+      {
+        "repetition": 6,
+        "start": [
+          8.88330078125,
+          8.8369140625,
+          8.435546875
+        ],
+        "end": [
+          8.88330078125,
+          8.8369140625,
+          8.435546875
+        ]
+      },
+      {
+        "repetition": 7,
+        "start": [
+          9.60400390625,
+          9.16357421875,
+          8.60791015625
+        ],
+        "end": [
+          9.55517578125,
+          9.16064453125,
+          8.6103515625
+        ]
+      },
+      {
+        "repetition": 8,
+        "start": [
+          7.9921875,
+          8.80078125,
+          8.53173828125
+        ],
+        "end": [
+          7.91259765625,
+          8.7705078125,
+          8.5234375
+        ]
+      },
+      {
+        "repetition": 9,
+        "start": [
+          7.6923828125,
+          8.646484375,
+          8.49072265625
+        ],
+        "end": [
+          7.63671875,
+          8.619140625,
+          8.482421875
+        ]
+      },
+      {
+        "repetition": 10,
+        "start": [
+          8.38916015625,
+          8.71923828125,
+          8.5234375
+        ],
+        "end": [
+          8.38916015625,
+          8.71923828125,
+          8.5234375
+        ]
+      },
+      {
+        "repetition": 11,
+        "start": [
+          8.26123046875,
+          8.654296875,
+          8.509765625
+        ],
+        "end": [
+          8.080078125,
+          8.60986328125,
+          8.49609375
+        ]
+      },
+      {
+        "repetition": 12,
+        "start": [
+          9.37939453125,
+          8.763671875,
+          8.5537109375
+        ],
+        "end": [
+          9.1884765625,
+          8.734375,
+          8.544921875
+        ]
+      },
+      {
+        "repetition": 13,
+        "start": [
+          11.05615234375,
+          9.25341796875,
+          8.72705078125
+        ],
+        "end": [
+          10.73095703125,
+          9.2158203125,
+          8.7177734375
+        ]
+      }
+    ],
+    "raw_records_sha256": {
+      "cuda_h1_closed_linear_r0.json": "b19d760a4ee3421e53a061a790c6dba4249dace9b8bc3435f0482bed189f302c",
+      "cuda_h1_closed_linear_r1.json": "2139a57aa3417dc063adc94d11e3fea12f0e4a46971b9686561d1c8eb5958d3e",
+      "cuda_h1_closed_linear_r2.json": "457461214e59e69be9566a646c515473bcebf360038ec27d6b6adc6342c6830c",
+      "cuda_h1_closed_linear_r3.json": "5becb7f8408ae0de746e128fe4247166791739d94d9120c6b1278f247e7dd59a",
+      "cuda_h1_closed_linear_r4.json": "5402e87b539c3018642c43187a53d90d66ee7f97f4e0427d892aa538cab082c3",
+      "cuda_h1_closed_linear_r5.json": "d9ffd4d84b6fbef3a4880d9a9d8256ea3353f2c559f1e6a6ce95d71d7454c8d5",
+      "cuda_h1_closed_linear_r6.json": "ec801009065ff4e60bf6afa9133a0398c4b56fab7e290efef77186e420b0a1a8",
+      "cuda_h1_closed_linear_r7.json": "24b26487f1419bed5f82b3be5712fba11758567e8c47c8bf4c8eeb7562dbdbe8",
+      "cuda_h1_closed_linear_r8.json": "099b164c6ba2e7dadb0fd97df1721f55241683b2899eea184ceac459bd8abec7",
+      "cuda_h1_closed_linear_r9.json": "83ee32c7a68f491838ac2e5d230f40ed24e3010c8022821bb050da20b7e4fa94",
+      "cuda_h1_closed_linear_r10.json": "12d11572e203b9ed4f0d86c7f7059a40a7b533fc747b20a6c580bd2266b6e61b",
+      "cuda_h1_closed_linear_r11.json": "460bb72db28be2316b6274b2dd5f2f88183fd84d4c79d949a4719d9711950e7d",
+      "cuda_h1_closed_linear_r12.json": "d56a62c68b7c37a658bb2ce0e93c282691355596cb1711b7447e3595982fda48",
+      "cuda_h1_closed_linear_r13.json": "a37b9c12541ce913adbba17045a2f4ff745287d516ce5b832a6411af2c92b470"
+    },
+    "first_s": 0.05777425443687077,
+    "recurring_s": 0.01167344578009631,
+    "startup_first_forward_s": 0.36073787696659565,
+    "startup_gradient_s": 2.01954151596874,
+    "startup_solver_s": 0.16548414144199342,
+    "max_peak_bytes": 62788608,
+    "max_increment_bytes": 40967680
+  },
+  {
+    "device": "cuda",
+    "task": "h1",
+    "method": "finetune_full",
+    "repetitions": 14,
+    "complete_rotation": true,
+    "sessions": [
+      {
+        "session": "S6",
+        "first_runs": 2,
+        "recurring_runs": 12,
+        "first_s": 0.5963992646429688,
+        "recurring_s": 0.47050395293626934,
+        "max_peak_bytes": 512993280,
+        "max_increment_bytes": 491172352
+      },
+      {
+        "session": "S7",
+        "first_runs": 2,
+        "recurring_runs": 12,
+        "first_s": 0.6447809770470485,
+        "recurring_s": 0.5054476296063513,
+        "max_peak_bytes": 535517184,
+        "max_increment_bytes": 513696256
+      },
+      {
+        "session": "S8",
+        "first_runs": 2,
+        "recurring_runs": 12,
+        "first_s": 0.5862763338955119,
+        "recurring_s": 0.4740514709847048,
+        "max_peak_bytes": 512993792,
+        "max_increment_bytes": 491172864
+      },
+      {
+        "session": "S9",
+        "first_runs": 2,
+        "recurring_runs": 12,
+        "first_s": 0.6096306828549132,
+        "recurring_s": 0.4883320879889652,
+        "max_peak_bytes": 523959808,
+        "max_increment_bytes": 502138880
+      },
+      {
+        "session": "S10",
+        "first_runs": 2,
+        "recurring_runs": 12,
+        "first_s": 0.5848862869897857,
+        "recurring_s": 0.45356250600889325,
+        "max_peak_bytes": 497947136,
+        "max_increment_bytes": 476126208
+      },
+      {
+        "session": "S11",
+        "first_runs": 2,
+        "recurring_runs": 12,
+        "first_s": 0.6065164264291525,
+        "recurring_s": 0.4889327709097415,
+        "max_peak_bytes": 523959808,
+        "max_increment_bytes": 502138880
+      },
+      {
+        "session": "S12",
+        "first_runs": 2,
+        "recurring_runs": 12,
+        "first_s": 0.6728599914349616,
+        "recurring_s": 0.532509175944142,
+        "max_peak_bytes": 565392384,
+        "max_increment_bytes": 543571456
+      }
+    ],
+    "threads": 4,
+    "configuration": {
+      "lr": 1e-05,
+      "epochs": 20
+    },
+    "benchmark_source_sha256": "45c9a876b3a7c47cbe04cef94674f6e2bea4cf66b193f8b4c11892271368d7c9",
+    "solver_source_sha256": "ebf0b68c4d6c02998b72a8fc7503d4afb7e0fbf28cd08a346726ddda3b20d1be",
+    "selection_file_sha256": "0fb81ac4430b7f1a78727248bb295e51f3a9ef38b8ff08ac47b5270e181cf2c0",
+    "prefix_manifest_sha256": "a19f4647a53a08d6fd2b2542f533c969e2ec4d6e82e16cb24adf675b30902552",
+    "implementation_sha256": {
+      "engine.py": "4c87437e6c2b91d030064f466e5713d82b2b571f4906fc3e7317c92eac2c6ae9",
+      "run.py": "2b0910864355e37d1e41551d20f086934a4f972899f6bc4595a13e44fbfbbcac",
+      "model.py": "ab88ac37b410bea1a1113524995a971d36b973293de7d5f89881ea7d7cee3e9b",
+      "data.py": "89297f58c577f6649915dab21ff8e20cdb73f28ce3dfe6ee9cf60c819370ba9c"
+    },
+    "checkpoint_sha256": "b3dcbccd8f7d1ecadf3ebb09b6218f1ddbaa799e1ac7f0a9cfb90df3162bca39",
+    "prefix_cache_sha256": "109ce76054342b1f00a9709a9ac213c30942da05cffbe9f74dd7392c91ab6bfb",
+    "software_versions": {
+      "python": "3.10.20",
+      "numpy": "2.2.6",
+      "torch": "2.5.1+cu124",
+      "cuda_runtime": "12.4"
+    },
+    "timing_source_sha256": "79c331e19bef17f16014b68eae4658c1846e75d9883463ad2952a85d0bc0ac87",
+    "measurement_environment": {
+      "cpu_model": "Intel(R) Core(TM) i9-14900HX",
+      "cpu_affinity": [
+        0,
+        2,
+        4,
+        6
+      ]
+    },
+    "system_load_by_repetition": [
+      {
+        "repetition": 0,
+        "start": [
+          7.5126953125,
+          7.62451171875,
+          7.73876953125
+        ],
+        "end": [
+          7.31103515625,
+          7.58056640625,
+          7.7236328125
+        ]
+      },
+      {
+        "repetition": 1,
+        "start": [
+          10.716796875,
+          8.5537109375,
+          8.04833984375
+        ],
+        "end": [
+          10.4189453125,
+          8.52783203125,
+          8.04248046875
+        ]
+      },
+      {
+        "repetition": 2,
+        "start": [
+          9.4306640625,
+          8.818359375,
+          8.20556640625
+        ],
+        "end": [
+          9.556640625,
+          8.85498046875,
+          8.220703125
+        ]
+      },
+      {
+        "repetition": 3,
+        "start": [
+          7.83984375,
+          8.51220703125,
+          8.17431640625
+        ],
+        "end": [
+          8.25341796875,
+          8.5869140625,
+          8.20068359375
+        ]
+      },
+      {
+        "repetition": 4,
+        "start": [
+          8.771484375,
+          8.6865234375,
+          8.30126953125
+        ],
+        "end": [
+          8.62939453125,
+          8.658203125,
+          8.2939453125
+        ]
+      },
+      {
+        "repetition": 5,
+        "start": [
+          8.564453125,
+          8.5126953125,
+          8.27685546875
+        ],
+        "end": [
+          9.736328125,
+          8.77392578125,
+          8.365234375
+        ]
+      },
+      {
+        "repetition": 6,
+        "start": [
+          9.47509765625,
+          8.974609375,
+          8.4873046875
+        ],
+        "end": [
+          9.517578125,
+          8.99169921875,
+          8.49560546875
+        ]
+      },
+      {
+        "repetition": 7,
+        "start": [
+          10.0400390625,
+          9.19677734375,
+          8.60009765625
+        ],
+        "end": [
+          9.95654296875,
+          9.193359375,
+          8.6025390625
+        ]
+      },
+      {
+        "repetition": 8,
+        "start": [
+          8.4560546875,
+          8.95751953125,
+          8.57177734375
+        ],
+        "end": [
+          8.01904296875,
+          8.8583984375,
+          8.54150390625
+        ]
+      },
+      {
+        "repetition": 9,
+        "start": [
+          8.294921875,
+          8.72998046875,
+          8.5205078125
+        ],
+        "end": [
+          8.4287109375,
+          8.740234375,
+          8.52587890625
+        ]
+      },
+      {
+        "repetition": 10,
+        "start": [
+          8.20361328125,
+          8.666015625,
+          8.509765625
+        ],
+        "end": [
+          8.66796875,
+          8.7548828125,
+          8.53955078125
+        ]
+      },
+      {
+        "repetition": 11,
+        "start": [
+          8.11767578125,
+          8.59521484375,
+          8.4931640625
+        ],
+        "end": [
+          8.1884765625,
+          8.60205078125,
+          8.49609375
+        ]
+      },
+      {
+        "repetition": 12,
+        "start": [
+          7.77392578125,
+          8.4814453125,
+          8.46142578125
+        ],
+        "end": [
+          7.6318359375,
+          8.43994140625,
+          8.44775390625
+        ]
+      },
+      {
+        "repetition": 13,
+        "start": [
+          10.294921875,
+          8.9716796875,
+          8.623046875
+        ],
+        "end": [
+          9.87060546875,
+          8.9052734375,
+          8.603515625
+        ]
+      }
+    ],
+    "raw_records_sha256": {
+      "cuda_h1_finetune_full_r0.json": "dfaa30372cacfa956882bd19b26e374c88d9e0b78489244af3d0a48a2928728d",
+      "cuda_h1_finetune_full_r1.json": "cae44c9f8214b1e23086fc0474c87d2f8c4ee6f604a66a2e4cae02b27a9a3b4a",
+      "cuda_h1_finetune_full_r2.json": "81f310570c0e809036eb4e04f00a59a35ffeb1e08454ae08eeae39a2e519cd63",
+      "cuda_h1_finetune_full_r3.json": "a5d6162e7d8917cfe3a181c7fb8543ab78b9bf9a9e573b901aa275b7a2726333",
+      "cuda_h1_finetune_full_r4.json": "1cefd19baa204f3ce94321c6bbe3ae66e9ce4bdfd41c3498e40f9cabbe68ef2a",
+      "cuda_h1_finetune_full_r5.json": "eb129661998681b61072d29a33902d78e843d789f1b76a145841418e46e7338a",
+      "cuda_h1_finetune_full_r6.json": "e9a10b87343bbb3481a67705869723aab21882508cbab7712c3d3ca636a11bb7",
+      "cuda_h1_finetune_full_r7.json": "58602b01234b7336e0702cc6387ed8b46f384f7d08f781ef0b3349f4bb8bda1a",
+      "cuda_h1_finetune_full_r8.json": "6ca07fd9b6db40147a0409d8166d462a04fc9ff9bc9948d919fbe59aef13e3c8",
+      "cuda_h1_finetune_full_r9.json": "d17131a98487e30dc66a854d15e97296cff1e8a2b4a9e721a0f254b703746732",
+      "cuda_h1_finetune_full_r10.json": "3b6948221fcd308529543275e14ba03df09b6c4f9f835bc3f08d802d9b8d3c94",
+      "cuda_h1_finetune_full_r11.json": "4bf8ec91e9ac04bff990c178d9ee7cf602c19098dcbf2f2d36327892e4f521ac",
+      "cuda_h1_finetune_full_r12.json": "8fa2973777f6faba31f9659129c5c55ff6c7e328f8acfb8502834dbec520d4d4",
+      "cuda_h1_finetune_full_r13.json": "c7d61f9d131bdf28813429dffec2565499c34b4c095005110ad3db373ea3d68f"
+    },
+    "first_s": 0.614478566184906,
+    "recurring_s": 0.4876199420541525,
+    "startup_first_forward_s": 0.35571705806069076,
+    "startup_gradient_s": 2.0800329204648733,
+    "startup_solver_s": 0.17378789151553065,
+    "max_peak_bytes": 565392384,
+    "max_increment_bytes": 543571456
+  },
+  {
+    "device": "cuda",
+    "task": "h1",
+    "method": "hdc_primal",
+    "repetitions": 14,
+    "complete_rotation": true,
+    "sessions": [
+      {
+        "session": "S6",
+        "first_runs": 2,
+        "recurring_runs": 12,
+        "first_s": 0.4006476424401626,
+        "recurring_s": 0.3321871190564707,
+        "max_peak_bytes": 537251840,
+        "max_increment_bytes": 515430912
+      },
+      {
+        "session": "S7",
+        "first_runs": 2,
+        "recurring_runs": 12,
+        "first_s": 0.45849100302439183,
+        "recurring_s": 0.34719270293135196,
+        "max_peak_bytes": 542595072,
+        "max_increment_bytes": 520774144
+      },
+      {
+        "session": "S8",
+        "first_runs": 2,
+        "recurring_runs": 12,
+        "first_s": 0.4119263885077089,
+        "recurring_s": 0.3324338044039905,
+        "max_peak_bytes": 538393600,
+        "max_increment_bytes": 516572672
+      },
+      {
+        "session": "S9",
+        "first_runs": 2,
+        "recurring_runs": 12,
+        "first_s": 0.40552667947486043,
+        "recurring_s": 0.3296616771258414,
+        "max_peak_bytes": 540492800,
+        "max_increment_bytes": 518671872
+      },
+      {
+        "session": "S10",
+        "first_runs": 2,
+        "recurring_runs": 12,
+        "first_s": 0.4367599366232753,
+        "recurring_s": 0.32828513951972127,
+        "max_peak_bytes": 535216128,
+        "max_increment_bytes": 513395200
+      },
+      {
+        "session": "S11",
+        "first_runs": 2,
+        "recurring_runs": 12,
+        "first_s": 0.44730562809854746,
+        "recurring_s": 0.3324078049045056,
+        "max_peak_bytes": 539045888,
+        "max_increment_bytes": 517224960
+      },
+      {
+        "session": "S12",
+        "first_runs": 2,
+        "recurring_runs": 12,
+        "first_s": 0.43493638606742024,
+        "recurring_s": 0.34544663701672107,
+        "max_peak_bytes": 545581056,
+        "max_increment_bytes": 523760128
+      }
+    ],
+    "threads": 4,
+    "configuration": {
+      "source": "state",
+      "dimension": 2048,
+      "scale": 1.0,
+      "lam": 3000.0
+    },
+    "benchmark_source_sha256": "45c9a876b3a7c47cbe04cef94674f6e2bea4cf66b193f8b4c11892271368d7c9",
+    "solver_source_sha256": "ebf0b68c4d6c02998b72a8fc7503d4afb7e0fbf28cd08a346726ddda3b20d1be",
+    "selection_file_sha256": "0fb81ac4430b7f1a78727248bb295e51f3a9ef38b8ff08ac47b5270e181cf2c0",
+    "prefix_manifest_sha256": "a19f4647a53a08d6fd2b2542f533c969e2ec4d6e82e16cb24adf675b30902552",
+    "implementation_sha256": {
+      "engine.py": "4c87437e6c2b91d030064f466e5713d82b2b571f4906fc3e7317c92eac2c6ae9",
+      "run.py": "2b0910864355e37d1e41551d20f086934a4f972899f6bc4595a13e44fbfbbcac",
+      "model.py": "ab88ac37b410bea1a1113524995a971d36b973293de7d5f89881ea7d7cee3e9b",
+      "data.py": "89297f58c577f6649915dab21ff8e20cdb73f28ce3dfe6ee9cf60c819370ba9c"
+    },
+    "checkpoint_sha256": "b3dcbccd8f7d1ecadf3ebb09b6218f1ddbaa799e1ac7f0a9cfb90df3162bca39",
+    "prefix_cache_sha256": "109ce76054342b1f00a9709a9ac213c30942da05cffbe9f74dd7392c91ab6bfb",
+    "software_versions": {
+      "python": "3.10.20",
+      "numpy": "2.2.6",
+      "torch": "2.5.1+cu124",
+      "cuda_runtime": "12.4"
+    },
+    "timing_source_sha256": "79c331e19bef17f16014b68eae4658c1846e75d9883463ad2952a85d0bc0ac87",
+    "measurement_environment": {
+      "cpu_model": "Intel(R) Core(TM) i9-14900HX",
+      "cpu_affinity": [
+        0,
+        2,
+        4,
+        6
+      ]
+    },
+    "system_load_by_repetition": [
+      {
+        "repetition": 0,
+        "start": [
+          7.6064453125,
+          7.6376953125,
+          7.74169921875
+        ],
+        "end": [
+          7.63818359375,
+          7.64404296875,
+          7.7431640625
+        ]
+      },
+      {
+        "repetition": 1,
+        "start": [
+          10.4658203125,
+          8.5693359375,
+          8.05859375
+        ],
+        "end": [
+          10.02783203125,
+          8.509765625,
+          8.0419921875
+        ]
+      },
+      {
+        "repetition": 2,
+        "start": [
+          9.67236328125,
+          8.890625,
+          8.23583984375
+        ],
+        "end": [
+          9.3779296875,
+          8.84228515625,
+          8.2236328125
+        ]
+      },
+      {
+        "repetition": 3,
+        "start": [
+          8.6337890625,
+          8.66064453125,
+          8.2265625
+        ],
+        "end": [
+          8.5830078125,
+          8.6494140625,
+          8.22509765625
+        ]
+      },
+      {
+        "repetition": 4,
+        "start": [
+          8.99951171875,
+          8.67431640625,
+          8.28125
+        ],
+        "end": [
+          8.91943359375,
+          8.6630859375,
+          8.279296875
+        ]
+      },
+      {
+        "repetition": 5,
+        "start": [
+          9.51708984375,
+          8.744140625,
+          8.357421875
+        ],
+        "end": [
+          9.1552734375,
+          8.681640625,
+          8.33935546875
+        ]
+      },
+      {
+        "repetition": 6,
+        "start": [
+          9.15576171875,
+          8.92529296875,
+          8.4765625
+        ],
+        "end": [
+          9.3837890625,
+          8.9765625,
+          8.49560546875
+        ]
+      },
+      {
+        "repetition": 7,
+        "start": [
+          9.6396484375,
+          9.14013671875,
+          8.58837890625
+        ],
+        "end": [
+          9.58837890625,
+          9.1376953125,
+          8.5908203125
+        ]
+      },
+      {
+        "repetition": 8,
+        "start": [
+          8.337890625,
+          8.91064453125,
+          8.560546875
+        ],
+        "end": [
+          8.55126953125,
+          8.94580078125,
+          8.57373046875
+        ]
+      },
+      {
+        "repetition": 9,
+        "start": [
+          7.5380859375,
+          8.662109375,
+          8.49072265625
+        ],
+        "end": [
+          7.9755859375,
+          8.734375,
+          8.51513671875
+        ]
+      },
+      {
+        "repetition": 10,
+        "start": [
+          8.2939453125,
+          8.67578125,
+          8.51513671875
+        ],
+        "end": [
+          8.26123046875,
+          8.654296875,
+          8.509765625
+        ]
+      },
+      {
+        "repetition": 11,
+        "start": [
+          8.25390625,
+          8.60888671875,
+          8.4990234375
+        ],
+        "end": [
+          8.31396484375,
+          8.61572265625,
+          8.501953125
+        ]
+      },
+      {
+        "repetition": 12,
+        "start": [
+          8.14208984375,
+          8.53271484375,
+          8.47802734375
+        ],
+        "end": [
+          7.72998046875,
+          8.4404296875,
+          8.4482421875
+        ]
+      },
+      {
+        "repetition": 13,
+        "start": [
+          10.12158203125,
+          8.9736328125,
+          8.62744140625
+        ],
+        "end": [
+          10.4912109375,
+          9.09033203125,
+          8.66943359375
+        ]
+      }
+    ],
+    "raw_records_sha256": {
+      "cuda_h1_hdc_primal_r0.json": "0785d5d775033df2a61f0ea9bf67567c37fbfcbf4aa36225e57e6e40e1cf494e",
+      "cuda_h1_hdc_primal_r1.json": "fb9631cfbf0b1324e23d50721f2d97c8f3392ec8879d379df3bd11cdabdf8091",
+      "cuda_h1_hdc_primal_r2.json": "a07505836a82d82b9c9bdd1126e6d6faf3248be17739eeac3afb989b74c22cd4",
+      "cuda_h1_hdc_primal_r3.json": "a664d0a1dbd5a7a2d404e76d320ad1a149841e60bea4b7159efbaede1ae0c34e",
+      "cuda_h1_hdc_primal_r4.json": "ebacfd31bc3cb80000ea925b71adc68079e9a95a944d410f80eb8be3050792b7",
+      "cuda_h1_hdc_primal_r5.json": "3dd9891b1cebeb132a2e818960e8c9418a5df470726b2dd6a22cc0d3dd6a3664",
+      "cuda_h1_hdc_primal_r6.json": "ff3e4118c06579ef383149be38916dc1b4d28c97f96c9ac3eb43ecdae5ce48b9",
+      "cuda_h1_hdc_primal_r7.json": "a70827a57b441570abcc5084887d55e68213779b5dd9bf547607aa11ceacb8ca",
+      "cuda_h1_hdc_primal_r8.json": "f4a3c9e1eb35b14a027a9e159085845bf1c7de80f6f66723980939a215f9ac09",
+      "cuda_h1_hdc_primal_r9.json": "1c0c6420b057384842ec697bb0f998cdf4a80a6696e932e3a5087600782511a1",
+      "cuda_h1_hdc_primal_r10.json": "b9ded5231bd9f3043f2147e6fb8d27f203f75bd14023971018be16fc7c9f41bc",
+      "cuda_h1_hdc_primal_r11.json": "69a2508bc5e32280182a4e74000490033fbc547093f4470d2744b8e972263c54",
+      "cuda_h1_hdc_primal_r12.json": "d950ef4aae3b665a22c70e74d1ee7cfd7df581f50b4d3a82dee3d3b6ad5dc646",
+      "cuda_h1_hdc_primal_r13.json": "591ba17d55e70eb8d02eae4c8d69908a0722b5442811e757a6ad8a6b21152ec3"
+    },
+    "first_s": 0.42794195203376667,
+    "recurring_s": 0.33537355499408605,
+    "startup_first_forward_s": 0.3468355300137773,
+    "startup_gradient_s": 2.016535240923986,
+    "startup_solver_s": 0.1684984100284055,
+    "max_peak_bytes": 545581056,
+    "max_increment_bytes": 523760128
+  },
+  {
+    "device": "cuda",
+    "task": "h1",
+    "method": "hdc",
+    "repetitions": 14,
+    "complete_rotation": true,
+    "sessions": [
+      {
+        "session": "S6",
+        "first_runs": 2,
+        "recurring_runs": 12,
+        "first_s": 0.22968856850638986,
+        "recurring_s": 0.16907754447311163,
+        "max_peak_bytes": 240742912,
+        "max_increment_bytes": 218921984
+      },
+      {
+        "session": "S7",
+        "first_runs": 2,
+        "recurring_runs": 12,
+        "first_s": 0.253673261962831,
+        "recurring_s": 0.19272259855642915,
+        "max_peak_bytes": 261712384,
+        "max_increment_bytes": 239891456
+      },
+      {
+        "session": "S8",
+        "first_runs": 2,
+        "recurring_runs": 12,
+        "first_s": 0.22700049553532153,
+        "recurring_s": 0.17291208053939044,
+        "max_peak_bytes": 243098112,
+        "max_increment_bytes": 221277184
+      },
+      {
+        "session": "S9",
+        "first_runs": 2,
+        "recurring_runs": 12,
+        "first_s": 0.27503168350085616,
+        "recurring_s": 0.17871433112304658,
+        "max_peak_bytes": 250282496,
+        "max_increment_bytes": 228461568
+      },
+      {
+        "session": "S10",
+        "first_runs": 2,
+        "recurring_runs": 12,
+        "first_s": 0.2346343285171315,
+        "recurring_s": 0.16477880254387856,
+        "max_peak_bytes": 232408576,
+        "max_increment_bytes": 210587648
+      },
+      {
+        "session": "S11",
+        "first_runs": 2,
+        "recurring_runs": 12,
+        "first_s": 0.2631333271274343,
+        "recurring_s": 0.18429749854840338,
+        "max_peak_bytes": 248833536,
+        "max_increment_bytes": 227012608
+      },
+      {
+        "session": "S12",
+        "first_runs": 2,
+        "recurring_runs": 12,
+        "first_s": 0.28558365593198687,
+        "recurring_s": 0.20400813047308475,
+        "max_peak_bytes": 275497472,
+        "max_increment_bytes": 253676544
+      }
+    ],
+    "threads": 4,
+    "configuration": {
+      "source": "state",
+      "dimension": 2048,
+      "scale": 1.0,
+      "lam": 3000.0
+    },
+    "benchmark_source_sha256": "45c9a876b3a7c47cbe04cef94674f6e2bea4cf66b193f8b4c11892271368d7c9",
+    "solver_source_sha256": "ebf0b68c4d6c02998b72a8fc7503d4afb7e0fbf28cd08a346726ddda3b20d1be",
+    "selection_file_sha256": "0fb81ac4430b7f1a78727248bb295e51f3a9ef38b8ff08ac47b5270e181cf2c0",
+    "prefix_manifest_sha256": "a19f4647a53a08d6fd2b2542f533c969e2ec4d6e82e16cb24adf675b30902552",
+    "implementation_sha256": {
+      "engine.py": "4c87437e6c2b91d030064f466e5713d82b2b571f4906fc3e7317c92eac2c6ae9",
+      "run.py": "2b0910864355e37d1e41551d20f086934a4f972899f6bc4595a13e44fbfbbcac",
+      "model.py": "ab88ac37b410bea1a1113524995a971d36b973293de7d5f89881ea7d7cee3e9b",
+      "data.py": "89297f58c577f6649915dab21ff8e20cdb73f28ce3dfe6ee9cf60c819370ba9c"
+    },
+    "checkpoint_sha256": "b3dcbccd8f7d1ecadf3ebb09b6218f1ddbaa799e1ac7f0a9cfb90df3162bca39",
+    "prefix_cache_sha256": "109ce76054342b1f00a9709a9ac213c30942da05cffbe9f74dd7392c91ab6bfb",
+    "software_versions": {
+      "python": "3.10.20",
+      "numpy": "2.2.6",
+      "torch": "2.5.1+cu124",
+      "cuda_runtime": "12.4"
+    },
+    "timing_source_sha256": "79c331e19bef17f16014b68eae4658c1846e75d9883463ad2952a85d0bc0ac87",
+    "measurement_environment": {
+      "cpu_model": "Intel(R) Core(TM) i9-14900HX",
+      "cpu_affinity": [
+        0,
+        2,
+        4,
+        6
+      ]
+    },
+    "system_load_by_repetition": [
+      {
+        "repetition": 0,
+        "start": [
+          7.7861328125,
+          7.66552734375,
+          7.75439453125
+        ],
+        "end": [
+          7.8837890625,
+          7.68798828125,
+          7.76123046875
+        ]
+      },
+      {
+        "repetition": 1,
+        "start": [
+          9.705078125,
+          8.4677734375,
+          8.03076171875
+        ],
+        "end": [
+          9.248046875,
+          8.3935546875,
+          8.0087890625
+        ]
+      },
+      {
+        "repetition": 2,
+        "start": [
+          9.02734375,
+          8.7783203125,
+          8.2060546875
+        ],
+        "end": [
+          8.54443359375,
+          8.68212890625,
+          8.177734375
+        ]
+      },
+      {
+        "repetition": 3,
+        "start": [
+          8.61669921875,
+          8.6552734375,
+          8.2294921875
+        ],
+        "end": [
+          9.1279296875,
+          8.7607421875,
+          8.26611328125
+        ]
+      },
+      {
+        "repetition": 4,
+        "start": [
+          9.48681640625,
+          8.78515625,
+          8.32080078125
+        ],
+        "end": [
+          9.36767578125,
+          8.77197265625,
+          8.31884765625
+        ]
+      },
+      {
+        "repetition": 5,
+        "start": [
+          8.236328125,
+          8.4658203125,
+          8.255859375
+        ],
+        "end": [
+          8.05712890625,
+          8.4248046875,
+          8.24365234375
+        ]
+      },
+      {
+        "repetition": 6,
+        "start": [
+          8.95263671875,
+          8.8935546875,
+          8.47119140625
+        ],
+        "end": [
+          8.7958984375,
+          8.86181640625,
+          8.462890625
+        ]
+      },
+      {
+        "repetition": 7,
+        "start": [
+          9.380859375,
+          9.10205078125,
+          8.58203125
+        ],
+        "end": [
+          9.8310546875,
+          9.2001953125,
+          8.61669921875
+        ]
+      },
+      {
+        "repetition": 8,
+        "start": [
+          8.3466796875,
+          8.896484375,
+          8.5595703125
+        ],
+        "end": [
+          8.07861328125,
+          8.83154296875,
+          8.5400390625
+        ]
+      },
+      {
+        "repetition": 9,
+        "start": [
+          8.45849609375,
+          8.822265625,
+          8.544921875
+        ],
+        "end": [
+          8.10107421875,
+          8.7421875,
+          8.5205078125
+        ]
+      },
+      {
+        "repetition": 10,
+        "start": [
+          8.474609375,
+          8.74462890625,
+          8.52880859375
+        ],
+        "end": [
+          8.59716796875,
+          8.765625,
+          8.537109375
+        ]
+      },
+      {
+        "repetition": 11,
+        "start": [
+          8.369140625,
+          8.62255859375,
+          8.5048828125
+        ],
+        "end": [
+          8.580078125,
+          8.662109375,
+          8.5185546875
+        ]
+      },
+      {
+        "repetition": 12,
+        "start": [
+          8.392578125,
+          8.56640625,
+          8.4892578125
+        ],
+        "end": [
+          8.28076171875,
+          8.5400390625,
+          8.48095703125
+        ]
+      },
+      {
+        "repetition": 13,
+        "start": [
+          10.4912109375,
+          9.09033203125,
+          8.66943359375
+        ],
+        "end": [
+          10.45166015625,
+          9.10546875,
+          8.6767578125
+        ]
+      }
+    ],
+    "raw_records_sha256": {
+      "cuda_h1_hdc_r0.json": "93cf8d19fbb32a366a2acf2136a2c096b93fffa97dca2ac1bafc180cf0b880e0",
+      "cuda_h1_hdc_r1.json": "f2a67f5172901f612fe60515cce73d089051f38030e0d00c5f24e92c66900e82",
+      "cuda_h1_hdc_r2.json": "988977ceab10852fffe81f4b17fe1f1e2b896a8804577c7a95bfc9b237ffa96e",
+      "cuda_h1_hdc_r3.json": "63bff8cf21c0159256fa808fb19c9df3b0c8e3b51f94eeece320084e1892aef4",
+      "cuda_h1_hdc_r4.json": "6f52cada93d4e16b980786d02893ce0e0e60d40162fe6bef2bc7560ed4ca8e6b",
+      "cuda_h1_hdc_r5.json": "40c2a68c69c906bda1308cdd5713e2d482ec3a8cc55f0b7ae64c8c6e72e4ff3d",
+      "cuda_h1_hdc_r6.json": "3f53f6cdb0512a39e983384d78fccad91af02abe6eb018253ebb47ce924aaab1",
+      "cuda_h1_hdc_r7.json": "8476119c1aaf95ae47ed811f835a281da9bfe2350b80459971146a1978a93383",
+      "cuda_h1_hdc_r8.json": "d6ca2f570ba40cfc38b7de2249b1b950d4018e33ea23e163cf76b5b502305d8c",
+      "cuda_h1_hdc_r9.json": "6f939dd0ad4c1ab52267a62af6a14125e1595f887f8240c31ac4b1df999b01ad",
+      "cuda_h1_hdc_r10.json": "e873a196b983740c0194fc3ee8fd9ee39f8ebd2ac3337a09d4318edd0749efe1",
+      "cuda_h1_hdc_r11.json": "691943c7fc8a4707a01c409509d49a61671c0355d9f6466f0a6e4544f686998c",
+      "cuda_h1_hdc_r12.json": "08d668dabe2d09dff335bd83a39e1f46a2f8325ca16985e95f7d57eb8de8cc17",
+      "cuda_h1_hdc_r13.json": "626e6c1337438a33eca64177060dad1ffc700c566a1d099b557a81dba3778959"
+    },
+    "first_s": 0.25267790301170734,
+    "recurring_s": 0.18093014089390635,
+    "startup_first_forward_s": 0.353336276486516,
+    "startup_gradient_s": 2.043656863970682,
+    "startup_solver_s": 0.16086382407229394,
+    "max_peak_bytes": 275497472,
+    "max_increment_bytes": 253676544
+  },
+  {
+    "device": "cuda",
+    "task": "h1",
+    "method": "readout_tag",
+    "repetitions": 14,
+    "complete_rotation": true,
+    "sessions": [
+      {
+        "session": "S6",
+        "first_runs": 2,
+        "recurring_runs": 12,
+        "first_s": 0.15395673853345215,
+        "recurring_s": 0.0886475145816803,
+        "max_peak_bytes": 63228928,
+        "max_increment_bytes": 41408000
+      },
+      {
+        "session": "S7",
+        "first_runs": 2,
+        "recurring_runs": 12,
+        "first_s": 0.17540389497298747,
+        "recurring_s": 0.08792631409596652,
+        "max_peak_bytes": 63228928,
+        "max_increment_bytes": 41408000
+      },
+      {
+        "session": "S8",
+        "first_runs": 2,
+        "recurring_runs": 12,
+        "first_s": 0.1594129764707759,
+        "recurring_s": 0.08782305393833667,
+        "max_peak_bytes": 63228928,
+        "max_increment_bytes": 41408000
+      },
+      {
+        "session": "S9",
+        "first_runs": 2,
+        "recurring_runs": 12,
+        "first_s": 0.1698163718683645,
+        "recurring_s": 0.0863650570390746,
+        "max_peak_bytes": 63228928,
+        "max_increment_bytes": 41408000
+      },
+      {
+        "session": "S10",
+        "first_runs": 2,
+        "recurring_runs": 12,
+        "first_s": 0.17354239197447896,
+        "recurring_s": 0.0786137644900009,
+        "max_peak_bytes": 63228928,
+        "max_increment_bytes": 41408000
+      },
+      {
+        "session": "S11",
+        "first_runs": 2,
+        "recurring_runs": 12,
+        "first_s": 0.17986649996601045,
+        "recurring_s": 0.0816488298587501,
+        "max_peak_bytes": 63228928,
+        "max_increment_bytes": 41408000
+      },
+      {
+        "session": "S12",
+        "first_runs": 2,
+        "recurring_runs": 12,
+        "first_s": 0.17427092895377427,
+        "recurring_s": 0.08550821093376726,
+        "max_peak_bytes": 63228928,
+        "max_increment_bytes": 41408000
+      }
+    ],
+    "threads": 4,
+    "configuration": {
+      "lr": 0.001,
+      "epochs": 20
+    },
+    "benchmark_source_sha256": "45c9a876b3a7c47cbe04cef94674f6e2bea4cf66b193f8b4c11892271368d7c9",
+    "solver_source_sha256": "ebf0b68c4d6c02998b72a8fc7503d4afb7e0fbf28cd08a346726ddda3b20d1be",
+    "selection_file_sha256": "0fb81ac4430b7f1a78727248bb295e51f3a9ef38b8ff08ac47b5270e181cf2c0",
+    "prefix_manifest_sha256": "a19f4647a53a08d6fd2b2542f533c969e2ec4d6e82e16cb24adf675b30902552",
+    "implementation_sha256": {
+      "engine.py": "4c87437e6c2b91d030064f466e5713d82b2b571f4906fc3e7317c92eac2c6ae9",
+      "run.py": "2b0910864355e37d1e41551d20f086934a4f972899f6bc4595a13e44fbfbbcac",
+      "model.py": "ab88ac37b410bea1a1113524995a971d36b973293de7d5f89881ea7d7cee3e9b",
+      "data.py": "89297f58c577f6649915dab21ff8e20cdb73f28ce3dfe6ee9cf60c819370ba9c"
+    },
+    "checkpoint_sha256": "b3dcbccd8f7d1ecadf3ebb09b6218f1ddbaa799e1ac7f0a9cfb90df3162bca39",
+    "prefix_cache_sha256": "109ce76054342b1f00a9709a9ac213c30942da05cffbe9f74dd7392c91ab6bfb",
+    "software_versions": {
+      "python": "3.10.20",
+      "numpy": "2.2.6",
+      "torch": "2.5.1+cu124",
+      "cuda_runtime": "12.4"
+    },
+    "timing_source_sha256": "79c331e19bef17f16014b68eae4658c1846e75d9883463ad2952a85d0bc0ac87",
+    "measurement_environment": {
+      "cpu_model": "Intel(R) Core(TM) i9-14900HX",
+      "cpu_affinity": [
+        0,
+        2,
+        4,
+        6
+      ]
+    },
+    "system_load_by_repetition": [
+      {
+        "repetition": 0,
+        "start": [
+          7.8828125,
+          7.697265625,
+          7.763671875
+        ],
+        "end": [
+          7.73193359375,
+          7.6689453125,
+          7.75390625
+        ]
+      },
+      {
+        "repetition": 1,
+        "start": [
+          10.3740234375,
+          8.41845703125,
+          7.99951171875
+        ],
+        "end": [
+          10.34375,
+          8.44482421875,
+          8.0107421875
+        ]
+      },
+      {
+        "repetition": 2,
+        "start": [
+          10.1640625,
+          8.9326171875,
+          8.2353515625
+        ],
+        "end": [
+          9.99072265625,
+          8.9169921875,
+          8.23388671875
+        ]
+      },
+      {
+        "repetition": 3,
+        "start": [
+          8.85986328125,
+          8.72265625,
+          8.26171875
+        ],
+        "end": [
+          8.63037109375,
+          8.67724609375,
+          8.24951171875
+        ]
+      },
+      {
+        "repetition": 4,
+        "start": [
+          9.63134765625,
+          8.84619140625,
+          8.34814453125
+        ],
+        "end": [
+          9.10009765625,
+          8.7490234375,
+          8.3193359375
+        ]
+      },
+      {
+        "repetition": 5,
+        "start": [
+          8.439453125,
+          8.4873046875,
+          8.26708984375
+        ],
+        "end": [
+          8.564453125,
+          8.5126953125,
+          8.27685546875
+        ]
+      },
+      {
+        "repetition": 6,
+        "start": [
+          9.13330078125,
+          8.8896484375,
+          8.455078125
+        ],
+        "end": [
+          9.603515625,
+          8.9912109375,
+          8.490234375
+        ]
+      },
+      {
+        "repetition": 7,
+        "start": [
+          10.97900390625,
+          9.3408203125,
+          8.6396484375
+        ],
+        "end": [
+          10.740234375,
+          9.318359375,
+          8.6357421875
+        ]
+      },
+      {
+        "repetition": 8,
+        "start": [
+          7.91259765625,
+          8.7705078125,
+          8.5234375
+        ],
+        "end": [
+          7.75927734375,
+          8.72412109375,
+          8.509765625
+        ]
+      },
+      {
+        "repetition": 9,
+        "start": [
+          8.146484375,
+          8.70849609375,
+          8.51220703125
+        ],
+        "end": [
+          8.294921875,
+          8.72998046875,
+          8.5205078125
+        ]
+      },
+      {
+        "repetition": 10,
+        "start": [
+          8.35791015625,
+          8.70703125,
+          8.5205078125
+        ],
+        "end": [
+          8.56982421875,
+          8.7451171875,
+          8.5341796875
+        ]
+      },
+      {
+        "repetition": 11,
+        "start": [
+          8.31396484375,
+          8.64990234375,
+          8.509765625
+        ],
+        "end": [
+          8.12841796875,
+          8.60546875,
+          8.49609375
+        ]
+      },
+      {
+        "repetition": 12,
+        "start": [
+          8.373046875,
+          8.61767578125,
+          8.5048828125
+        ],
+        "end": [
+          8.1025390625,
+          8.55712890625,
+          8.48583984375
+        ]
+      },
+      {
+        "repetition": 13,
+        "start": [
+          10.67236328125,
+          9.22900390625,
+          8.72509765625
+        ],
+        "end": [
+          10.1376953125,
+          9.14208984375,
+          8.69970703125
+        ]
+      }
+    ],
+    "raw_records_sha256": {
+      "cuda_h1_readout_tag_r0.json": "a297d579d00e8460f5549d370e18dbcc0d4278c6f37cc85f7f1da51a9f5fa035",
+      "cuda_h1_readout_tag_r1.json": "aa5c206d4a34b9bf3da84d14d7ca371f11eb8fbe34e8fe64e9a9eaea7020fce0",
+      "cuda_h1_readout_tag_r2.json": "b8fe1227d890832c631ddf19220894cc516b80a0e950a135e68ab498ea297ac7",
+      "cuda_h1_readout_tag_r3.json": "29e58e97dbc13022c21585fa8b77169fdc30075d255ee278336bd769992f166b",
+      "cuda_h1_readout_tag_r4.json": "3537eb4a4bfef83924d841f9302ae55d8582898c7afcf8379d7e55f2aa276f0c",
+      "cuda_h1_readout_tag_r5.json": "4b18fc182df83d4c3885cc2917a1ecde73a42d0ee507fab65cef85a2e47c7b8d",
+      "cuda_h1_readout_tag_r6.json": "a139deb2b5c0eb13fcd379bc4fab8df8b9c88681bf6b093c05829885aa968314",
+      "cuda_h1_readout_tag_r7.json": "adb8e2e751e998368752b69cedcea1ac19f7a8dc61f11f9d0cc85d7bc4b07935",
+      "cuda_h1_readout_tag_r8.json": "df2589c2a0aa58d1027357c677497888d0f4dfe7d9d8b326bbe463206b9b2bcf",
+      "cuda_h1_readout_tag_r9.json": "d811c1a254a02bdbac71ab0dd25933cd39f661a7c382de8f2b0a77dbcd153bfe",
+      "cuda_h1_readout_tag_r10.json": "3311eb977e9f9a1d2f4975384e65f3377e08189d6d551eb5cf598721dec5b99b",
+      "cuda_h1_readout_tag_r11.json": "5eaeaae0b372841e90a85ac7551ef0aabdc5d9cb33b85fc3ea04553b0624dfa9",
+      "cuda_h1_readout_tag_r12.json": "20c7045717290f3d9df220f385c938d80851c3d75330050bc8584d6120f82791",
+      "cuda_h1_readout_tag_r13.json": "88cd03006cf2bf3e291cd0ad716b9076e72083db4b4add66ca281f315de7809b"
+    },
+    "first_s": 0.16946711467712053,
+    "recurring_s": 0.08521896356251091,
+    "startup_first_forward_s": 0.33981071796733886,
+    "startup_gradient_s": 2.0029202505247667,
+    "startup_solver_s": 0.1847759544616565,
+    "max_peak_bytes": 63228928,
+    "max_increment_bytes": 41408000
+  },
+  {
+    "device": "cuda",
+    "task": "m1",
+    "method": "closed_linear",
+    "repetitions": 6,
+    "complete_rotation": true,
+    "sessions": [
+      {
+        "session": "20121004",
+        "first_runs": 2,
+        "recurring_runs": 4,
+        "first_s": 0.044504378573037684,
+        "recurring_s": 0.008031934034079313,
+        "max_peak_bytes": 53332480,
+        "max_increment_bytes": 33060352
+      },
+      {
+        "session": "20121017",
+        "first_runs": 2,
+        "recurring_runs": 4,
+        "first_s": 0.06176607450470328,
+        "recurring_s": 0.007532078423537314,
+        "max_peak_bytes": 52810752,
+        "max_increment_bytes": 32538624
+      },
+      {
+        "session": "20121024",
+        "first_runs": 2,
+        "recurring_runs": 4,
+        "first_s": 0.05718278652057052,
+        "recurring_s": 0.01124367443844676,
+        "max_peak_bytes": 59940352,
+        "max_increment_bytes": 39668224
+      }
+    ],
+    "threads": 4,
+    "configuration": {
+      "lam": 30.0
+    },
+    "benchmark_source_sha256": "45c9a876b3a7c47cbe04cef94674f6e2bea4cf66b193f8b4c11892271368d7c9",
+    "solver_source_sha256": "ebf0b68c4d6c02998b72a8fc7503d4afb7e0fbf28cd08a346726ddda3b20d1be",
+    "selection_file_sha256": "c2973ffa0b2c471bf4681e1615fca802f742919683ca1ee44792a1e37872be7d",
+    "prefix_manifest_sha256": "b998820f169a14b0b9dbd14592fb8b6e7a8f0d793c24ad09c29a300fade29ee8",
+    "implementation_sha256": {
+      "engine.py": "4c87437e6c2b91d030064f466e5713d82b2b571f4906fc3e7317c92eac2c6ae9",
+      "run.py": "2b0910864355e37d1e41551d20f086934a4f972899f6bc4595a13e44fbfbbcac",
+      "model.py": "ab88ac37b410bea1a1113524995a971d36b973293de7d5f89881ea7d7cee3e9b",
+      "data.py": "89297f58c577f6649915dab21ff8e20cdb73f28ce3dfe6ee9cf60c819370ba9c"
+    },
+    "checkpoint_sha256": "4d3ca7d2819d46426fde6563986d4ac3ece16512c9caed4d648913d90fcbbcc4",
+    "prefix_cache_sha256": "24c07d42e0979f768ad529603e8c9a3a70202ffdf07cb15b1af7e778e040cdcc",
+    "software_versions": {
+      "python": "3.10.20",
+      "numpy": "2.2.6",
+      "torch": "2.5.1+cu124",
+      "cuda_runtime": "12.4"
+    },
+    "timing_source_sha256": "79c331e19bef17f16014b68eae4658c1846e75d9883463ad2952a85d0bc0ac87",
+    "measurement_environment": {
+      "cpu_model": "Intel(R) Core(TM) i9-14900HX",
+      "cpu_affinity": [
+        0,
+        2,
+        4,
+        6
+      ]
+    },
+    "system_load_by_repetition": [
+      {
+        "repetition": 0,
+        "start": [
+          7.51513671875,
+          7.61328125,
+          7.73095703125
+        ],
+        "end": [
+          7.51513671875,
+          7.61328125,
+          7.73095703125
+        ]
+      },
+      {
+        "repetition": 1,
+        "start": [
+          8.98779296875,
+          8.353515625,
+          7.99755859375
+        ],
+        "end": [
+          8.90869140625,
+          8.34716796875,
+          7.998046875
+        ]
+      },
+      {
+        "repetition": 2,
+        "start": [
+          8.44287109375,
+          8.6845703125,
+          8.205078125
+        ],
+        "end": [
+          8.88818359375,
+          8.77294921875,
+          8.236328125
+        ]
+      },
+      {
+        "repetition": 3,
+        "start": [
+          8.86328125,
+          8.6865234375,
+          8.263671875
+        ],
+        "end": [
+          8.86328125,
+          8.6865234375,
+          8.263671875
+        ]
+      },
+      {
+        "repetition": 4,
+        "start": [
+          8.58154296875,
+          8.638671875,
+          8.2958984375
+        ],
+        "end": [
+          8.58154296875,
+          8.638671875,
+          8.2958984375
+        ]
+      },
+      {
+        "repetition": 5,
+        "start": [
+          9.28564453125,
+          8.7255859375,
+          8.35791015625
+        ],
+        "end": [
+          11.74560546875,
+          9.2451171875,
+          8.5283203125
+        ]
+      }
+    ],
+    "raw_records_sha256": {
+      "cuda_m1_closed_linear_r0.json": "cad88a9b6ecf02321655f2deabb6adfb7eb8dbc4228face0afddaceaf8968370",
+      "cuda_m1_closed_linear_r1.json": "a6be6eabcddca643a8965583bb7fffbee73ccc54b505cee3358ec00646e879f2",
+      "cuda_m1_closed_linear_r2.json": "7f566cd7261d8dbbb6ff2bbf1772a12daad37953586f1f9feb3eff9d7a64eb14",
+      "cuda_m1_closed_linear_r3.json": "9ea2e50ea8611471823b6ad378b4db622c38326d11072a92c1898cd8ad41100c",
+      "cuda_m1_closed_linear_r4.json": "929025082aae9ffeb70a6f56303023b1fe7d5b4cf782127977da82b4852b93f0",
+      "cuda_m1_closed_linear_r5.json": "5ef1c335428c8bbbb88fb0a16669e6e89cc6c3583091d6010d8edb4579b77119"
+    },
+    "first_s": 0.054484413199437164,
+    "recurring_s": 0.008935895632021129,
+    "startup_first_forward_s": 0.35801557160448283,
+    "startup_gradient_s": 2.0433996175415814,
+    "startup_solver_s": 0.18232969800010324,
+    "max_peak_bytes": 59940352,
+    "max_increment_bytes": 39668224
+  },
+  {
+    "device": "cuda",
+    "task": "m1",
+    "method": "finetune_full",
+    "repetitions": 6,
+    "complete_rotation": true,
+    "sessions": [
+      {
+        "session": "20121004",
+        "first_runs": 2,
+        "recurring_runs": 4,
+        "first_s": 0.12970927054993808,
+        "recurring_s": 0.036528688156977296,
+        "max_peak_bytes": 213988864,
+        "max_increment_bytes": 193716736
+      },
+      {
+        "session": "20121017",
+        "first_runs": 2,
+        "recurring_runs": 4,
+        "first_s": 0.1095918754581362,
+        "recurring_s": 0.03752849390730262,
+        "max_peak_bytes": 228436480,
+        "max_increment_bytes": 208164352
+      },
+      {
+        "session": "20121024",
+        "first_runs": 2,
+        "recurring_runs": 4,
+        "first_s": 0.1218704825732857,
+        "recurring_s": 0.0397488729795441,
+        "max_peak_bytes": 242384896,
+        "max_increment_bytes": 222112768
+      }
+    ],
+    "threads": 4,
+    "configuration": {
+      "lr": 3e-05,
+      "epochs": 2
+    },
+    "benchmark_source_sha256": "45c9a876b3a7c47cbe04cef94674f6e2bea4cf66b193f8b4c11892271368d7c9",
+    "solver_source_sha256": "ebf0b68c4d6c02998b72a8fc7503d4afb7e0fbf28cd08a346726ddda3b20d1be",
+    "selection_file_sha256": "c2973ffa0b2c471bf4681e1615fca802f742919683ca1ee44792a1e37872be7d",
+    "prefix_manifest_sha256": "b998820f169a14b0b9dbd14592fb8b6e7a8f0d793c24ad09c29a300fade29ee8",
+    "implementation_sha256": {
+      "engine.py": "4c87437e6c2b91d030064f466e5713d82b2b571f4906fc3e7317c92eac2c6ae9",
+      "run.py": "2b0910864355e37d1e41551d20f086934a4f972899f6bc4595a13e44fbfbbcac",
+      "model.py": "ab88ac37b410bea1a1113524995a971d36b973293de7d5f89881ea7d7cee3e9b",
+      "data.py": "89297f58c577f6649915dab21ff8e20cdb73f28ce3dfe6ee9cf60c819370ba9c"
+    },
+    "checkpoint_sha256": "4d3ca7d2819d46426fde6563986d4ac3ece16512c9caed4d648913d90fcbbcc4",
+    "prefix_cache_sha256": "24c07d42e0979f768ad529603e8c9a3a70202ffdf07cb15b1af7e778e040cdcc",
+    "software_versions": {
+      "python": "3.10.20",
+      "numpy": "2.2.6",
+      "torch": "2.5.1+cu124",
+      "cuda_runtime": "12.4"
+    },
+    "timing_source_sha256": "79c331e19bef17f16014b68eae4658c1846e75d9883463ad2952a85d0bc0ac87",
+    "measurement_environment": {
+      "cpu_model": "Intel(R) Core(TM) i9-14900HX",
+      "cpu_affinity": [
+        0,
+        2,
+        4,
+        6
+      ]
+    },
+    "system_load_by_repetition": [
+      {
+        "repetition": 0,
+        "start": [
+          8.2451171875,
+          7.76513671875,
+          7.7783203125
+        ],
+        "end": [
+          8.7060546875,
+          7.86865234375,
+          7.81201171875
+        ]
+      },
+      {
+        "repetition": 1,
+        "start": [
+          8.67578125,
+          8.31884765625,
+          7.99267578125
+        ],
+        "end": [
+          8.54150390625,
+          8.296875,
+          7.9873046875
+        ]
+      },
+      {
+        "repetition": 2,
+        "start": [
+          9.01220703125,
+          8.78369140625,
+          8.22216796875
+        ],
+        "end": [
+          9.09130859375,
+          8.80419921875,
+          8.23193359375
+        ]
+      },
+      {
+        "repetition": 3,
+        "start": [
+          8.63037109375,
+          8.67724609375,
+          8.24951171875
+        ],
+        "end": [
+          8.25927734375,
+          8.59912109375,
+          8.2265625
+        ]
+      },
+      {
+        "repetition": 4,
+        "start": [
+          8.34814453125,
+          8.58935546875,
+          8.28515625
+        ],
+        "end": [
+          8.23974609375,
+          8.5625,
+          8.27783203125
+        ]
+      },
+      {
+        "repetition": 5,
+        "start": [
+          10.5029296875,
+          9.08642578125,
+          8.48779296875
+        ],
+        "end": [
+          10.5029296875,
+          9.08642578125,
+          8.48779296875
+        ]
+      }
+    ],
+    "raw_records_sha256": {
+      "cuda_m1_finetune_full_r0.json": "2024924459fc578f39129836087ff5d9e137bbcaf33520c55e3503fccf0321b4",
+      "cuda_m1_finetune_full_r1.json": "7f2a4609aa390b4464135742985718e32e4056f2f2e5a67b92d4d820fb71725f",
+      "cuda_m1_finetune_full_r2.json": "62f7747d0f9cc6b1ded0ecd7c86876d0c8e4fcbe60433fbb03c5a1f49087b328",
+      "cuda_m1_finetune_full_r3.json": "9c1b016a40db1123d59d260f7b05861ea8eaac5213bbb8881fff616c21a06db4",
+      "cuda_m1_finetune_full_r4.json": "953048811ad78d445ef602e9bb61fc059d796ab5292bed7eba91d1df3a057ff5",
+      "cuda_m1_finetune_full_r5.json": "b4577fa05b2cb9fdf2c4b6677688203e30b988945beac13ceddbd239def8af08"
+    },
+    "first_s": 0.12039054286045332,
+    "recurring_s": 0.037935351681274675,
+    "startup_first_forward_s": 0.35168452840298414,
+    "startup_gradient_s": 1.9996978194685653,
+    "startup_solver_s": 0.1886142004514113,
+    "max_peak_bytes": 242384896,
+    "max_increment_bytes": 222112768
+  },
+  {
+    "device": "cuda",
+    "task": "m1",
+    "method": "hdc_primal",
+    "repetitions": 6,
+    "complete_rotation": true,
+    "sessions": [
+      {
+        "session": "20121004",
+        "first_runs": 2,
+        "recurring_runs": 4,
+        "first_s": 0.848190039396286,
+        "recurring_s": 0.8039559669559821,
+        "max_peak_bytes": 1726370304,
+        "max_increment_bytes": 1706098176
+      },
+      {
+        "session": "20121017",
+        "first_runs": 2,
+        "recurring_runs": 4,
+        "first_s": 0.8251413675025105,
+        "recurring_s": 0.7887747631175444,
+        "max_peak_bytes": 1726464512,
+        "max_increment_bytes": 1706192384
+      },
+      {
+        "session": "20121024",
+        "first_runs": 2,
+        "recurring_runs": 4,
+        "first_s": 0.8756689325673506,
+        "recurring_s": 0.7918381296331063,
+        "max_peak_bytes": 1728776192,
+        "max_increment_bytes": 1708504064
+      }
+    ],
+    "threads": 4,
+    "configuration": {
+      "source": "state",
+      "dimension": 4096,
+      "scale": 1.0,
+      "lam": 1000.0
+    },
+    "benchmark_source_sha256": "45c9a876b3a7c47cbe04cef94674f6e2bea4cf66b193f8b4c11892271368d7c9",
+    "solver_source_sha256": "ebf0b68c4d6c02998b72a8fc7503d4afb7e0fbf28cd08a346726ddda3b20d1be",
+    "selection_file_sha256": "c2973ffa0b2c471bf4681e1615fca802f742919683ca1ee44792a1e37872be7d",
+    "prefix_manifest_sha256": "b998820f169a14b0b9dbd14592fb8b6e7a8f0d793c24ad09c29a300fade29ee8",
+    "implementation_sha256": {
+      "engine.py": "4c87437e6c2b91d030064f466e5713d82b2b571f4906fc3e7317c92eac2c6ae9",
+      "run.py": "2b0910864355e37d1e41551d20f086934a4f972899f6bc4595a13e44fbfbbcac",
+      "model.py": "ab88ac37b410bea1a1113524995a971d36b973293de7d5f89881ea7d7cee3e9b",
+      "data.py": "89297f58c577f6649915dab21ff8e20cdb73f28ce3dfe6ee9cf60c819370ba9c"
+    },
+    "checkpoint_sha256": "4d3ca7d2819d46426fde6563986d4ac3ece16512c9caed4d648913d90fcbbcc4",
+    "prefix_cache_sha256": "24c07d42e0979f768ad529603e8c9a3a70202ffdf07cb15b1af7e778e040cdcc",
+    "software_versions": {
+      "python": "3.10.20",
+      "numpy": "2.2.6",
+      "torch": "2.5.1+cu124",
+      "cuda_runtime": "12.4"
+    },
+    "timing_source_sha256": "79c331e19bef17f16014b68eae4658c1846e75d9883463ad2952a85d0bc0ac87",
+    "measurement_environment": {
+      "cpu_model": "Intel(R) Core(TM) i9-14900HX",
+      "cpu_affinity": [
+        0,
+        2,
+        4,
+        6
+      ]
+    },
+    "system_load_by_repetition": [
+      {
+        "repetition": 0,
+        "start": [
+          8.7060546875,
+          7.86865234375,
+          7.81201171875
+        ],
+        "end": [
+          8.5849609375,
+          7.87255859375,
+          7.81396484375
+        ]
+      },
+      {
+        "repetition": 1,
+        "start": [
+          8.41796875,
+          8.27490234375,
+          7.98193359375
+        ],
+        "end": [
+          8.30419921875,
+          8.25341796875,
+          7.9765625
+        ]
+      },
+      {
+        "repetition": 2,
+        "start": [
+          9.00390625,
+          8.79052734375,
+          8.23046875
+        ],
+        "end": [
+          9.083984375,
+          8.81103515625,
+          8.240234375
+        ]
+      },
+      {
+        "repetition": 3,
+        "start": [
+          7.91796875,
+          8.5224609375,
+          8.20361328125
+        ],
+        "end": [
+          7.76416015625,
+          8.48046875,
+          8.19140625
+        ]
+      },
+      {
+        "repetition": 4,
+        "start": [
+          8.33837890625,
+          8.59716796875,
+          8.27587890625
+        ],
+        "end": [
+          8.4716796875,
+          8.62060546875,
+          8.28515625
+        ]
+      },
+      {
+        "repetition": 5,
+        "start": [
+          9.90185546875,
+          8.9853515625,
+          8.4580078125
+        ],
+        "end": [
+          9.66943359375,
+          8.9521484375,
+          8.44970703125
+        ]
+      }
+    ],
+    "raw_records_sha256": {
+      "cuda_m1_hdc_primal_r0.json": "bd16a0791c70961d5af6c4578dba8e45f729d3ba260160b1beb4722652108090",
+      "cuda_m1_hdc_primal_r1.json": "e97d034b660ad358d31a2a5fe914a2deca1020ab80e4f1a0880349067cef2674",
+      "cuda_m1_hdc_primal_r2.json": "12be924bd603c7be6523c3afc850aa96e4b21fe0f9f25ecc7eb6e543705d2122",
+      "cuda_m1_hdc_primal_r3.json": "b8cf3c461152ecee558d6e226b85d83055f4e7408cd2168da946a98c92fff370",
+      "cuda_m1_hdc_primal_r4.json": "af9bf9a5544c45d9c74f520b66d609aaaace5baadced57d3d3d148b4788529ff",
+      "cuda_m1_hdc_primal_r5.json": "abb37548e8300021648868329a8c00757ba48f4cef90de89ee407772c1ad6992"
+    },
+    "first_s": 0.8496667798220491,
+    "recurring_s": 0.7948562865688776,
+    "startup_first_forward_s": 0.36284491408150643,
+    "startup_gradient_s": 2.0638327915221453,
+    "startup_solver_s": 0.17861330695450306,
+    "max_peak_bytes": 1728776192,
+    "max_increment_bytes": 1708504064
+  },
+  {
+    "device": "cuda",
+    "task": "m1",
+    "method": "hdc",
+    "repetitions": 6,
+    "complete_rotation": true,
+    "sessions": [
+      {
+        "session": "20121004",
+        "first_runs": 2,
+        "recurring_runs": 4,
+        "first_s": 0.09394397411961108,
+        "recurring_s": 0.05268116248771548,
+        "max_peak_bytes": 78616064,
+        "max_increment_bytes": 58343936
+      },
+      {
+        "session": "20121017",
+        "first_runs": 2,
+        "recurring_runs": 4,
+        "first_s": 0.10780894290655851,
+        "recurring_s": 0.05541547748725861,
+        "max_peak_bytes": 78651904,
+        "max_increment_bytes": 58379776
+      },
+      {
+        "session": "20121024",
+        "first_runs": 2,
+        "recurring_runs": 4,
+        "first_s": 0.09501606097910553,
+        "recurring_s": 0.08421232202090323,
+        "max_peak_bytes": 80381440,
+        "max_increment_bytes": 60109312
+      }
+    ],
+    "threads": 4,
+    "configuration": {
+      "source": "state",
+      "dimension": 4096,
+      "scale": 1.0,
+      "lam": 1000.0
+    },
+    "benchmark_source_sha256": "45c9a876b3a7c47cbe04cef94674f6e2bea4cf66b193f8b4c11892271368d7c9",
+    "solver_source_sha256": "ebf0b68c4d6c02998b72a8fc7503d4afb7e0fbf28cd08a346726ddda3b20d1be",
+    "selection_file_sha256": "c2973ffa0b2c471bf4681e1615fca802f742919683ca1ee44792a1e37872be7d",
+    "prefix_manifest_sha256": "b998820f169a14b0b9dbd14592fb8b6e7a8f0d793c24ad09c29a300fade29ee8",
+    "implementation_sha256": {
+      "engine.py": "4c87437e6c2b91d030064f466e5713d82b2b571f4906fc3e7317c92eac2c6ae9",
+      "run.py": "2b0910864355e37d1e41551d20f086934a4f972899f6bc4595a13e44fbfbbcac",
+      "model.py": "ab88ac37b410bea1a1113524995a971d36b973293de7d5f89881ea7d7cee3e9b",
+      "data.py": "89297f58c577f6649915dab21ff8e20cdb73f28ce3dfe6ee9cf60c819370ba9c"
+    },
+    "checkpoint_sha256": "4d3ca7d2819d46426fde6563986d4ac3ece16512c9caed4d648913d90fcbbcc4",
+    "prefix_cache_sha256": "24c07d42e0979f768ad529603e8c9a3a70202ffdf07cb15b1af7e778e040cdcc",
+    "software_versions": {
+      "python": "3.10.20",
+      "numpy": "2.2.6",
+      "torch": "2.5.1+cu124",
+      "cuda_runtime": "12.4"
+    },
+    "timing_source_sha256": "79c331e19bef17f16014b68eae4658c1846e75d9883463ad2952a85d0bc0ac87",
+    "measurement_environment": {
+      "cpu_model": "Intel(R) Core(TM) i9-14900HX",
+      "cpu_affinity": [
+        0,
+        2,
+        4,
+        6
+      ]
+    },
+    "system_load_by_repetition": [
+      {
+        "repetition": 0,
+        "start": [
+          7.5068359375,
+          7.61669921875,
+          7.7333984375
+        ],
+        "end": [
+          7.3857421875,
+          7.58984375,
+          7.7236328125
+        ]
+      },
+      {
+        "repetition": 1,
+        "start": [
+          8.30419921875,
+          8.25341796875,
+          7.9765625
+        ],
+        "end": [
+          11.2431640625,
+          8.86376953125,
+          8.17578125
+        ]
+      },
+      {
+        "repetition": 2,
+        "start": [
+          8.9169921875,
+          8.78076171875,
+          8.2333984375
+        ],
+        "end": [
+          8.9169921875,
+          8.78076171875,
+          8.2333984375
+        ]
+      },
+      {
+        "repetition": 3,
+        "start": [
+          8.103515625,
+          8.5390625,
+          8.2119140625
+        ],
+        "end": [
+          8.416015625,
+          8.5966796875,
+          8.232421875
+        ]
+      },
+      {
+        "repetition": 4,
+        "start": [
+          8.43359375,
+          8.60986328125,
+          8.283203125
+        ],
+        "end": [
+          8.71923828125,
+          8.66650390625,
+          8.30322265625
+        ]
+      },
+      {
+        "repetition": 5,
+        "start": [
+          9.22314453125,
+          8.70361328125,
+          8.3486328125
+        ],
+        "end": [
+          9.28564453125,
+          8.7255859375,
+          8.35791015625
+        ]
+      }
+    ],
+    "raw_records_sha256": {
+      "cuda_m1_hdc_r0.json": "c7a72ff87f9d3c55deebeabe548e53551dfa048838c1e5d252d3bc15f3b006bb",
+      "cuda_m1_hdc_r1.json": "02fe685ae5ad510bd6ea32f72526e67b6233adc870a72edbe638ab2d435b5a4b",
+      "cuda_m1_hdc_r2.json": "f93d025a950700e28a453fb26a34a8fa49493ac63e6fd22f003717be24bba2b5",
+      "cuda_m1_hdc_r3.json": "95e50b268669b4b12ccc044c2d2191089de6cc02c46db8844f659d191c0ff8fc",
+      "cuda_m1_hdc_r4.json": "f45c3f78371c47587ab8ca68128a308caebe213c1b7d13d93b02569456e4dcd1",
+      "cuda_m1_hdc_r5.json": "c7b1dd307a209a0df4fc7ed74dfb04c6008ecb6b5cae6ae77ae69e012ba3ca2d"
+    },
+    "first_s": 0.09892299266842504,
+    "recurring_s": 0.06410298733195911,
+    "startup_first_forward_s": 0.37026107753627,
+    "startup_gradient_s": 2.090478402446024,
+    "startup_solver_s": 0.17836047906894237,
+    "max_peak_bytes": 80381440,
+    "max_increment_bytes": 60109312
+  },
+  {
+    "device": "cuda",
+    "task": "m1",
+    "method": "readout_tag",
+    "repetitions": 6,
+    "complete_rotation": true,
+    "sessions": [
+      {
+        "session": "20121004",
+        "first_runs": 2,
+        "recurring_runs": 4,
+        "first_s": 0.22427014645654708,
+        "recurring_s": 0.15179736155550927,
+        "max_peak_bytes": 53653504,
+        "max_increment_bytes": 33381376
+      },
+      {
+        "session": "20121017",
+        "first_runs": 2,
+        "recurring_runs": 4,
+        "first_s": 0.22689657798036933,
+        "recurring_s": 0.1494666354265064,
+        "max_peak_bytes": 53131776,
+        "max_increment_bytes": 32859648
+      },
+      {
+        "session": "20121024",
+        "first_runs": 2,
+        "recurring_runs": 4,
+        "first_s": 0.22156974498648196,
+        "recurring_s": 0.14590782299637794,
+        "max_peak_bytes": 60261376,
+        "max_increment_bytes": 39989248
+      }
+    ],
+    "threads": 4,
+    "configuration": {
+      "lr": 0.001,
+      "epochs": 40
+    },
+    "benchmark_source_sha256": "45c9a876b3a7c47cbe04cef94674f6e2bea4cf66b193f8b4c11892271368d7c9",
+    "solver_source_sha256": "ebf0b68c4d6c02998b72a8fc7503d4afb7e0fbf28cd08a346726ddda3b20d1be",
+    "selection_file_sha256": "c2973ffa0b2c471bf4681e1615fca802f742919683ca1ee44792a1e37872be7d",
+    "prefix_manifest_sha256": "b998820f169a14b0b9dbd14592fb8b6e7a8f0d793c24ad09c29a300fade29ee8",
+    "implementation_sha256": {
+      "engine.py": "4c87437e6c2b91d030064f466e5713d82b2b571f4906fc3e7317c92eac2c6ae9",
+      "run.py": "2b0910864355e37d1e41551d20f086934a4f972899f6bc4595a13e44fbfbbcac",
+      "model.py": "ab88ac37b410bea1a1113524995a971d36b973293de7d5f89881ea7d7cee3e9b",
+      "data.py": "89297f58c577f6649915dab21ff8e20cdb73f28ce3dfe6ee9cf60c819370ba9c"
+    },
+    "checkpoint_sha256": "4d3ca7d2819d46426fde6563986d4ac3ece16512c9caed4d648913d90fcbbcc4",
+    "prefix_cache_sha256": "24c07d42e0979f768ad529603e8c9a3a70202ffdf07cb15b1af7e778e040cdcc",
+    "software_versions": {
+      "python": "3.10.20",
+      "numpy": "2.2.6",
+      "torch": "2.5.1+cu124",
+      "cuda_runtime": "12.4"
+    },
+    "timing_source_sha256": "79c331e19bef17f16014b68eae4658c1846e75d9883463ad2952a85d0bc0ac87",
+    "measurement_environment": {
+      "cpu_model": "Intel(R) Core(TM) i9-14900HX",
+      "cpu_affinity": [
+        0,
+        2,
+        4,
+        6
+      ]
+    },
+    "system_load_by_repetition": [
+      {
+        "repetition": 0,
+        "start": [
+          7.63427734375,
+          7.63671875,
+          7.73779296875
+        ],
+        "end": [
+          7.74365234375,
+          7.65966796875,
+          7.74462890625
+        ]
+      },
+      {
+        "repetition": 1,
+        "start": [
+          8.99609375,
+          8.375,
+          8.00927734375
+        ],
+        "end": [
+          8.99609375,
+          8.375,
+          8.00927734375
+        ]
+      },
+      {
+        "repetition": 2,
+        "start": [
+          9.1875,
+          8.81396484375,
+          8.22900390625
+        ],
+        "end": [
+          9.1875,
+          8.81396484375,
+          8.22900390625
+        ]
+      },
+      {
+        "repetition": 3,
+        "start": [
+          8.3935546875,
+          8.591796875,
+          8.2353515625
+        ],
+        "end": [
+          8.20166015625,
+          8.54833984375,
+          8.22314453125
+        ]
+      },
+      {
+        "repetition": 4,
+        "start": [
+          8.775390625,
+          8.67822265625,
+          8.310546875
+        ],
+        "end": [
+          8.552734375,
+          8.63330078125,
+          8.2978515625
+        ]
+      },
+      {
+        "repetition": 5,
+        "start": [
+          11.125,
+          9.15771484375,
+          8.50390625
+        ],
+        "end": [
+          10.63427734375,
+          9.08837890625,
+          8.48486328125
+        ]
+      }
+    ],
+    "raw_records_sha256": {
+      "cuda_m1_readout_tag_r0.json": "91142f47203affac691595fd529334fc82b214b0db69431f909f9c7043a6f294",
+      "cuda_m1_readout_tag_r1.json": "d22b942432b4414a53beeedfd6721a17b68533f72399085be4ce4158c6055096",
+      "cuda_m1_readout_tag_r2.json": "4d015316b12bffc3b14f8fd0773e830d3c128f61371d432d05d8b5a28790df89",
+      "cuda_m1_readout_tag_r3.json": "3c6572558fa52cd9d16085c7b1b9c1c35d3ffc6068b6982383f74b1e90a1edd2",
+      "cuda_m1_readout_tag_r4.json": "58f62ab2d93446049be27774293e9a3f86472ff965fd5fd0b84dbdadc952ad91",
+      "cuda_m1_readout_tag_r5.json": "9b59872de5dc78f175c1340798dd1ff43950913e261e815a814c7fd5a38a00d7"
+    },
+    "first_s": 0.22424548980779946,
+    "recurring_s": 0.1490572733261312,
+    "startup_first_forward_s": 0.34919993742369115,
+    "startup_gradient_s": 2.0404204699443653,
+    "startup_solver_s": 0.16847447294276208,
+    "max_peak_bytes": 60261376,
+    "max_increment_bytes": 39989248
+  },
+  {
+    "device": "cuda",
+    "task": "m2",
+    "method": "closed_linear",
+    "repetitions": 8,
+    "complete_rotation": true,
+    "sessions": [
+      {
+        "session": "20201030",
+        "first_runs": 2,
+        "recurring_runs": 6,
+        "first_s": 0.04301460599526763,
+        "recurring_s": 0.01155361148994416,
+        "max_peak_bytes": 60725760,
+        "max_increment_bytes": 39813120
+      },
+      {
+        "session": "20201118",
+        "first_runs": 2,
+        "recurring_runs": 6,
+        "first_s": 0.05533432599622756,
+        "recurring_s": 0.008644642191939056,
+        "max_peak_bytes": 45230080,
+        "max_increment_bytes": 24317440
+      },
+      {
+        "session": "20201119",
+        "first_runs": 2,
+        "recurring_runs": 6,
+        "first_s": 0.05051085294689983,
+        "recurring_s": 0.008674642420373857,
+        "max_peak_bytes": 50332672,
+        "max_increment_bytes": 29420032
+      },
+      {
+        "session": "20201124",
+        "first_runs": 2,
+        "recurring_runs": 6,
+        "first_s": 0.055210956023074687,
+        "recurring_s": 0.011026790016330779,
+        "max_peak_bytes": 60589056,
+        "max_increment_bytes": 39676416
+      }
+    ],
+    "threads": 4,
+    "configuration": {
+      "lam": 30.0
+    },
+    "benchmark_source_sha256": "45c9a876b3a7c47cbe04cef94674f6e2bea4cf66b193f8b4c11892271368d7c9",
+    "solver_source_sha256": "ebf0b68c4d6c02998b72a8fc7503d4afb7e0fbf28cd08a346726ddda3b20d1be",
+    "selection_file_sha256": "7d40a483bbad5a7f772b46fe2ab5b531c20028a22f70dd34f49ca531493c28f3",
+    "prefix_manifest_sha256": "388efa7c3b4456a1edf6830ca3904d301ef874c736b17281e23571e9598dce67",
+    "implementation_sha256": {
+      "engine.py": "4c87437e6c2b91d030064f466e5713d82b2b571f4906fc3e7317c92eac2c6ae9",
+      "run.py": "2b0910864355e37d1e41551d20f086934a4f972899f6bc4595a13e44fbfbbcac",
+      "model.py": "ab88ac37b410bea1a1113524995a971d36b973293de7d5f89881ea7d7cee3e9b",
+      "data.py": "89297f58c577f6649915dab21ff8e20cdb73f28ce3dfe6ee9cf60c819370ba9c"
+    },
+    "checkpoint_sha256": "ed7de3ea05da21f43ec0e7e314afbefaa68c2f1f879c09f3c52455c4be07a34c",
+    "prefix_cache_sha256": "ef1439bd61dd59ebb432132eed965508a5ee6775d2207dbe80154f323e38c6fa",
+    "software_versions": {
+      "python": "3.10.20",
+      "numpy": "2.2.6",
+      "torch": "2.5.1+cu124",
+      "cuda_runtime": "12.4"
+    },
+    "timing_source_sha256": "79c331e19bef17f16014b68eae4658c1846e75d9883463ad2952a85d0bc0ac87",
+    "measurement_environment": {
+      "cpu_model": "Intel(R) Core(TM) i9-14900HX",
+      "cpu_affinity": [
+        0,
+        2,
+        4,
+        6
+      ]
+    },
+    "system_load_by_repetition": [
+      {
+        "repetition": 0,
+        "start": [
+          8.74853515625,
+          7.92724609375,
+          7.83251953125
+        ],
+        "end": [
+          8.6083984375,
+          7.91162109375,
+          7.82763671875
+        ]
+      },
+      {
+        "repetition": 1,
+        "start": [
+          11.0634765625,
+          8.8662109375,
+          8.1806640625
+        ],
+        "end": [
+          11.138671875,
+          8.91845703125,
+          8.20166015625
+        ]
+      },
+      {
+        "repetition": 2,
+        "start": [
+          7.99951171875,
+          8.564453125,
+          8.18798828125
+        ],
+        "end": [
+          8.0,
+          8.5546875,
+          8.1865234375
+        ]
+      },
+      {
+        "repetition": 3,
+        "start": [
+          8.62646484375,
+          8.5888671875,
+          8.24658203125
+        ],
+        "end": [
+          8.62646484375,
+          8.5888671875,
+          8.24658203125
+        ]
+      },
+      {
+        "repetition": 4,
+        "start": [
+          7.55908203125,
+          8.380859375,
+          8.2236328125
+        ],
+        "end": [
+          7.55908203125,
+          8.380859375,
+          8.2236328125
+        ]
+      },
+      {
+        "repetition": 5,
+        "start": [
+          9.03759765625,
+          8.83837890625,
+          8.41796875
+        ],
+        "end": [
+          9.75537109375,
+          8.99072265625,
+          8.4697265625
+        ]
+      },
+      {
+        "repetition": 6,
+        "start": [
+          8.49169921875,
+          8.79736328125,
+          8.44384765625
+        ],
+        "end": [
+          8.4521484375,
+          8.78369140625,
+          8.44140625
+        ]
+      },
+      {
+        "repetition": 7,
+        "start": [
+          8.91064453125,
+          9.05908203125,
+          8.60009765625
+        ],
+        "end": [
+          8.75732421875,
+          9.0244140625,
+          8.59130859375
+        ]
+      }
+    ],
+    "raw_records_sha256": {
+      "cuda_m2_closed_linear_r0.json": "90814fff12fa5f9e41567f8ddbb5dd8d19d0125d0f503cde682ddb3187ccdcfb",
+      "cuda_m2_closed_linear_r1.json": "708965f643a6805f503314b74e275f36149a8b8dfec1273d3c4a33a967a74246",
+      "cuda_m2_closed_linear_r2.json": "de46f85bed4c1913daa611116ed8a3b607ba89ff3f081f0849386db6d41db983",
+      "cuda_m2_closed_linear_r3.json": "c3aa7cb1839c253eba5f4e050958a38a78f47be0e839496212b1c6b61e977a61",
+      "cuda_m2_closed_linear_r4.json": "774900bd1959ac12809a36e3efae73391a3c915d805e7055aebc174f450fbea4",
+      "cuda_m2_closed_linear_r5.json": "e8f45831f93105812aff33b4c311b75e1591ea7a608595ca4e81057bdc4b733a",
+      "cuda_m2_closed_linear_r6.json": "703b535963746093400d15fe90b806313c05ff1e2c3f6f3cf1ba761d3c15b20a",
+      "cuda_m2_closed_linear_r7.json": "5bb3f1a97c16713ff94a9f247422884617ce111f2e3786f86d2d5d5d159bba86"
+    },
+    "first_s": 0.05101768524036743,
+    "recurring_s": 0.009974921529646963,
+    "startup_first_forward_s": 0.35857803153339773,
+    "startup_gradient_s": 2.021519373403862,
+    "startup_solver_s": 0.18092211603652686,
+    "max_peak_bytes": 60725760,
+    "max_increment_bytes": 39813120
+  },
+  {
+    "device": "cuda",
+    "task": "m2",
+    "method": "finetune_full",
+    "repetitions": 8,
+    "complete_rotation": true,
+    "sessions": [
+      {
+        "session": "20201030",
+        "first_runs": 2,
+        "recurring_runs": 6,
+        "first_s": 1.8298129360191524,
+        "recurring_s": 1.6828649145318195,
+        "max_peak_bytes": 509731840,
+        "max_increment_bytes": 488819200
+      },
+      {
+        "session": "20201118",
+        "first_runs": 2,
+        "recurring_runs": 6,
+        "first_s": 1.1311036279657856,
+        "recurring_s": 1.0467799024190754,
+        "max_peak_bytes": 239282176,
+        "max_increment_bytes": 218369536
+      },
+      {
+        "session": "20201119",
+        "first_runs": 2,
+        "recurring_runs": 6,
+        "first_s": 1.1239218401024118,
+        "recurring_s": 1.1195523421047255,
+        "max_peak_bytes": 288983552,
+        "max_increment_bytes": 268070912
+      },
+      {
+        "session": "20201124",
+        "first_runs": 2,
+        "recurring_runs": 6,
+        "first_s": 1.5596529649337754,
+        "recurring_s": 1.4831004885490984,
+        "max_peak_bytes": 433241600,
+        "max_increment_bytes": 412328960
+      }
+    ],
+    "threads": 4,
+    "configuration": {
+      "lr": 3e-06,
+      "epochs": 80
+    },
+    "benchmark_source_sha256": "45c9a876b3a7c47cbe04cef94674f6e2bea4cf66b193f8b4c11892271368d7c9",
+    "solver_source_sha256": "ebf0b68c4d6c02998b72a8fc7503d4afb7e0fbf28cd08a346726ddda3b20d1be",
+    "selection_file_sha256": "7d40a483bbad5a7f772b46fe2ab5b531c20028a22f70dd34f49ca531493c28f3",
+    "prefix_manifest_sha256": "388efa7c3b4456a1edf6830ca3904d301ef874c736b17281e23571e9598dce67",
+    "implementation_sha256": {
+      "engine.py": "4c87437e6c2b91d030064f466e5713d82b2b571f4906fc3e7317c92eac2c6ae9",
+      "run.py": "2b0910864355e37d1e41551d20f086934a4f972899f6bc4595a13e44fbfbbcac",
+      "model.py": "ab88ac37b410bea1a1113524995a971d36b973293de7d5f89881ea7d7cee3e9b",
+      "data.py": "89297f58c577f6649915dab21ff8e20cdb73f28ce3dfe6ee9cf60c819370ba9c"
+    },
+    "checkpoint_sha256": "ed7de3ea05da21f43ec0e7e314afbefaa68c2f1f879c09f3c52455c4be07a34c",
+    "prefix_cache_sha256": "ef1439bd61dd59ebb432132eed965508a5ee6775d2207dbe80154f323e38c6fa",
+    "software_versions": {
+      "python": "3.10.20",
+      "numpy": "2.2.6",
+      "torch": "2.5.1+cu124",
+      "cuda_runtime": "12.4"
+    },
+    "timing_source_sha256": "79c331e19bef17f16014b68eae4658c1846e75d9883463ad2952a85d0bc0ac87",
+    "measurement_environment": {
+      "cpu_model": "Intel(R) Core(TM) i9-14900HX",
+      "cpu_affinity": [
+        0,
+        2,
+        4,
+        6
+      ]
+    },
+    "system_load_by_repetition": [
+      {
+        "repetition": 0,
+        "start": [
+          8.12060546875,
+          7.83154296875,
+          7.8017578125
+        ],
+        "end": [
+          7.94775390625,
+          7.8037109375,
+          7.79296875
+        ]
+      },
+      {
+        "repetition": 1,
+        "start": [
+          10.88330078125,
+          8.93798828125,
+          8.2158203125
+        ],
+        "end": [
+          10.2060546875,
+          8.857421875,
+          8.19677734375
+        ]
+      },
+      {
+        "repetition": 2,
+        "start": [
+          8.45654296875,
+          8.681640625,
+          8.2119140625
+        ],
+        "end": [
+          8.52734375,
+          8.69140625,
+          8.22021484375
+        ]
+      },
+      {
+        "repetition": 3,
+        "start": [
+          8.18505859375,
+          8.5390625,
+          8.2216796875
+        ],
+        "end": [
+          7.935546875,
+          8.4716796875,
+          8.20263671875
+        ]
+      },
+      {
+        "repetition": 4,
+        "start": [
+          7.828125,
+          8.39599609375,
+          8.23095703125
+        ],
+        "end": [
+          8.236328125,
+          8.4658203125,
+          8.255859375
+        ]
+      },
+      {
+        "repetition": 5,
+        "start": [
+          9.41162109375,
+          8.94140625,
+          8.45849609375
+        ],
+        "end": [
+          8.96044921875,
+          8.8603515625,
+          8.43701171875
+        ]
+      },
+      {
+        "repetition": 6,
+        "start": [
+          8.89794921875,
+          8.8720703125,
+          8.47412109375
+        ],
+        "end": [
+          9.06787109375,
+          8.90966796875,
+          8.49072265625
+        ]
+      },
+      {
+        "repetition": 7,
+        "start": [
+          9.47607421875,
+          9.15576171875,
+          8.61474609375
+        ],
+        "end": [
+          9.10107421875,
+          9.08447265625,
+          8.59716796875
+        ]
+      }
+    ],
+    "raw_records_sha256": {
+      "cuda_m2_finetune_full_r0.json": "76f75416de81c77852de3f9ba7aec054cea8136c0b60f1e310a8787adf5a9d20",
+      "cuda_m2_finetune_full_r1.json": "064d006f0fa49a8783150fe0f0fbe33b70e84f43b443c9e9965ded4a8f8357ec",
+      "cuda_m2_finetune_full_r2.json": "686cc61d93a0fadd70b350fccb9e5484e57faf49667166f0c132a062dce77ed9",
+      "cuda_m2_finetune_full_r3.json": "e4315329122e617977c484a53fd6276fd22f41f2010386c7e4e55981cdea8b2e",
+      "cuda_m2_finetune_full_r4.json": "3276286d20334b2b2dcb2c6f51f1d9554b447aeb7624a45c6dad9e8405be6809",
+      "cuda_m2_finetune_full_r5.json": "ebeed0176544e9899f408e923dc616080eb473c8eab3d722c3bc3af4561a2cb8",
+      "cuda_m2_finetune_full_r6.json": "3efe87a7b0957816bd75d9423a459f4c8df36cac7bfc67fa8ee33e16fe0d18cb",
+      "cuda_m2_finetune_full_r7.json": "9000eeee5877e39fb541d32c86acccb606ea72bc9698df9ce1ed9e9b99b99ca7"
+    },
+    "first_s": 1.4111228422552813,
+    "recurring_s": 1.3330744119011797,
+    "startup_first_forward_s": 0.35683261801023036,
+    "startup_gradient_s": 2.0747902394505218,
+    "startup_solver_s": 0.1910930200247094,
+    "max_peak_bytes": 509731840,
+    "max_increment_bytes": 488819200
+  },
+  {
+    "device": "cuda",
+    "task": "m2",
+    "method": "hdc_primal",
+    "repetitions": 8,
+    "complete_rotation": true,
+    "sessions": [
+      {
+        "session": "20201030",
+        "first_runs": 2,
+        "recurring_runs": 6,
+        "first_s": 0.43050676060374826,
+        "recurring_s": 0.35226738650817424,
+        "max_peak_bytes": 545317376,
+        "max_increment_bytes": 524404736
+      },
+      {
+        "session": "20201118",
+        "first_runs": 2,
+        "recurring_runs": 6,
+        "first_s": 0.3229969064705074,
+        "recurring_s": 0.21270419692154974,
+        "max_peak_bytes": 495693824,
+        "max_increment_bytes": 474781184
+      },
+      {
+        "session": "20201119",
+        "first_runs": 2,
+        "recurring_runs": 6,
+        "first_s": 0.3849053250160068,
+        "recurring_s": 0.24980621493887156,
+        "max_peak_bytes": 505977856,
+        "max_increment_bytes": 485065216
+      },
+      {
+        "session": "20201124",
+        "first_runs": 2,
+        "recurring_runs": 6,
+        "first_s": 0.39878725353628397,
+        "recurring_s": 0.32319668447598815,
+        "max_peak_bytes": 532227072,
+        "max_increment_bytes": 511314432
+      }
+    ],
+    "threads": 4,
+    "configuration": {
+      "source": "state",
+      "dimension": 2048,
+      "scale": 1.0,
+      "lam": 1000.0
+    },
+    "benchmark_source_sha256": "45c9a876b3a7c47cbe04cef94674f6e2bea4cf66b193f8b4c11892271368d7c9",
+    "solver_source_sha256": "ebf0b68c4d6c02998b72a8fc7503d4afb7e0fbf28cd08a346726ddda3b20d1be",
+    "selection_file_sha256": "7d40a483bbad5a7f772b46fe2ab5b531c20028a22f70dd34f49ca531493c28f3",
+    "prefix_manifest_sha256": "388efa7c3b4456a1edf6830ca3904d301ef874c736b17281e23571e9598dce67",
+    "implementation_sha256": {
+      "engine.py": "4c87437e6c2b91d030064f466e5713d82b2b571f4906fc3e7317c92eac2c6ae9",
+      "run.py": "2b0910864355e37d1e41551d20f086934a4f972899f6bc4595a13e44fbfbbcac",
+      "model.py": "ab88ac37b410bea1a1113524995a971d36b973293de7d5f89881ea7d7cee3e9b",
+      "data.py": "89297f58c577f6649915dab21ff8e20cdb73f28ce3dfe6ee9cf60c819370ba9c"
+    },
+    "checkpoint_sha256": "ed7de3ea05da21f43ec0e7e314afbefaa68c2f1f879c09f3c52455c4be07a34c",
+    "prefix_cache_sha256": "ef1439bd61dd59ebb432132eed965508a5ee6775d2207dbe80154f323e38c6fa",
+    "software_versions": {
+      "python": "3.10.20",
+      "numpy": "2.2.6",
+      "torch": "2.5.1+cu124",
+      "cuda_runtime": "12.4"
+    },
+    "timing_source_sha256": "79c331e19bef17f16014b68eae4658c1846e75d9883463ad2952a85d0bc0ac87",
+    "measurement_environment": {
+      "cpu_model": "Intel(R) Core(TM) i9-14900HX",
+      "cpu_affinity": [
+        0,
+        2,
+        4,
+        6
+      ]
+    },
+    "system_load_by_repetition": [
+      {
+        "repetition": 0,
+        "start": [
+          10.8349609375,
+          8.40478515625,
+          7.98779296875
+        ],
+        "end": [
+          10.8349609375,
+          8.40478515625,
+          7.98779296875
+        ]
+      },
+      {
+        "repetition": 1,
+        "start": [
+          10.109375,
+          8.85986328125,
+          8.201171875
+        ],
+        "end": [
+          9.9404296875,
+          8.84521484375,
+          8.19970703125
+        ]
+      },
+      {
+        "repetition": 2,
+        "start": [
+          8.32470703125,
+          8.646484375,
+          8.2080078125
+        ],
+        "end": [
+          8.37890625,
+          8.65283203125,
+          8.21240234375
+        ]
+      },
+      {
+        "repetition": 3,
+        "start": [
+          7.935546875,
+          8.4716796875,
+          8.20263671875
+        ],
+        "end": [
+          8.10107421875,
+          8.4970703125,
+          8.21240234375
+        ]
+      },
+      {
+        "repetition": 4,
+        "start": [
+          8.23974609375,
+          8.5625,
+          8.27783203125
+        ],
+        "end": [
+          7.97998046875,
+          8.5029296875,
+          8.259765625
+        ]
+      },
+      {
+        "repetition": 5,
+        "start": [
+          8.56298828125,
+          8.779296875,
+          8.4130859375
+        ],
+        "end": [
+          8.4375,
+          8.74951171875,
+          8.4052734375
+        ]
+      },
+      {
+        "repetition": 6,
+        "start": [
+          8.90185546875,
+          8.8779296875,
+          8.482421875
+        ],
+        "end": [
+          8.74951171875,
+          8.8466796875,
+          8.47412109375
+        ]
+      },
+      {
+        "repetition": 7,
+        "start": [
+          9.65380859375,
+          9.19970703125,
+          8.63720703125
+        ],
+        "end": [
+          9.28076171875,
+          9.1298828125,
+          8.6171875
+        ]
+      }
+    ],
+    "raw_records_sha256": {
+      "cuda_m2_hdc_primal_r0.json": "42c71412d2b34f09cc4e4b81ed53f0205713ca8e8b45a425ebdf64645831e2fd",
+      "cuda_m2_hdc_primal_r1.json": "126a9540051cb95bb5e7aa3a4ac6d599673e17617ef88a19292fa8a3571f8d29",
+      "cuda_m2_hdc_primal_r2.json": "8ee8812422b61eb097e3f3380c0e2ef8c8e15013e86d49c7b96c37f69c93cd95",
+      "cuda_m2_hdc_primal_r3.json": "d00f79836844056106a82a5f4503f9316ba1f4f2b4bb9b67c9fa80107d247fc7",
+      "cuda_m2_hdc_primal_r4.json": "6ea0c28995433c546a9ea58ca132067e3bc118094c5d1fb7dcbea11f210f2260",
+      "cuda_m2_hdc_primal_r5.json": "55223fb71f363ea608f139794df3e3ce1cbf3aea5e9b977ca82b8ba0ce7b5e12",
+      "cuda_m2_hdc_primal_r6.json": "e1fcd354f6b2e370fd8d6a2f2b15c6abeee18656b2d2fc96420b465e5d5f4ff6",
+      "cuda_m2_hdc_primal_r7.json": "7999810601d60bf0e80c9adff22b8fa024757e38386a857de723534273a5e827"
+    },
+    "first_s": 0.3842990614066366,
+    "recurring_s": 0.2844936207111459,
+    "startup_first_forward_s": 0.36241167807020247,
+    "startup_gradient_s": 1.9594092350453138,
+    "startup_solver_s": 0.1681991231162101,
+    "max_peak_bytes": 545317376,
+    "max_increment_bytes": 524404736
+  },
+  {
+    "device": "cuda",
+    "task": "m2",
+    "method": "hdc",
+    "repetitions": 8,
+    "complete_rotation": true,
+    "sessions": [
+      {
+        "session": "20201030",
+        "first_runs": 2,
+        "recurring_runs": 6,
+        "first_s": 0.2677368780132383,
+        "recurring_s": 0.2098316791234538,
+        "max_peak_bytes": 286718976,
+        "max_increment_bytes": 265806336
+      },
+      {
+        "session": "20201118",
+        "first_runs": 2,
+        "recurring_runs": 6,
+        "first_s": 0.09694875008426607,
+        "recurring_s": 0.06610502547118813,
+        "max_peak_bytes": 105164288,
+        "max_increment_bytes": 84251648
+      },
+      {
+        "session": "20201119",
+        "first_runs": 2,
+        "recurring_runs": 6,
+        "first_s": 0.13114021462388337,
+        "recurring_s": 0.08714126143604517,
+        "max_peak_bytes": 133071360,
+        "max_increment_bytes": 112158720
+      },
+      {
+        "session": "20201124",
+        "first_runs": 2,
+        "recurring_runs": 6,
+        "first_s": 0.23288053704891354,
+        "recurring_s": 0.17662169702816755,
+        "max_peak_bytes": 229577216,
+        "max_increment_bytes": 208664576
+      }
+    ],
+    "threads": 4,
+    "configuration": {
+      "source": "state",
+      "dimension": 2048,
+      "scale": 1.0,
+      "lam": 1000.0
+    },
+    "benchmark_source_sha256": "45c9a876b3a7c47cbe04cef94674f6e2bea4cf66b193f8b4c11892271368d7c9",
+    "solver_source_sha256": "ebf0b68c4d6c02998b72a8fc7503d4afb7e0fbf28cd08a346726ddda3b20d1be",
+    "selection_file_sha256": "7d40a483bbad5a7f772b46fe2ab5b531c20028a22f70dd34f49ca531493c28f3",
+    "prefix_manifest_sha256": "388efa7c3b4456a1edf6830ca3904d301ef874c736b17281e23571e9598dce67",
+    "implementation_sha256": {
+      "engine.py": "4c87437e6c2b91d030064f466e5713d82b2b571f4906fc3e7317c92eac2c6ae9",
+      "run.py": "2b0910864355e37d1e41551d20f086934a4f972899f6bc4595a13e44fbfbbcac",
+      "model.py": "ab88ac37b410bea1a1113524995a971d36b973293de7d5f89881ea7d7cee3e9b",
+      "data.py": "89297f58c577f6649915dab21ff8e20cdb73f28ce3dfe6ee9cf60c819370ba9c"
+    },
+    "checkpoint_sha256": "ed7de3ea05da21f43ec0e7e314afbefaa68c2f1f879c09f3c52455c4be07a34c",
+    "prefix_cache_sha256": "ef1439bd61dd59ebb432132eed965508a5ee6775d2207dbe80154f323e38c6fa",
+    "software_versions": {
+      "python": "3.10.20",
+      "numpy": "2.2.6",
+      "torch": "2.5.1+cu124",
+      "cuda_runtime": "12.4"
+    },
+    "timing_source_sha256": "79c331e19bef17f16014b68eae4658c1846e75d9883463ad2952a85d0bc0ac87",
+    "measurement_environment": {
+      "cpu_model": "Intel(R) Core(TM) i9-14900HX",
+      "cpu_affinity": [
+        0,
+        2,
+        4,
+        6
+      ]
+    },
+    "system_load_by_repetition": [
+      {
+        "repetition": 0,
+        "start": [
+          8.5849609375,
+          7.87255859375,
+          7.81396484375
+        ],
+        "end": [
+          8.3779296875,
+          7.84130859375,
+          7.80419921875
+        ]
+      },
+      {
+        "repetition": 1,
+        "start": [
+          9.9404296875,
+          8.84521484375,
+          8.19970703125
+        ],
+        "end": [
+          10.265625,
+          8.93115234375,
+          8.23095703125
+        ]
+      },
+      {
+        "repetition": 2,
+        "start": [
+          8.34814453125,
+          8.6416015625,
+          8.2109375
+        ],
+        "end": [
+          8.34814453125,
+          8.6416015625,
+          8.2109375
+        ]
+      },
+      {
+        "repetition": 3,
+        "start": [
+          8.0927734375,
+          8.48876953125,
+          8.2109375
+        ],
+        "end": [
+          8.24560546875,
+          8.51416015625,
+          8.220703125
+        ]
+      },
+      {
+        "repetition": 4,
+        "start": [
+          7.5810546875,
+          8.4111328125,
+          8.2314453125
+        ],
+        "end": [
+          7.69482421875,
+          8.42138671875,
+          8.23583984375
+        ]
+      },
+      {
+        "repetition": 5,
+        "start": [
+          9.21533203125,
+          8.86962890625,
+          8.42578125
+        ],
+        "end": [
+          9.03759765625,
+          8.83837890625,
+          8.41796875
+        ]
+      },
+      {
+        "repetition": 6,
+        "start": [
+          8.74951171875,
+          8.8466796875,
+          8.47412109375
+        ],
+        "end": [
+          11.41259765625,
+          9.3974609375,
+          8.654296875
+        ]
+      },
+      {
+        "repetition": 7,
+        "start": [
+          9.28076171875,
+          9.1298828125,
+          8.6171875
+        ],
+        "end": [
+          9.33837890625,
+          9.14453125,
+          8.625
+        ]
+      }
+    ],
+    "raw_records_sha256": {
+      "cuda_m2_hdc_r0.json": "0933d4729ee32170e8769526a29a2e42e696e6687e8c39f64b3e1e1b72f21221",
+      "cuda_m2_hdc_r1.json": "1ad982655c42daf1337f14dfaadf0bc819b5577a57e0b106b693b40aa5f03a6c",
+      "cuda_m2_hdc_r2.json": "fae3abc204561470e019a4da63897e129a57046a5d7d1b5da9bca00ca8aeff2a",
+      "cuda_m2_hdc_r3.json": "d335c945e0cd627495f0ae3693233bc548b78339979c591e534a38a29f9477d0",
+      "cuda_m2_hdc_r4.json": "668d0b39b0c9f4a685d8b3cab4ae94f3f4caa3364dda727ef421e33e42873a5a",
+      "cuda_m2_hdc_r5.json": "1d1f2a63602d7be3dd8562302c2978ef72a02c0fd2e3a28d1e0ec8c68ee760dd",
+      "cuda_m2_hdc_r6.json": "2a3007af9d2975091ed749c15e5462589c9e6fb7e0220d5de85e497b4563533d",
+      "cuda_m2_hdc_r7.json": "5238c571f89fa67da43dd1691cbde517a3ae9015329ad1b9422ead2d7d8a3dfc"
+    },
+    "first_s": 0.18217659494257532,
+    "recurring_s": 0.13492491576471366,
+    "startup_first_forward_s": 0.3381621880689636,
+    "startup_gradient_s": 2.0663557399529964,
+    "startup_solver_s": 0.19117319700308144,
+    "max_peak_bytes": 286718976,
+    "max_increment_bytes": 265806336
+  },
+  {
+    "device": "cuda",
+    "task": "m2",
+    "method": "readout_tag",
+    "repetitions": 8,
+    "complete_rotation": true,
+    "sessions": [
+      {
+        "session": "20201030",
+        "first_runs": 2,
+        "recurring_runs": 6,
+        "first_s": 0.12947926798369735,
+        "recurring_s": 0.04808334249537438,
+        "max_peak_bytes": 61086720,
+        "max_increment_bytes": 40174080
+      },
+      {
+        "session": "20201118",
+        "first_runs": 2,
+        "recurring_runs": 6,
+        "first_s": 0.12247862294316292,
+        "recurring_s": 0.04468027502298355,
+        "max_peak_bytes": 45591040,
+        "max_increment_bytes": 24678400
+      },
+      {
+        "session": "20201119",
+        "first_runs": 2,
+        "recurring_runs": 6,
+        "first_s": 0.12018141790758818,
+        "recurring_s": 0.04672967235092074,
+        "max_peak_bytes": 50693632,
+        "max_increment_bytes": 29780992
+      },
+      {
+        "session": "20201124",
+        "first_runs": 2,
+        "recurring_runs": 6,
+        "first_s": 0.11777110595721751,
+        "recurring_s": 0.049928061896935105,
+        "max_peak_bytes": 60950016,
+        "max_increment_bytes": 40037376
+      }
+    ],
+    "threads": 4,
+    "configuration": {
+      "lr": 0.003,
+      "epochs": 10
+    },
+    "benchmark_source_sha256": "45c9a876b3a7c47cbe04cef94674f6e2bea4cf66b193f8b4c11892271368d7c9",
+    "solver_source_sha256": "ebf0b68c4d6c02998b72a8fc7503d4afb7e0fbf28cd08a346726ddda3b20d1be",
+    "selection_file_sha256": "7d40a483bbad5a7f772b46fe2ab5b531c20028a22f70dd34f49ca531493c28f3",
+    "prefix_manifest_sha256": "388efa7c3b4456a1edf6830ca3904d301ef874c736b17281e23571e9598dce67",
+    "implementation_sha256": {
+      "engine.py": "4c87437e6c2b91d030064f466e5713d82b2b571f4906fc3e7317c92eac2c6ae9",
+      "run.py": "2b0910864355e37d1e41551d20f086934a4f972899f6bc4595a13e44fbfbbcac",
+      "model.py": "ab88ac37b410bea1a1113524995a971d36b973293de7d5f89881ea7d7cee3e9b",
+      "data.py": "89297f58c577f6649915dab21ff8e20cdb73f28ce3dfe6ee9cf60c819370ba9c"
+    },
+    "checkpoint_sha256": "ed7de3ea05da21f43ec0e7e314afbefaa68c2f1f879c09f3c52455c4be07a34c",
+    "prefix_cache_sha256": "ef1439bd61dd59ebb432132eed965508a5ee6775d2207dbe80154f323e38c6fa",
+    "software_versions": {
+      "python": "3.10.20",
+      "numpy": "2.2.6",
+      "torch": "2.5.1+cu124",
+      "cuda_runtime": "12.4"
+    },
+    "timing_source_sha256": "79c331e19bef17f16014b68eae4658c1846e75d9883463ad2952a85d0bc0ac87",
+    "measurement_environment": {
+      "cpu_model": "Intel(R) Core(TM) i9-14900HX",
+      "cpu_affinity": [
+        0,
+        2,
+        4,
+        6
+      ]
+    },
+    "system_load_by_repetition": [
+      {
+        "repetition": 0,
+        "start": [
+          8.6083984375,
+          7.91162109375,
+          7.82763671875
+        ],
+        "end": [
+          8.4794921875,
+          7.896484375,
+          7.82275390625
+        ]
+      },
+      {
+        "repetition": 1,
+        "start": [
+          11.04736328125,
+          8.9365234375,
+          8.21142578125
+        ],
+        "end": [
+          11.04736328125,
+          8.9365234375,
+          8.21142578125
+        ]
+      },
+      {
+        "repetition": 2,
+        "start": [
+          8.49658203125,
+          8.693359375,
+          8.21337890625
+        ],
+        "end": [
+          8.49658203125,
+          8.693359375,
+          8.21337890625
+        ]
+      },
+      {
+        "repetition": 3,
+        "start": [
+          8.81689453125,
+          8.62890625,
+          8.26171875
+        ],
+        "end": [
+          8.912109375,
+          8.65185546875,
+          8.271484375
+        ]
+      },
+      {
+        "repetition": 4,
+        "start": [
+          7.35400390625,
+          8.32470703125,
+          8.2060546875
+        ],
+        "end": [
+          7.72607421875,
+          8.3857421875,
+          8.2265625
+        ]
+      },
+      {
+        "repetition": 5,
+        "start": [
+          9.53466796875,
+          8.95751953125,
+          8.46142578125
+        ],
+        "end": [
+          9.41162109375,
+          8.94140625,
+          8.45849609375
+        ]
+      },
+      {
+        "repetition": 6,
+        "start": [
+          8.9765625,
+          8.88720703125,
+          8.47705078125
+        ],
+        "end": [
+          8.9765625,
+          8.88720703125,
+          8.47705078125
+        ]
+      },
+      {
+        "repetition": 7,
+        "start": [
+          9.43017578125,
+          9.14111328125,
+          8.60693359375
+        ],
+        "end": [
+          9.43017578125,
+          9.14111328125,
+          8.60693359375
+        ]
+      }
+    ],
+    "raw_records_sha256": {
+      "cuda_m2_readout_tag_r0.json": "745ecd217667033a77c68c65d9263ceb16425588f14e1a49d11350175f7e0a6a",
+      "cuda_m2_readout_tag_r1.json": "a947dffb3c0bb1a34960f33cd84f4d9b39c7629612f9f4d47f1418ea6e877041",
+      "cuda_m2_readout_tag_r2.json": "994523fb1497b54a9d4e12e07f46017c95a3717c69576d6cc32d7b80205eb1e7",
+      "cuda_m2_readout_tag_r3.json": "a84ef7241647bdf83f1bd306ded6c204e8d8602749fdc06046af54830032368b",
+      "cuda_m2_readout_tag_r4.json": "281c281e168d6e8810d3eb27ac51eec4fb60b4830ffa6eb39bd1c631b4265f25",
+      "cuda_m2_readout_tag_r5.json": "8c6026a089cfe4cdc9e4b5ee08b48dfdaa38448647489a42a011c3796045daa4",
+      "cuda_m2_readout_tag_r6.json": "670c20c058b1bf581a5fb39c833929ef8d50b7ba1f053f871da9dd92a25b1fb3",
+      "cuda_m2_readout_tag_r7.json": "0e95413d6a026c19a42dfde93d8cf5242cba61c705921a35af3ef6f71aaf6d82"
+    },
+    "first_s": 0.12247760369791649,
+    "recurring_s": 0.047355337941553444,
+    "startup_first_forward_s": 0.3488382425857708,
+    "startup_gradient_s": 1.9766886164434254,
+    "startup_solver_s": 0.16605020151473582,
+    "max_peak_bytes": 61086720,
+    "max_increment_bytes": 40174080
+  }
+]

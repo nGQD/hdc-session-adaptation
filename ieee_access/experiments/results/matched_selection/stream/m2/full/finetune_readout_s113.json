@@ -1,0 +1,259 @@
+{
+ "task": "m2",
+ "method": "finetune_readout",
+ "seed": 113,
+ "rng_seed": 113,
+ "variant": "full",
+ "backbone": {
+  "macs": {
+   "encode": 1023488,
+   "head": 90368
+  },
+  "info": {
+   "losses": [
+    0.2801363170146942,
+    0.2608800530433655,
+    0.23798097670078278,
+    0.21403644979000092,
+    0.19293944537639618,
+    0.17584726214408875,
+    0.16359370946884155,
+    0.15269295871257782,
+    0.1450638473033905,
+    0.13739484548568726,
+    0.1311264932155609,
+    0.1251906305551529,
+    0.12040731310844421,
+    0.11550111323595047,
+    0.11259616911411285,
+    0.10975778102874756,
+    0.1058574765920639,
+    0.10326284170150757,
+    0.10051196813583374,
+    0.09797082841396332,
+    0.09616902470588684,
+    0.0940888375043869,
+    0.09253694117069244,
+    0.09173886477947235,
+    0.08903267979621887,
+    0.08920621871948242,
+    0.08783209323883057,
+    0.08614137768745422,
+    0.0854010060429573,
+    0.08301651477813721,
+    0.08327099680900574,
+    0.08224036544561386,
+    0.08229255676269531,
+    0.08075615763664246,
+    0.08068136870861053,
+    0.0798308402299881,
+    0.08043032139539719,
+    0.07869601249694824,
+    0.07875367254018784,
+    0.07959511131048203,
+    0.07950779795646667,
+    0.0776202529668808,
+    0.0780094638466835,
+    0.07743005454540253,
+    0.0786091759800911,
+    0.0782020092010498,
+    0.07751145958900452,
+    0.07743046432733536,
+    0.07723841816186905,
+    0.07739974558353424
+   ],
+   "seconds": 46.774249132722616,
+   "bins_processed": 18419200,
+   "parameters": 771394
+  }
+ },
+ "timing_scope": "No deployment timing in this record; use results/resources for isolated prefix-inclusive timing.",
+ "config": {
+  "lr": 0.0001,
+  "epochs": 20
+ },
+ "candidate_id": "681baffc884a",
+ "checkpoint_sha256": "59a0dbe386c09df4dd9ba71c8e77c569025ebc68c40a15f2c6fcdb1c0a4bb7cf",
+ "environment": {
+  "python": "3.10.20",
+  "torch": "2.5.1+cu124",
+  "numpy": "2.2.6",
+  "scipy": "1.15.3",
+  "device": "cuda",
+  "cuda": "12.4",
+  "gpu": "NVIDIA GeForce RTX 4080 Laptop GPU",
+  "runner_sha256": "24ac8cea128a0b78f94887fd5e78dd53779e7f0061ba449b537122d328501302",
+  "plan_sha256": "aae4cda7564ef1c0b93f3995562663a13017f15f7cea32bb93bcc9671a9649ab",
+  "helper_sha256": {
+   "assemble_revision": "5971d670671b82293d2ab0f6f5ef0057801d20850a668377d2335c42539d2298",
+   "baseline_robustness": "f4342964fa19494138276c79063acb19bc6f9d85ee359a8eb20a387d7c9501f3",
+   "efficient_closed_form": "ebf0b68c4d6c02998b72a8fc7503d4afb7e0fbf28cd08a346726ddda3b20d1be",
+   "feature_controls": "686441142685c1ba7c0b707e87e24f65eb512a94fa2afd9f59faf97240eed496"
+  },
+  "tf32_matmul": false,
+  "tf32_cudnn": false,
+  "cpu_threads": 4
+ },
+ "wall_seconds": 0.7344322800636292,
+ "summary": {
+  "acc": 0.4292760640382767,
+  "acc_held_in": 0.4576100707054138,
+  "acc_held_out": 0.4009420573711395,
+  "plasticity": 0.3851955533027649,
+  "bwt": -0.013955226966312953,
+  "bwt_held_in": -0.0401681512594223,
+  "bwt_held_out": 0.020995338757832844,
+  "zero_shot_held_out": 0.35868096351623535,
+  "adapt_macs": 12407718400.0,
+  "memory": 862148
+ },
+ "R": [
+  [
+   0.565882682800293,
+   0.44448012113571167,
+   0.4599001407623291,
+   0.5208499431610107,
+   0.5189816951751709,
+   0.4331750273704529,
+   0.3508076071739197,
+   0.13175952434539795
+  ],
+  [
+   0.5371894240379333,
+   0.4128482937812805,
+   0.4102412462234497,
+   0.5218623280525208,
+   0.5540153980255127,
+   0.4397434592247009,
+   0.37074750661849976,
+   0.11522859334945679
+  ],
+  [
+   0.5477895736694336,
+   0.4193623661994934,
+   0.45636552572250366,
+   0.4923107624053955,
+   0.5270790457725525,
+   0.4272562265396118,
+   0.3655843734741211,
+   0.1484760046005249
+  ],
+  [
+   0.5279269814491272,
+   0.407321572303772,
+   0.46773719787597656,
+   0.4796120524406433,
+   0.5277906656265259,
+   0.43110501766204834,
+   0.3848723769187927,
+   0.17167431116104126
+  ],
+  [
+   0.5333057045936584,
+   0.37707072496414185,
+   0.43241798877716064,
+   0.48764586448669434,
+   0.5476270318031311,
+   0.4743937849998474,
+   0.40710920095443726,
+   0.17463821172714233
+  ]
+ ],
+ "names": [
+  "20201019",
+  "20201020",
+  "20201027",
+  "20201028",
+  "20201030",
+  "20201118",
+  "20201119",
+  "20201124"
+ ],
+ "held_in": 4,
+ "adapt_macs": [
+  17003408384,
+  8108524544,
+  9810154496,
+  14708786176
+ ],
+ "memory": [
+  862148,
+  862148,
+  862148,
+  862148
+ ],
+ "start_macs": 0,
+ "native_memory": [
+  862148,
+  862148,
+  862148,
+  862148
+ ],
+ "memory_accounting": {
+  "native_memory": [
+   862148,
+   862148,
+   862148,
+   862148
+  ],
+  "memory": [
+   862148,
+   862148,
+   862148,
+   862148
+  ],
+  "added_scalars": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "prior_copy_scalars": 0,
+  "shared_head_scalars": 0,
+  "bound_key_scalars_per_session": 0,
+  "model_parameters": 771394,
+  "full_readout_parameters": 90754,
+  "last_layer_parameters": 258,
+  "added_components": [
+   {
+    "prior_copy": 0,
+    "shared_head": 0,
+    "bound_keys": 0,
+    "redundant_pretrained_model": 0,
+    "unused_tagged_shared_head": 0,
+    "copied_frozen_readout": 0,
+    "replay_fit_masks": 0
+   },
+   {
+    "prior_copy": 0,
+    "shared_head": 0,
+    "bound_keys": 0,
+    "redundant_pretrained_model": 0,
+    "unused_tagged_shared_head": 0,
+    "copied_frozen_readout": 0,
+    "replay_fit_masks": 0
+   },
+   {
+    "prior_copy": 0,
+    "shared_head": 0,
+    "bound_keys": 0,
+    "redundant_pretrained_model": 0,
+    "unused_tagged_shared_head": 0,
+    "copied_frozen_readout": 0,
+    "replay_fit_masks": 0
+   },
+   {
+    "prior_copy": 0,
+    "shared_head": 0,
+    "bound_keys": 0,
+    "redundant_pretrained_model": 0,
+    "unused_tagged_shared_head": 0,
+    "copied_frozen_readout": 0,
+    "replay_fit_masks": 0
+   }
+  ],
+  "definition": "Actually retained model copies/adaptation tensors and replay prefixes/fit masks; disposable offline dataset/feature cache and gradient/optimizer working space excluded"
+ },
+ "source_result": "ieee_access/experiments/results/matched_selection/outer/m2/finetune_readout_s113.json",
+ "source_sha256": "ad9fe7cd578188b3772401c0c46290e0f13dedf4dcae955f60578cf917007532"
+}

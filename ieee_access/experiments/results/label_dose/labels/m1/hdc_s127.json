@@ -1,0 +1,64 @@
+{
+ "task": "m1",
+ "method": "hdc",
+ "variant": "full",
+ "seed": 127,
+ "rng_seed": 127,
+ "config": {
+  "kind": "hdc",
+  "source": "state",
+  "dimension": 4096,
+  "scale": 1.0,
+  "lam": 1000.0
+ },
+ "selection_sha256": "c2973ffa0b2c471bf4681e1615fca802f742919683ca1ee44792a1e37872be7d",
+ "checkpoint_sha256": "d9770bde477c26f77582d5a7be3ff40819ed5bbbb8662851a6bcca15b96a3900",
+ "runner_sha256": "6d593a1e3004ad297f31aa846379063a7d73255cf0fb78f4fe03c93b06c576d5",
+ "implementation_sha256": {
+  "engine.py": "4c87437e6c2b91d030064f466e5713d82b2b571f4906fc3e7317c92eac2c6ae9",
+  "run.py": "2b0910864355e37d1e41551d20f086934a4f972899f6bc4595a13e44fbfbbcac",
+  "model.py": "ab88ac37b410bea1a1113524995a971d36b973293de7d5f89881ea7d7cee3e9b",
+  "data.py": "89297f58c577f6649915dab21ff8e20cdb73f28ce3dfe6ee9cf60c819370ba9c",
+  "efficient_closed_form.py": "ebf0b68c4d6c02998b72a8fc7503d4afb7e0fbf28cd08a346726ddda3b20d1be"
+ },
+ "software_versions": {
+  "python": "3.10.20",
+  "numpy": "2.2.6",
+  "torch": "2.5.1+cu124",
+  "cuda_runtime": "12.4",
+  "device": "cuda"
+ },
+ "data_manifest_sha256": "183af799f53eb6eb9182b51f9c34180c240d2bd7da9763d49428e5d0da3e2f1e",
+ "design": "labels",
+ "dose": [
+  0.125,
+  0.25,
+  0.5
+ ],
+ "acc_held_out": [
+  0.626741349697113,
+  0.6501019398371378,
+  0.6680216987927755
+ ],
+ "acc": [
+  0.7194239326885769,
+  0.7294356141771589,
+  0.7371155108724322
+ ],
+ "adapt_macs": [
+  1007491183.3333334,
+  2558382914.3333335,
+  4784935912.333333
+ ],
+ "stream_records_sha256": {
+  "stream/labels/m1/hdc_p0.125_s127.json": "9e7a7ec42ee66d15189bfd39a38af5779367c463078bbc48efb83928c3d31c4b",
+  "stream/labels/m1/hdc_p0.25_s127.json": "9be6d65359da397a540b2a003e6213a17bf5d0cd9ba39c57b985f2f228d9c66c",
+  "stream/labels/m1/hdc_p0.5_s127.json": "97fd86474c00e0dbbbc263a838f50506a0a34e77c1ca182bb90120fc87c5fea3"
+ },
+ "main_stream": {
+  "source": "ieee_access/experiments/results/revised_study/stream/m1/full/hdc_s127.json",
+  "sha256": "fd6fc0aeeb7f023f99cc7d9c485911f5b65afebd78132ad7da0fb47b0162a4c2",
+  "max_abs_difference": 0.0,
+  "tolerance": 1e-06
+ }
+}

@@ -1,0 +1,301 @@
+{
+ "task": "m2",
+ "method": "hdc",
+ "seed": 101,
+ "rng_seed": 101,
+ "variant": "full",
+ "backbone": {
+  "macs": {
+   "encode": 1023488,
+   "head": 90368
+  },
+  "info": {
+   "losses": [
+    0.27979522943496704,
+    0.2615825831890106,
+    0.23866669833660126,
+    0.21402208507061005,
+    0.19260400533676147,
+    0.17657425999641418,
+    0.1647111177444458,
+    0.1533336490392685,
+    0.1450853943824768,
+    0.1377488225698471,
+    0.13186068832874298,
+    0.12552110850811005,
+    0.12084028124809265,
+    0.11700176447629929,
+    0.1119968369603157,
+    0.10928823053836823,
+    0.10640639066696167,
+    0.1035265102982521,
+    0.10057375580072403,
+    0.09908255189657211,
+    0.09657669067382812,
+    0.09480360150337219,
+    0.09253896772861481,
+    0.09132903814315796,
+    0.09022387117147446,
+    0.08894284069538116,
+    0.08811938762664795,
+    0.08679310977458954,
+    0.08559567481279373,
+    0.08510114252567291,
+    0.08370751142501831,
+    0.0831696167588234,
+    0.08345500379800797,
+    0.08218389004468918,
+    0.08158649504184723,
+    0.08113381266593933,
+    0.08061815053224564,
+    0.08002506196498871,
+    0.07988476753234863,
+    0.0790884867310524,
+    0.07886049896478653,
+    0.07867058366537094,
+    0.07872087508440018,
+    0.0787799060344696,
+    0.07875014841556549,
+    0.07899492233991623,
+    0.07820537686347961,
+    0.07831861078739166,
+    0.07878801971673965,
+    0.07768533378839493
+   ],
+   "seconds": 47.31011227238923,
+   "bins_processed": 18419200,
+   "parameters": 771394
+  }
+ },
+ "timing_scope": "No deployment timing in this record; use results/resources for isolated prefix-inclusive timing.",
+ "config": {
+  "source": "state",
+  "dimension": 4096,
+  "scale": 1.0,
+  "lam": 10000.0
+ },
+ "candidate_id": "844e61e9dd89",
+ "checkpoint_sha256": "ed7de3ea05da21f43ec0e7e314afbefaa68c2f1f879c09f3c52455c4be07a34c",
+ "environment": {
+  "python": "3.10.20",
+  "torch": "2.5.1+cu124",
+  "numpy": "2.2.6",
+  "scipy": "1.15.3",
+  "device": "cuda",
+  "cuda": "12.4",
+  "gpu": "NVIDIA GeForce RTX 4080 Laptop GPU",
+  "runner_sha256": "24ac8cea128a0b78f94887fd5e78dd53779e7f0061ba449b537122d328501302",
+  "plan_sha256": "aae4cda7564ef1c0b93f3995562663a13017f15f7cea32bb93bcc9671a9649ab",
+  "helper_sha256": {
+   "assemble_revision": "5971d670671b82293d2ab0f6f5ef0057801d20850a668377d2335c42539d2298",
+   "baseline_robustness": "f4342964fa19494138276c79063acb19bc6f9d85ee359a8eb20a387d7c9501f3",
+   "efficient_closed_form": "ebf0b68c4d6c02998b72a8fc7503d4afb7e0fbf28cd08a346726ddda3b20d1be",
+   "feature_controls": "686441142685c1ba7c0b707e87e24f65eb512a94fa2afd9f59faf97240eed496"
+  },
+  "tf32_matmul": false,
+  "tf32_cudnn": false,
+  "cpu_threads": 4
+ },
+ "wall_seconds": 10.341451195068657,
+ "summary": {
+  "acc": 0.4379851296544075,
+  "acc_held_in": 0.503609225153923,
+  "acc_held_out": 0.37236103415489197,
+  "plasticity": 0.37236103415489197,
+  "bwt": 0.0,
+  "bwt_held_in": 0.0,
+  "bwt_held_out": 0.0,
+  "zero_shot_held_out": 0.36429570615291595,
+  "adapt_macs": 38860854424.75,
+  "memory": 1759820
+ },
+ "R": [
+  [
+   0.574310302734375,
+   0.43488383293151855,
+   0.4986698031425476,
+   0.506572961807251,
+   0.4954618811607361,
+   0.4757212996482849,
+   0.3640487790107727,
+   0.12195086479187012
+  ],
+  [
+   0.574310302734375,
+   0.43488383293151855,
+   0.4986698031425476,
+   0.506572961807251,
+   0.5237395167350769,
+   0.4757212996482849,
+   0.3640487790107727,
+   0.12195086479187012
+  ],
+  [
+   0.574310302734375,
+   0.43488383293151855,
+   0.4986698031425476,
+   0.506572961807251,
+   0.5237395167350769,
+   0.4099655747413635,
+   0.3640487790107727,
+   0.12195086479187012
+  ],
+  [
+   0.574310302734375,
+   0.43488383293151855,
+   0.4986698031425476,
+   0.506572961807251,
+   0.5237395167350769,
+   0.4099655747413635,
+   0.39562708139419556,
+   0.12195086479187012
+  ],
+  [
+   0.574310302734375,
+   0.43488383293151855,
+   0.4986698031425476,
+   0.506572961807251,
+   0.5237395167350769,
+   0.4099655747413635,
+   0.39562708139419556,
+   0.16011196374893188
+  ]
+ ],
+ "names": [
+  "20201019",
+  "20201020",
+  "20201027",
+  "20201028",
+  "20201030",
+  "20201118",
+  "20201119",
+  "20201124"
+ ],
+ "held_in": 4,
+ "adapt_macs": [
+  66382412166,
+  16079877606,
+  22984770150,
+  49996357777
+ ],
+ "memory": [
+  1709894,
+  1726536,
+  1743178,
+  1759820
+ ],
+ "start_macs": 0,
+ "solver_records": [
+  {
+   "session": "20201030",
+   "N": 2638,
+   "d": 8321,
+   "q": 2638,
+   "solver": "dual",
+   "analytic_macs": 66382412166
+  },
+  {
+   "session": "20201118",
+   "N": 1258,
+   "d": 8321,
+   "q": 1258,
+   "solver": "dual",
+   "analytic_macs": 16079877606
+  },
+  {
+   "session": "20201119",
+   "N": 1522,
+   "d": 8321,
+   "q": 1522,
+   "solver": "dual",
+   "analytic_macs": 22984770150
+  },
+  {
+   "session": "20201124",
+   "N": 2282,
+   "d": 8321,
+   "q": 2282,
+   "solver": "dual",
+   "analytic_macs": 49996357777
+  }
+ ],
+ "legacy_symmetric_primal_adapt_macs": [
+  192901387862,
+  142294465322,
+  151975789634,
+  179846268714
+ ],
+ "native_memory": [
+  1709636,
+  1726278,
+  1742920,
+  1759562
+ ],
+ "memory_accounting": {
+  "native_memory": [
+   1709636,
+   1726278,
+   1742920,
+   1759562
+  ],
+  "memory": [
+   1709894,
+   1726536,
+   1743178,
+   1759820
+  ],
+  "added_scalars": [
+   258,
+   258,
+   258,
+   258
+  ],
+  "prior_copy_scalars": 258,
+  "shared_head_scalars": 0,
+  "bound_key_scalars_per_session": 0,
+  "model_parameters": 771394,
+  "full_readout_parameters": 90754,
+  "last_layer_parameters": 258,
+  "added_components": [
+   {
+    "prior_copy": 258,
+    "shared_head": 0,
+    "bound_keys": 0,
+    "redundant_pretrained_model": 0,
+    "unused_tagged_shared_head": 0,
+    "copied_frozen_readout": 0,
+    "replay_fit_masks": 0
+   },
+   {
+    "prior_copy": 258,
+    "shared_head": 0,
+    "bound_keys": 0,
+    "redundant_pretrained_model": 0,
+    "unused_tagged_shared_head": 0,
+    "copied_frozen_readout": 0,
+    "replay_fit_masks": 0
+   },
+   {
+    "prior_copy": 258,
+    "shared_head": 0,
+    "bound_keys": 0,
+    "redundant_pretrained_model": 0,
+    "unused_tagged_shared_head": 0,
+    "copied_frozen_readout": 0,
+    "replay_fit_masks": 0
+   },
+   {
+    "prior_copy": 258,
+    "shared_head": 0,
+    "bound_keys": 0,
+    "redundant_pretrained_model": 0,
+    "unused_tagged_shared_head": 0,
+    "copied_frozen_readout": 0,
+    "replay_fit_masks": 0
+   }
+  ],
+  "definition": "Actually retained model copies/adaptation tensors and replay prefixes/fit masks; disposable offline dataset/feature cache and gradient/optimizer working space excluded"
+ },
+ "source_result": "ieee_access/experiments/results/matched_selection/outer/m2/hdc_s101.json",
+ "source_sha256": "8a8c1e8310fdc0495da6fba9eaa28691b15e5f6db8ba4e369198816f8dcd6d8c"
+}

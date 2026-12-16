@@ -1,0 +1,38 @@
+{
+ "task": "h1",
+ "method": "hdc",
+ "seed": 131,
+ "dose": [
+  0.125,
+  0.25,
+  0.5
+ ],
+ "acc_held_out": [
+  0.23912223747798375,
+  0.292749217578343,
+  0.33330713851111277
+ ],
+ "acc": [
+  0.43530652614740223,
+  0.46418259235528797,
+  0.48602147285754865
+ ],
+ "source_result": "ieee_access/experiments/results/revised_study/dose/h1/hdc_s131.json",
+ "source_sha256": "26f94660e62fe6a445f9aeeff81104edec3b8f526f957da9efa31ebf8a070417",
+ "design": "duration",
+ "variant": "full",
+ "config": {
+  "kind": "hdc",
+  "source": "state",
+  "dimension": 2048,
+  "scale": 1.0,
+  "lam": 3000.0
+ },
+ "checkpoint_sha256": "de2f35be1428f2f3e29b84583c1ef325c6080a603dd735a1fe2a26cccd577373",
+ "main_summary": {
+  "source": "ieee_access/experiments/results/revised_study/stream/h1/full/hdc_s131.json",
+  "sha256": "2f4ce53cbc8a947079907bc1ff8478b406e570f2015c01b81a1c83b550b3072a",
+  "max_abs_difference": 0.0,
+  "tolerance": 1e-06
+ }
+}

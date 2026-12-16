@@ -1,0 +1,967 @@
+{
+  "schema_version": 1,
+  "all_live_input_checks_passed": true,
+  "repeats": null,
+  "threads": 4,
+  "summary_sha256": "5f167808a5bf0638b93c6c5ae8bc361a425f90566661d88da950e5c2c25b1d69",
+  "raw_records_sha256": {
+    "cpu_h1_closed_linear_r0.json": "7fee84bfd0abcb288d3df47d855a0039821cdf50cc74449c49a0e89f5fcdf3a8",
+    "cpu_h1_closed_linear_r1.json": "cbb6156e71af80de0838295818c231aa7073c49bf797c811d2ef0f3c6f73b044",
+    "cpu_h1_closed_linear_r2.json": "6128e861f9695a082ad43e9b30ab9b146fb3a3e7e3eef4cab196ff28391c0c23",
+    "cpu_h1_closed_linear_r3.json": "f876d443b1d7ff779cb6b16edfb22ceed972f8b85065d99425792b112edc7c31",
+    "cpu_h1_closed_linear_r4.json": "61be0a786e2b9de5792bcfed8b5bac4fe160de310e7dd85e3c03bb15f915aeb3",
+    "cpu_h1_closed_linear_r5.json": "ac97cba3ee8eeb98065dafe052410e2b065a0914c7269211b8313a08a22c7e24",
+    "cpu_h1_closed_linear_r6.json": "d5235928f823b21042734908ff09222aa08076f7d25063044b2cf2cb98a575a6",
+    "cpu_h1_closed_linear_r7.json": "31a629943fd3ace643c885c0b17d6c15e502ccc06bc96af883bcefaf916485cb",
+    "cpu_h1_closed_linear_r8.json": "9c8e7d784e78055c36259f88595073b8cbe24263f18c2b01405d15f6d8f53963",
+    "cpu_h1_closed_linear_r9.json": "06cf9819f67097cf4ede58b9edef3b5495ee005f4cc4b4f889f603ee636ac698",
+    "cpu_h1_closed_linear_r10.json": "130fa940e9e6b1daddb2797d0be08b2f8086b5ee8cc64800b98545861f86880f",
+    "cpu_h1_closed_linear_r11.json": "1f186399e3421bf623183844e1dfef0212a061ef5a4b9c1710eb0288f58372e7",
+    "cpu_h1_closed_linear_r12.json": "6fbeeb9d8738bf121fbccd9d3d78a2d49988bea0c6c09307826addf17792ea5a",
+    "cpu_h1_closed_linear_r13.json": "3fce93b8ba3611bf7d8f2f8c250ab5193e4727ae3086430072c72512e1392661",
+    "cpu_h1_hdc_r0.json": "90c46d98b5628acfd5677cee2dea512909d5e41570bda695cc404667278fd164",
+    "cpu_h1_hdc_r1.json": "013528f7396fd7ed7f33eac5eccdd3c011df78920dcad15cf21124c3cc2ab7fe",
+    "cpu_h1_hdc_r2.json": "86ff2ae6cd6437f644de96a8fe20d4a2c461b57920a1b477225132cbd78cb637",
+    "cpu_h1_hdc_r3.json": "f95d3551c9bb81a43a8329681ac25b0f70a1e8ca06c0ca3a3625cfb23a57381f",
+    "cpu_h1_hdc_r4.json": "8b9b07ab3b68d36492e958ab8e8172a38bc4652fce3c460d14b05fff0c94396b",
+    "cpu_h1_hdc_r5.json": "da255a3e849d68e9a84ffaec5752820a77a73db41d0f4b1a01bdea09e7526f2f",
+    "cpu_h1_hdc_r6.json": "6003dabc9fbf9551a18a57af1ea9a67f2e3750275f6f9545f53c21739f4e29ac",
+    "cpu_h1_hdc_r7.json": "068383817f858dd3ab1655d2652ef7efe7fe5726b6366a5b6bd6759c344c426b",
+    "cpu_h1_hdc_r8.json": "3bf3ff1a33523a96c0ab0eed6b5add27cec226701e22a3b792ee2a7c64cb72f1",
+    "cpu_h1_hdc_r9.json": "d16dbff90746f9bb2a2730c55c1ccc552d3f105ccd3a3364049ca0a5b77739ab",
+    "cpu_h1_hdc_r10.json": "229f96a8fbdc16daaae5dfff0101ae5ed1641be2607f23a04fd0712deb733f5a",
+    "cpu_h1_hdc_r11.json": "42cb0f5910aa7b95c8dba0709b4def2d3d5ce5416e899099112252a447dbf2a5",
+    "cpu_h1_hdc_r12.json": "38f54b7872919cf208e359bd5d3a51dfd22a6013c24239d998dbbd62c89442b6",
+    "cpu_h1_hdc_r13.json": "b69be8f99c4f154691eca76dab8a394ad0ab6007d4c26c3995e0283c3d3c06d9",
+    "cpu_h1_readout_tag_r0.json": "05be040835a96a69c1ced98ab109cd1b0432738ae60570095b9d7fc8776d90ab",
+    "cpu_h1_readout_tag_r1.json": "dc8c58db051f9f433abd2d7e5666d5f3b973d1c89edbf19f6a3710476354ba89",
+    "cpu_h1_readout_tag_r2.json": "87b044089f42da2759c44b05c49689c2d0c679e7866a3eab88c929c666f22d4c",
+    "cpu_h1_readout_tag_r3.json": "049953f0a041f867d6455223aba5443e94575448f1ce65b307183d750350c3f4",
+    "cpu_h1_readout_tag_r4.json": "dc08b38d1afc2f6c36c9ddc90faad7cb49feda5816337f37df557bdca0982d57",
+    "cpu_h1_readout_tag_r5.json": "c553fe401c96da1fb5328d2c5b3baa5f9810060b80e6f79b7af20d871f0e888d",
+    "cpu_h1_readout_tag_r6.json": "622447d2f08474c7681840f61652b49c0f9984ddbd5d9ad8d09eae3861a3c53e",
+    "cpu_h1_readout_tag_r7.json": "79a97f37854b415193144dfc40cf0c886876ac4ef6112f6b96e6dcf1bb9f61a8",
+    "cpu_h1_readout_tag_r8.json": "b743320f8b4e8422f6908d3e615ea07b0260a2cb4380295ec29d0bb4f5498632",
+    "cpu_h1_readout_tag_r9.json": "1d8df3a9ce080153b5a75a3a7d87443f0027de44e14bdbd1400d54ecb8020bb5",
+    "cpu_h1_readout_tag_r10.json": "fd54102de2486be9088a59d35be416a6ad11794960b6350721448b6db6fd9c1f",
+    "cpu_h1_readout_tag_r11.json": "0d59bac6c8b36be61abc9a375bd5bbbef78ef5814d62ec1f564f1d5f9791dfcd",
+    "cpu_h1_readout_tag_r12.json": "8b06a3964dd6c7f31f7061a4e64a84a61147726cea85d2d08113b9a72314a35c",
+    "cpu_h1_readout_tag_r13.json": "e4703caedb2a66f8b4346001c60e4a551bb3d0654aecfdbe36a787242f90ef4c",
+    "cpu_m1_closed_linear_r0.json": "ce951ef8523b40e3d503ac8b449a5a686f10ad2f5cb1e8726f49d8f786a84f65",
+    "cpu_m1_closed_linear_r1.json": "a7d37e45f417ea73f56e54010183e85ecfaf756ec0a2e9e3abed2e637e48137b",
+    "cpu_m1_closed_linear_r2.json": "560b8b3351fdb111a1b96d3dd91b9f4a2c9ddf896d57ccbdffaad77729e1aa3c",
+    "cpu_m1_closed_linear_r3.json": "56c4da08b321e436bb755ff13f1d10896d7a330cee6488ad1aaa7044d113b3cd",
+    "cpu_m1_closed_linear_r4.json": "59012c4b3c97338819442cde8b88f69b929b0926f3485e121ee19c3435b20391",
+    "cpu_m1_closed_linear_r5.json": "d87e9d3c48a8a0a98e172868675187f0b4939a27fec0efddfa36b1e2ad735a66",
+    "cpu_m1_hdc_r0.json": "9e118cefd5af34e42b0de26fe57336bfdf3c91bb52b1fc12be8beff1bf2e2ba3",
+    "cpu_m1_hdc_r1.json": "bf6c5024513f64ab5d17704b0affd929cc78101d828c6f3c4277bd8ac62a1267",
+    "cpu_m1_hdc_r2.json": "36b7180b4c14a589ebfdbed803def965d46656221e53912cbc58a8057cd84ab0",
+    "cpu_m1_hdc_r3.json": "5f11832dddd35adb944742d1d4de78715c78a58e0e40eb04ccd646f517e0fe90",
+    "cpu_m1_hdc_r4.json": "10db3f6d5cf4df631104a2805b9f0d6dc00d8fa26fc054a26de5999cb24920bd",
+    "cpu_m1_hdc_r5.json": "264f586cae231f277c264aa2abec4f16a2434a640659c3f9793f80cbdc039f00",
+    "cpu_m1_readout_tag_r0.json": "2b595388f9134ccb87e52a50d79a95be6dd0da70628552b5621d7aff68df6c0a",
+    "cpu_m1_readout_tag_r1.json": "b8c5af76a153fdf9d1cfcc8db62da2c77f7d63188860604386f9d3940d256894",
+    "cpu_m1_readout_tag_r2.json": "10e99eb4cbb12dadef722280b47e74ccc51ee91adf007140614ef130303be6b7",
+    "cpu_m1_readout_tag_r3.json": "b57d74463ded6b185c189d2dcd68b63f067fe68f10fbe1ae385855be8794ca4b",
+    "cpu_m1_readout_tag_r4.json": "896b5fd63eab0a44e721629a88f8c49793e0c78d10848862e0842b95d47e87e5",
+    "cpu_m1_readout_tag_r5.json": "36a1c686fe17051090333a742a2f323af829ec4d589ffd506a30bbbf69f22675",
+    "cpu_m2_closed_linear_r0.json": "18331fceea89d9238572440c9eff1e1e17f6b6310eef0927fb69da58ecbb8ad8",
+    "cpu_m2_closed_linear_r1.json": "7dc8c738de6bfb81c2ea1e865887ce0508f8c034ecdd2394c335b5a6effd5aaa",
+    "cpu_m2_closed_linear_r2.json": "85b341023755a092ceb4b2676c062d8b743591661325a7558c67f26ff3ff7746",
+    "cpu_m2_closed_linear_r3.json": "28096daa70814c5839841b4b88affb0261afe46caf18e686716b6f9265931918",
+    "cpu_m2_closed_linear_r4.json": "0a8f8382e2cab995861ee1007c9f01bf961c21db4738ba834c9de5d2e2761349",
+    "cpu_m2_closed_linear_r5.json": "3dccc79160c75726b6b77fb4d5abb4c1a083ec681197fdeb7887dba1b6f8b988",
+    "cpu_m2_closed_linear_r6.json": "ed19b118ab5235673d3295917bcff2a9ec71beab57a4a5a3aef7da5a53d5c03b",
+    "cpu_m2_closed_linear_r7.json": "c660359b3e4abbb7cc23b42a6ee5eecf21ac80c3a67cf0d735f05ce75e06f845",
+    "cpu_m2_hdc_r0.json": "ffc3bb740246955d437f44aa5250e6c8e98e7f371492cac1ce08bfd9ec393c96",
+    "cpu_m2_hdc_r1.json": "87bd02399551e50ba0c81f129d63e421ab32c3cc88769e9596773e79086c3733",
+    "cpu_m2_hdc_r2.json": "82061653aba5059e7309f18ccb82c8156c36cbc81d0c7dceeccb55121928ab12",
+    "cpu_m2_hdc_r3.json": "3e8ccf3dc7de73162024ddb47507206370faf1baeaf59041760b4e7c44352629",
+    "cpu_m2_hdc_r4.json": "b9717f9dc3546ebd0fe013938cdf66c946576506ebcc79b99471e99c837e0a66",
+    "cpu_m2_hdc_r5.json": "4fc150f55c55817cd25709d4972a4651291dd0d55fbfa6ffef115d50d91b99d5",
+    "cpu_m2_hdc_r6.json": "22625145118d55c97c9bf6873e72a9d11d62b72ff0b42ca9329bbf0c2021e89e",
+    "cpu_m2_hdc_r7.json": "7c7379e786053b38ef490194df111b0fa51cd8515a216e8fe16871a922947249",
+    "cpu_m2_readout_tag_r0.json": "ca41f4c1cc498b8ef10ea2a51d46a9fc1c5a4649af4e1dcda75dfb98392d738c",
+    "cpu_m2_readout_tag_r1.json": "66dff35e660f3e9eef46b638bfea5e4319da88ceca9f8517ca1a2decbaefebfd",
+    "cpu_m2_readout_tag_r2.json": "adf605d15676222ca3405155bed00606d79fd1e0a5eae47de106441302596343",
+    "cpu_m2_readout_tag_r3.json": "a31032d47450c6cd8b06257919f0fd1bafa9e79336cb99960a84c1d838d5f012",
+    "cpu_m2_readout_tag_r4.json": "463127151b8bbe34a1522f4fabe01f79698185ca6074b18e9315450d6566e8ff",
+    "cpu_m2_readout_tag_r5.json": "65da7034947a80695f9b9bc3f8d6c1f037184ea35bb76120f0bfbd0e34541ddd",
+    "cpu_m2_readout_tag_r6.json": "21650c8fb13708baa55b76369cc4bfa28582459dad11844cc1de1653d5e8451a",
+    "cpu_m2_readout_tag_r7.json": "0c0e305ad750a110320df681958acbbb177a9b744295a5bbde1e1b1435e48e16",
+    "cuda_h1_closed_linear_r0.json": "b19d760a4ee3421e53a061a790c6dba4249dace9b8bc3435f0482bed189f302c",
+    "cuda_h1_closed_linear_r1.json": "2139a57aa3417dc063adc94d11e3fea12f0e4a46971b9686561d1c8eb5958d3e",
+    "cuda_h1_closed_linear_r2.json": "457461214e59e69be9566a646c515473bcebf360038ec27d6b6adc6342c6830c",
+    "cuda_h1_closed_linear_r3.json": "5becb7f8408ae0de746e128fe4247166791739d94d9120c6b1278f247e7dd59a",
+    "cuda_h1_closed_linear_r4.json": "5402e87b539c3018642c43187a53d90d66ee7f97f4e0427d892aa538cab082c3",
+    "cuda_h1_closed_linear_r5.json": "d9ffd4d84b6fbef3a4880d9a9d8256ea3353f2c559f1e6a6ce95d71d7454c8d5",
+    "cuda_h1_closed_linear_r6.json": "ec801009065ff4e60bf6afa9133a0398c4b56fab7e290efef77186e420b0a1a8",
+    "cuda_h1_closed_linear_r7.json": "24b26487f1419bed5f82b3be5712fba11758567e8c47c8bf4c8eeb7562dbdbe8",
+    "cuda_h1_closed_linear_r8.json": "099b164c6ba2e7dadb0fd97df1721f55241683b2899eea184ceac459bd8abec7",
+    "cuda_h1_closed_linear_r9.json": "83ee32c7a68f491838ac2e5d230f40ed24e3010c8022821bb050da20b7e4fa94",
+    "cuda_h1_closed_linear_r10.json": "12d11572e203b9ed4f0d86c7f7059a40a7b533fc747b20a6c580bd2266b6e61b",
+    "cuda_h1_closed_linear_r11.json": "460bb72db28be2316b6274b2dd5f2f88183fd84d4c79d949a4719d9711950e7d",
+    "cuda_h1_closed_linear_r12.json": "d56a62c68b7c37a658bb2ce0e93c282691355596cb1711b7447e3595982fda48",
+    "cuda_h1_closed_linear_r13.json": "a37b9c12541ce913adbba17045a2f4ff745287d516ce5b832a6411af2c92b470",
+    "cuda_h1_finetune_full_r0.json": "dfaa30372cacfa956882bd19b26e374c88d9e0b78489244af3d0a48a2928728d",
+    "cuda_h1_finetune_full_r1.json": "cae44c9f8214b1e23086fc0474c87d2f8c4ee6f604a66a2e4cae02b27a9a3b4a",
+    "cuda_h1_finetune_full_r2.json": "81f310570c0e809036eb4e04f00a59a35ffeb1e08454ae08eeae39a2e519cd63",
+    "cuda_h1_finetune_full_r3.json": "a5d6162e7d8917cfe3a181c7fb8543ab78b9bf9a9e573b901aa275b7a2726333",
+    "cuda_h1_finetune_full_r4.json": "1cefd19baa204f3ce94321c6bbe3ae66e9ce4bdfd41c3498e40f9cabbe68ef2a",
+    "cuda_h1_finetune_full_r5.json": "eb129661998681b61072d29a33902d78e843d789f1b76a145841418e46e7338a",
+    "cuda_h1_finetune_full_r6.json": "e9a10b87343bbb3481a67705869723aab21882508cbab7712c3d3ca636a11bb7",
+    "cuda_h1_finetune_full_r7.json": "58602b01234b7336e0702cc6387ed8b46f384f7d08f781ef0b3349f4bb8bda1a",
+    "cuda_h1_finetune_full_r8.json": "6ca07fd9b6db40147a0409d8166d462a04fc9ff9bc9948d919fbe59aef13e3c8",
+    "cuda_h1_finetune_full_r9.json": "d17131a98487e30dc66a854d15e97296cff1e8a2b4a9e721a0f254b703746732",
+    "cuda_h1_finetune_full_r10.json": "3b6948221fcd308529543275e14ba03df09b6c4f9f835bc3f08d802d9b8d3c94",
+    "cuda_h1_finetune_full_r11.json": "4bf8ec91e9ac04bff990c178d9ee7cf602c19098dcbf2f2d36327892e4f521ac",
+    "cuda_h1_finetune_full_r12.json": "8fa2973777f6faba31f9659129c5c55ff6c7e328f8acfb8502834dbec520d4d4",
+    "cuda_h1_finetune_full_r13.json": "c7d61f9d131bdf28813429dffec2565499c34b4c095005110ad3db373ea3d68f",
+    "cuda_h1_hdc_primal_r0.json": "0785d5d775033df2a61f0ea9bf67567c37fbfcbf4aa36225e57e6e40e1cf494e",
+    "cuda_h1_hdc_primal_r1.json": "fb9631cfbf0b1324e23d50721f2d97c8f3392ec8879d379df3bd11cdabdf8091",
+    "cuda_h1_hdc_primal_r2.json": "a07505836a82d82b9c9bdd1126e6d6faf3248be17739eeac3afb989b74c22cd4",
+    "cuda_h1_hdc_primal_r3.json": "a664d0a1dbd5a7a2d404e76d320ad1a149841e60bea4b7159efbaede1ae0c34e",
+    "cuda_h1_hdc_primal_r4.json": "ebacfd31bc3cb80000ea925b71adc68079e9a95a944d410f80eb8be3050792b7",
+    "cuda_h1_hdc_primal_r5.json": "3dd9891b1cebeb132a2e818960e8c9418a5df470726b2dd6a22cc0d3dd6a3664",
+    "cuda_h1_hdc_primal_r6.json": "ff3e4118c06579ef383149be38916dc1b4d28c97f96c9ac3eb43ecdae5ce48b9",
+    "cuda_h1_hdc_primal_r7.json": "a70827a57b441570abcc5084887d55e68213779b5dd9bf547607aa11ceacb8ca",
+    "cuda_h1_hdc_primal_r8.json": "f4a3c9e1eb35b14a027a9e159085845bf1c7de80f6f66723980939a215f9ac09",
+    "cuda_h1_hdc_primal_r9.json": "1c0c6420b057384842ec697bb0f998cdf4a80a6696e932e3a5087600782511a1",
+    "cuda_h1_hdc_primal_r10.json": "b9ded5231bd9f3043f2147e6fb8d27f203f75bd14023971018be16fc7c9f41bc",
+    "cuda_h1_hdc_primal_r11.json": "69a2508bc5e32280182a4e74000490033fbc547093f4470d2744b8e972263c54",
+    "cuda_h1_hdc_primal_r12.json": "d950ef4aae3b665a22c70e74d1ee7cfd7df581f50b4d3a82dee3d3b6ad5dc646",
+    "cuda_h1_hdc_primal_r13.json": "591ba17d55e70eb8d02eae4c8d69908a0722b5442811e757a6ad8a6b21152ec3",
+    "cuda_h1_hdc_r0.json": "93cf8d19fbb32a366a2acf2136a2c096b93fffa97dca2ac1bafc180cf0b880e0",
+    "cuda_h1_hdc_r1.json": "f2a67f5172901f612fe60515cce73d089051f38030e0d00c5f24e92c66900e82",
+    "cuda_h1_hdc_r2.json": "988977ceab10852fffe81f4b17fe1f1e2b896a8804577c7a95bfc9b237ffa96e",
+    "cuda_h1_hdc_r3.json": "63bff8cf21c0159256fa808fb19c9df3b0c8e3b51f94eeece320084e1892aef4",
+    "cuda_h1_hdc_r4.json": "6f52cada93d4e16b980786d02893ce0e0e60d40162fe6bef2bc7560ed4ca8e6b",
+    "cuda_h1_hdc_r5.json": "40c2a68c69c906bda1308cdd5713e2d482ec3a8cc55f0b7ae64c8c6e72e4ff3d",
+    "cuda_h1_hdc_r6.json": "3f53f6cdb0512a39e983384d78fccad91af02abe6eb018253ebb47ce924aaab1",
+    "cuda_h1_hdc_r7.json": "8476119c1aaf95ae47ed811f835a281da9bfe2350b80459971146a1978a93383",
+    "cuda_h1_hdc_r8.json": "d6ca2f570ba40cfc38b7de2249b1b950d4018e33ea23e163cf76b5b502305d8c",
+    "cuda_h1_hdc_r9.json": "6f939dd0ad4c1ab52267a62af6a14125e1595f887f8240c31ac4b1df999b01ad",
+    "cuda_h1_hdc_r10.json": "e873a196b983740c0194fc3ee8fd9ee39f8ebd2ac3337a09d4318edd0749efe1",
+    "cuda_h1_hdc_r11.json": "691943c7fc8a4707a01c409509d49a61671c0355d9f6466f0a6e4544f686998c",
+    "cuda_h1_hdc_r12.json": "08d668dabe2d09dff335bd83a39e1f46a2f8325ca16985e95f7d57eb8de8cc17",
+    "cuda_h1_hdc_r13.json": "626e6c1337438a33eca64177060dad1ffc700c566a1d099b557a81dba3778959",
+    "cuda_h1_readout_tag_r0.json": "a297d579d00e8460f5549d370e18dbcc0d4278c6f37cc85f7f1da51a9f5fa035",
+    "cuda_h1_readout_tag_r1.json": "aa5c206d4a34b9bf3da84d14d7ca371f11eb8fbe34e8fe64e9a9eaea7020fce0",
+    "cuda_h1_readout_tag_r2.json": "b8fe1227d890832c631ddf19220894cc516b80a0e950a135e68ab498ea297ac7",
+    "cuda_h1_readout_tag_r3.json": "29e58e97dbc13022c21585fa8b77169fdc30075d255ee278336bd769992f166b",
+    "cuda_h1_readout_tag_r4.json": "3537eb4a4bfef83924d841f9302ae55d8582898c7afcf8379d7e55f2aa276f0c",
+    "cuda_h1_readout_tag_r5.json": "4b18fc182df83d4c3885cc2917a1ecde73a42d0ee507fab65cef85a2e47c7b8d",
+    "cuda_h1_readout_tag_r6.json": "a139deb2b5c0eb13fcd379bc4fab8df8b9c88681bf6b093c05829885aa968314",
+    "cuda_h1_readout_tag_r7.json": "adb8e2e751e998368752b69cedcea1ac19f7a8dc61f11f9d0cc85d7bc4b07935",
+    "cuda_h1_readout_tag_r8.json": "df2589c2a0aa58d1027357c677497888d0f4dfe7d9d8b326bbe463206b9b2bcf",
+    "cuda_h1_readout_tag_r9.json": "d811c1a254a02bdbac71ab0dd25933cd39f661a7c382de8f2b0a77dbcd153bfe",
+    "cuda_h1_readout_tag_r10.json": "3311eb977e9f9a1d2f4975384e65f3377e08189d6d551eb5cf598721dec5b99b",
+    "cuda_h1_readout_tag_r11.json": "5eaeaae0b372841e90a85ac7551ef0aabdc5d9cb33b85fc3ea04553b0624dfa9",
+    "cuda_h1_readout_tag_r12.json": "20c7045717290f3d9df220f385c938d80851c3d75330050bc8584d6120f82791",
+    "cuda_h1_readout_tag_r13.json": "88cd03006cf2bf3e291cd0ad716b9076e72083db4b4add66ca281f315de7809b",
+    "cuda_m1_closed_linear_r0.json": "cad88a9b6ecf02321655f2deabb6adfb7eb8dbc4228face0afddaceaf8968370",
+    "cuda_m1_closed_linear_r1.json": "a6be6eabcddca643a8965583bb7fffbee73ccc54b505cee3358ec00646e879f2",
+    "cuda_m1_closed_linear_r2.json": "7f566cd7261d8dbbb6ff2bbf1772a12daad37953586f1f9feb3eff9d7a64eb14",
+    "cuda_m1_closed_linear_r3.json": "9ea2e50ea8611471823b6ad378b4db622c38326d11072a92c1898cd8ad41100c",
+    "cuda_m1_closed_linear_r4.json": "929025082aae9ffeb70a6f56303023b1fe7d5b4cf782127977da82b4852b93f0",
+    "cuda_m1_closed_linear_r5.json": "5ef1c335428c8bbbb88fb0a16669e6e89cc6c3583091d6010d8edb4579b77119",
+    "cuda_m1_finetune_full_r0.json": "2024924459fc578f39129836087ff5d9e137bbcaf33520c55e3503fccf0321b4",
+    "cuda_m1_finetune_full_r1.json": "7f2a4609aa390b4464135742985718e32e4056f2f2e5a67b92d4d820fb71725f",
+    "cuda_m1_finetune_full_r2.json": "62f7747d0f9cc6b1ded0ecd7c86876d0c8e4fcbe60433fbb03c5a1f49087b328",
+    "cuda_m1_finetune_full_r3.json": "9c1b016a40db1123d59d260f7b05861ea8eaac5213bbb8881fff616c21a06db4",
+    "cuda_m1_finetune_full_r4.json": "953048811ad78d445ef602e9bb61fc059d796ab5292bed7eba91d1df3a057ff5",
+    "cuda_m1_finetune_full_r5.json": "b4577fa05b2cb9fdf2c4b6677688203e30b988945beac13ceddbd239def8af08",
+    "cuda_m1_hdc_primal_r0.json": "bd16a0791c70961d5af6c4578dba8e45f729d3ba260160b1beb4722652108090",
+    "cuda_m1_hdc_primal_r1.json": "e97d034b660ad358d31a2a5fe914a2deca1020ab80e4f1a0880349067cef2674",
+    "cuda_m1_hdc_primal_r2.json": "12be924bd603c7be6523c3afc850aa96e4b21fe0f9f25ecc7eb6e543705d2122",
+    "cuda_m1_hdc_primal_r3.json": "b8cf3c461152ecee558d6e226b85d83055f4e7408cd2168da946a98c92fff370",
+    "cuda_m1_hdc_primal_r4.json": "af9bf9a5544c45d9c74f520b66d609aaaace5baadced57d3d3d148b4788529ff",
+    "cuda_m1_hdc_primal_r5.json": "abb37548e8300021648868329a8c00757ba48f4cef90de89ee407772c1ad6992",
+    "cuda_m1_hdc_r0.json": "c7a72ff87f9d3c55deebeabe548e53551dfa048838c1e5d252d3bc15f3b006bb",
+    "cuda_m1_hdc_r1.json": "02fe685ae5ad510bd6ea32f72526e67b6233adc870a72edbe638ab2d435b5a4b",
+    "cuda_m1_hdc_r2.json": "f93d025a950700e28a453fb26a34a8fa49493ac63e6fd22f003717be24bba2b5",
+    "cuda_m1_hdc_r3.json": "95e50b268669b4b12ccc044c2d2191089de6cc02c46db8844f659d191c0ff8fc",
+    "cuda_m1_hdc_r4.json": "f45c3f78371c47587ab8ca68128a308caebe213c1b7d13d93b02569456e4dcd1",
+    "cuda_m1_hdc_r5.json": "c7b1dd307a209a0df4fc7ed74dfb04c6008ecb6b5cae6ae77ae69e012ba3ca2d",
+    "cuda_m1_readout_tag_r0.json": "91142f47203affac691595fd529334fc82b214b0db69431f909f9c7043a6f294",
+    "cuda_m1_readout_tag_r1.json": "d22b942432b4414a53beeedfd6721a17b68533f72399085be4ce4158c6055096",
+    "cuda_m1_readout_tag_r2.json": "4d015316b12bffc3b14f8fd0773e830d3c128f61371d432d05d8b5a28790df89",
+    "cuda_m1_readout_tag_r3.json": "3c6572558fa52cd9d16085c7b1b9c1c35d3ffc6068b6982383f74b1e90a1edd2",
+    "cuda_m1_readout_tag_r4.json": "58f62ab2d93446049be27774293e9a3f86472ff965fd5fd0b84dbdadc952ad91",
+    "cuda_m1_readout_tag_r5.json": "9b59872de5dc78f175c1340798dd1ff43950913e261e815a814c7fd5a38a00d7",
+    "cuda_m2_closed_linear_r0.json": "90814fff12fa5f9e41567f8ddbb5dd8d19d0125d0f503cde682ddb3187ccdcfb",
+    "cuda_m2_closed_linear_r1.json": "708965f643a6805f503314b74e275f36149a8b8dfec1273d3c4a33a967a74246",
+    "cuda_m2_closed_linear_r2.json": "de46f85bed4c1913daa611116ed8a3b607ba89ff3f081f0849386db6d41db983",
+    "cuda_m2_closed_linear_r3.json": "c3aa7cb1839c253eba5f4e050958a38a78f47be0e839496212b1c6b61e977a61",
+    "cuda_m2_closed_linear_r4.json": "774900bd1959ac12809a36e3efae73391a3c915d805e7055aebc174f450fbea4",
+    "cuda_m2_closed_linear_r5.json": "e8f45831f93105812aff33b4c311b75e1591ea7a608595ca4e81057bdc4b733a",
+    "cuda_m2_closed_linear_r6.json": "703b535963746093400d15fe90b806313c05ff1e2c3f6f3cf1ba761d3c15b20a",
+    "cuda_m2_closed_linear_r7.json": "5bb3f1a97c16713ff94a9f247422884617ce111f2e3786f86d2d5d5d159bba86",
+    "cuda_m2_finetune_full_r0.json": "76f75416de81c77852de3f9ba7aec054cea8136c0b60f1e310a8787adf5a9d20",
+    "cuda_m2_finetune_full_r1.json": "064d006f0fa49a8783150fe0f0fbe33b70e84f43b443c9e9965ded4a8f8357ec",
+    "cuda_m2_finetune_full_r2.json": "686cc61d93a0fadd70b350fccb9e5484e57faf49667166f0c132a062dce77ed9",
+    "cuda_m2_finetune_full_r3.json": "e4315329122e617977c484a53fd6276fd22f41f2010386c7e4e55981cdea8b2e",
+    "cuda_m2_finetune_full_r4.json": "3276286d20334b2b2dcb2c6f51f1d9554b447aeb7624a45c6dad9e8405be6809",
+    "cuda_m2_finetune_full_r5.json": "ebeed0176544e9899f408e923dc616080eb473c8eab3d722c3bc3af4561a2cb8",
+    "cuda_m2_finetune_full_r6.json": "3efe87a7b0957816bd75d9423a459f4c8df36cac7bfc67fa8ee33e16fe0d18cb",
+    "cuda_m2_finetune_full_r7.json": "9000eeee5877e39fb541d32c86acccb606ea72bc9698df9ce1ed9e9b99b99ca7",
+    "cuda_m2_hdc_primal_r0.json": "42c71412d2b34f09cc4e4b81ed53f0205713ca8e8b45a425ebdf64645831e2fd",
+    "cuda_m2_hdc_primal_r1.json": "126a9540051cb95bb5e7aa3a4ac6d599673e17617ef88a19292fa8a3571f8d29",
+    "cuda_m2_hdc_primal_r2.json": "8ee8812422b61eb097e3f3380c0e2ef8c8e15013e86d49c7b96c37f69c93cd95",
+    "cuda_m2_hdc_primal_r3.json": "d00f79836844056106a82a5f4503f9316ba1f4f2b4bb9b67c9fa80107d247fc7",
+    "cuda_m2_hdc_primal_r4.json": "6ea0c28995433c546a9ea58ca132067e3bc118094c5d1fb7dcbea11f210f2260",
+    "cuda_m2_hdc_primal_r5.json": "55223fb71f363ea608f139794df3e3ce1cbf3aea5e9b977ca82b8ba0ce7b5e12",
+    "cuda_m2_hdc_primal_r6.json": "e1fcd354f6b2e370fd8d6a2f2b15c6abeee18656b2d2fc96420b465e5d5f4ff6",
+    "cuda_m2_hdc_primal_r7.json": "7999810601d60bf0e80c9adff22b8fa024757e38386a857de723534273a5e827",
+    "cuda_m2_hdc_r0.json": "0933d4729ee32170e8769526a29a2e42e696e6687e8c39f64b3e1e1b72f21221",
+    "cuda_m2_hdc_r1.json": "1ad982655c42daf1337f14dfaadf0bc819b5577a57e0b106b693b40aa5f03a6c",
+    "cuda_m2_hdc_r2.json": "fae3abc204561470e019a4da63897e129a57046a5d7d1b5da9bca00ca8aeff2a",
+    "cuda_m2_hdc_r3.json": "d335c945e0cd627495f0ae3693233bc548b78339979c591e534a38a29f9477d0",
+    "cuda_m2_hdc_r4.json": "668d0b39b0c9f4a685d8b3cab4ae94f3f4caa3364dda727ef421e33e42873a5a",
+    "cuda_m2_hdc_r5.json": "1d1f2a63602d7be3dd8562302c2978ef72a02c0fd2e3a28d1e0ec8c68ee760dd",
+    "cuda_m2_hdc_r6.json": "2a3007af9d2975091ed749c15e5462589c9e6fb7e0220d5de85e497b4563533d",
+    "cuda_m2_hdc_r7.json": "5238c571f89fa67da43dd1691cbde517a3ae9015329ad1b9422ead2d7d8a3dfc",
+    "cuda_m2_readout_tag_r0.json": "745ecd217667033a77c68c65d9263ceb16425588f14e1a49d11350175f7e0a6a",
+    "cuda_m2_readout_tag_r1.json": "a947dffb3c0bb1a34960f33cd84f4d9b39c7629612f9f4d47f1418ea6e877041",
+    "cuda_m2_readout_tag_r2.json": "994523fb1497b54a9d4e12e07f46017c95a3717c69576d6cc32d7b80205eb1e7",
+    "cuda_m2_readout_tag_r3.json": "a84ef7241647bdf83f1bd306ded6c204e8d8602749fdc06046af54830032368b",
+    "cuda_m2_readout_tag_r4.json": "281c281e168d6e8810d3eb27ac51eec4fb60b4830ffa6eb39bd1c631b4265f25",
+    "cuda_m2_readout_tag_r5.json": "8c6026a089cfe4cdc9e4b5ee08b48dfdaa38448647489a42a011c3796045daa4",
+    "cuda_m2_readout_tag_r6.json": "670c20c058b1bf581a5fb39c833929ef8d50b7ba1f053f871da9dd92a25b1fb3",
+    "cuda_m2_readout_tag_r7.json": "0e95413d6a026c19a42dfde93d8cf5242cba61c705921a35af3ef6f71aaf6d82"
+  },
+  "groups": [
+    {
+      "device": "cpu",
+      "task": "h1",
+      "method": "closed_linear",
+      "identity": {
+        "benchmark_source_sha256": "45c9a876b3a7c47cbe04cef94674f6e2bea4cf66b193f8b4c11892271368d7c9",
+        "checkpoint_sha256": "b3dcbccd8f7d1ecadf3ebb09b6218f1ddbaa799e1ac7f0a9cfb90df3162bca39",
+        "configuration": {
+          "lam": 300.0
+        },
+        "implementation_sha256": {
+          "engine.py": "4c87437e6c2b91d030064f466e5713d82b2b571f4906fc3e7317c92eac2c6ae9",
+          "run.py": "2b0910864355e37d1e41551d20f086934a4f972899f6bc4595a13e44fbfbbcac",
+          "model.py": "ab88ac37b410bea1a1113524995a971d36b973293de7d5f89881ea7d7cee3e9b",
+          "data.py": "89297f58c577f6649915dab21ff8e20cdb73f28ce3dfe6ee9cf60c819370ba9c"
+        },
+        "prefix_cache_sha256": "109ce76054342b1f00a9709a9ac213c30942da05cffbe9f74dd7392c91ab6bfb",
+        "prefix_manifest_sha256": "a19f4647a53a08d6fd2b2542f533c969e2ec4d6e82e16cb24adf675b30902552",
+        "selection_file_sha256": "0fb81ac4430b7f1a78727248bb295e51f3a9ef38b8ff08ac47b5270e181cf2c0",
+        "software_versions": {
+          "python": "3.10.20",
+          "numpy": "2.2.6",
+          "torch": "2.5.1+cu124",
+          "cuda_runtime": "12.4"
+        },
+        "solver_source_sha256": "ebf0b68c4d6c02998b72a8fc7503d4afb7e0fbf28cd08a346726ddda3b20d1be",
+        "timing_source_sha256": "79c331e19bef17f16014b68eae4658c1846e75d9883463ad2952a85d0bc0ac87"
+      }
+    },
+    {
+      "device": "cpu",
+      "task": "h1",
+      "method": "hdc",
+      "identity": {
+        "benchmark_source_sha256": "45c9a876b3a7c47cbe04cef94674f6e2bea4cf66b193f8b4c11892271368d7c9",
+        "checkpoint_sha256": "b3dcbccd8f7d1ecadf3ebb09b6218f1ddbaa799e1ac7f0a9cfb90df3162bca39",
+        "configuration": {
+          "source": "state",
+          "dimension": 2048,
+          "scale": 1.0,
+          "lam": 3000.0
+        },
+        "implementation_sha256": {
+          "engine.py": "4c87437e6c2b91d030064f466e5713d82b2b571f4906fc3e7317c92eac2c6ae9",
+          "run.py": "2b0910864355e37d1e41551d20f086934a4f972899f6bc4595a13e44fbfbbcac",
+          "model.py": "ab88ac37b410bea1a1113524995a971d36b973293de7d5f89881ea7d7cee3e9b",
+          "data.py": "89297f58c577f6649915dab21ff8e20cdb73f28ce3dfe6ee9cf60c819370ba9c"
+        },
+        "prefix_cache_sha256": "109ce76054342b1f00a9709a9ac213c30942da05cffbe9f74dd7392c91ab6bfb",
+        "prefix_manifest_sha256": "a19f4647a53a08d6fd2b2542f533c969e2ec4d6e82e16cb24adf675b30902552",
+        "selection_file_sha256": "0fb81ac4430b7f1a78727248bb295e51f3a9ef38b8ff08ac47b5270e181cf2c0",
+        "software_versions": {
+          "python": "3.10.20",
+          "numpy": "2.2.6",
+          "torch": "2.5.1+cu124",
+          "cuda_runtime": "12.4"
+        },
+        "solver_source_sha256": "ebf0b68c4d6c02998b72a8fc7503d4afb7e0fbf28cd08a346726ddda3b20d1be",
+        "timing_source_sha256": "79c331e19bef17f16014b68eae4658c1846e75d9883463ad2952a85d0bc0ac87"
+      }
+    },
+    {
+      "device": "cpu",
+      "task": "h1",
+      "method": "readout_tag",
+      "identity": {
+        "benchmark_source_sha256": "45c9a876b3a7c47cbe04cef94674f6e2bea4cf66b193f8b4c11892271368d7c9",
+        "checkpoint_sha256": "b3dcbccd8f7d1ecadf3ebb09b6218f1ddbaa799e1ac7f0a9cfb90df3162bca39",
+        "configuration": {
+          "lr": 0.001,
+          "epochs": 20
+        },
+        "implementation_sha256": {
+          "engine.py": "4c87437e6c2b91d030064f466e5713d82b2b571f4906fc3e7317c92eac2c6ae9",
+          "run.py": "2b0910864355e37d1e41551d20f086934a4f972899f6bc4595a13e44fbfbbcac",
+          "model.py": "ab88ac37b410bea1a1113524995a971d36b973293de7d5f89881ea7d7cee3e9b",
+          "data.py": "89297f58c577f6649915dab21ff8e20cdb73f28ce3dfe6ee9cf60c819370ba9c"
+        },
+        "prefix_cache_sha256": "109ce76054342b1f00a9709a9ac213c30942da05cffbe9f74dd7392c91ab6bfb",
+        "prefix_manifest_sha256": "a19f4647a53a08d6fd2b2542f533c969e2ec4d6e82e16cb24adf675b30902552",
+        "selection_file_sha256": "0fb81ac4430b7f1a78727248bb295e51f3a9ef38b8ff08ac47b5270e181cf2c0",
+        "software_versions": {
+          "python": "3.10.20",
+          "numpy": "2.2.6",
+          "torch": "2.5.1+cu124",
+          "cuda_runtime": "12.4"
+        },
+        "solver_source_sha256": "ebf0b68c4d6c02998b72a8fc7503d4afb7e0fbf28cd08a346726ddda3b20d1be",
+        "timing_source_sha256": "79c331e19bef17f16014b68eae4658c1846e75d9883463ad2952a85d0bc0ac87"
+      }
+    },
+    {
+      "device": "cpu",
+      "task": "m1",
+      "method": "closed_linear",
+      "identity": {
+        "benchmark_source_sha256": "45c9a876b3a7c47cbe04cef94674f6e2bea4cf66b193f8b4c11892271368d7c9",
+        "checkpoint_sha256": "4d3ca7d2819d46426fde6563986d4ac3ece16512c9caed4d648913d90fcbbcc4",
+        "configuration": {
+          "lam": 30.0
+        },
+        "implementation_sha256": {
+          "engine.py": "4c87437e6c2b91d030064f466e5713d82b2b571f4906fc3e7317c92eac2c6ae9",
+          "run.py": "2b0910864355e37d1e41551d20f086934a4f972899f6bc4595a13e44fbfbbcac",
+          "model.py": "ab88ac37b410bea1a1113524995a971d36b973293de7d5f89881ea7d7cee3e9b",
+          "data.py": "89297f58c577f6649915dab21ff8e20cdb73f28ce3dfe6ee9cf60c819370ba9c"
+        },
+        "prefix_cache_sha256": "24c07d42e0979f768ad529603e8c9a3a70202ffdf07cb15b1af7e778e040cdcc",
+        "prefix_manifest_sha256": "b998820f169a14b0b9dbd14592fb8b6e7a8f0d793c24ad09c29a300fade29ee8",
+        "selection_file_sha256": "c2973ffa0b2c471bf4681e1615fca802f742919683ca1ee44792a1e37872be7d",
+        "software_versions": {
+          "python": "3.10.20",
+          "numpy": "2.2.6",
+          "torch": "2.5.1+cu124",
+          "cuda_runtime": "12.4"
+        },
+        "solver_source_sha256": "ebf0b68c4d6c02998b72a8fc7503d4afb7e0fbf28cd08a346726ddda3b20d1be",
+        "timing_source_sha256": "79c331e19bef17f16014b68eae4658c1846e75d9883463ad2952a85d0bc0ac87"
+      }
+    },
+    {
+      "device": "cpu",
+      "task": "m1",
+      "method": "hdc",
+      "identity": {
+        "benchmark_source_sha256": "45c9a876b3a7c47cbe04cef94674f6e2bea4cf66b193f8b4c11892271368d7c9",
+        "checkpoint_sha256": "4d3ca7d2819d46426fde6563986d4ac3ece16512c9caed4d648913d90fcbbcc4",
+        "configuration": {
+          "source": "state",
+          "dimension": 4096,
+          "scale": 1.0,
+          "lam": 1000.0
+        },
+        "implementation_sha256": {
+          "engine.py": "4c87437e6c2b91d030064f466e5713d82b2b571f4906fc3e7317c92eac2c6ae9",
+          "run.py": "2b0910864355e37d1e41551d20f086934a4f972899f6bc4595a13e44fbfbbcac",
+          "model.py": "ab88ac37b410bea1a1113524995a971d36b973293de7d5f89881ea7d7cee3e9b",
+          "data.py": "89297f58c577f6649915dab21ff8e20cdb73f28ce3dfe6ee9cf60c819370ba9c"
+        },
+        "prefix_cache_sha256": "24c07d42e0979f768ad529603e8c9a3a70202ffdf07cb15b1af7e778e040cdcc",
+        "prefix_manifest_sha256": "b998820f169a14b0b9dbd14592fb8b6e7a8f0d793c24ad09c29a300fade29ee8",
+        "selection_file_sha256": "c2973ffa0b2c471bf4681e1615fca802f742919683ca1ee44792a1e37872be7d",
+        "software_versions": {
+          "python": "3.10.20",
+          "numpy": "2.2.6",
+          "torch": "2.5.1+cu124",
+          "cuda_runtime": "12.4"
+        },
+        "solver_source_sha256": "ebf0b68c4d6c02998b72a8fc7503d4afb7e0fbf28cd08a346726ddda3b20d1be",
+        "timing_source_sha256": "79c331e19bef17f16014b68eae4658c1846e75d9883463ad2952a85d0bc0ac87"
+      }
+    },
+    {
+      "device": "cpu",
+      "task": "m1",
+      "method": "readout_tag",
+      "identity": {
+        "benchmark_source_sha256": "45c9a876b3a7c47cbe04cef94674f6e2bea4cf66b193f8b4c11892271368d7c9",
+        "checkpoint_sha256": "4d3ca7d2819d46426fde6563986d4ac3ece16512c9caed4d648913d90fcbbcc4",
+        "configuration": {
+          "lr": 0.001,
+          "epochs": 40
+        },
+        "implementation_sha256": {
+          "engine.py": "4c87437e6c2b91d030064f466e5713d82b2b571f4906fc3e7317c92eac2c6ae9",
+          "run.py": "2b0910864355e37d1e41551d20f086934a4f972899f6bc4595a13e44fbfbbcac",
+          "model.py": "ab88ac37b410bea1a1113524995a971d36b973293de7d5f89881ea7d7cee3e9b",
+          "data.py": "89297f58c577f6649915dab21ff8e20cdb73f28ce3dfe6ee9cf60c819370ba9c"
+        },
+        "prefix_cache_sha256": "24c07d42e0979f768ad529603e8c9a3a70202ffdf07cb15b1af7e778e040cdcc",
+        "prefix_manifest_sha256": "b998820f169a14b0b9dbd14592fb8b6e7a8f0d793c24ad09c29a300fade29ee8",
+        "selection_file_sha256": "c2973ffa0b2c471bf4681e1615fca802f742919683ca1ee44792a1e37872be7d",
+        "software_versions": {
+          "python": "3.10.20",
+          "numpy": "2.2.6",
+          "torch": "2.5.1+cu124",
+          "cuda_runtime": "12.4"
+        },
+        "solver_source_sha256": "ebf0b68c4d6c02998b72a8fc7503d4afb7e0fbf28cd08a346726ddda3b20d1be",
+        "timing_source_sha256": "79c331e19bef17f16014b68eae4658c1846e75d9883463ad2952a85d0bc0ac87"
+      }
+    },
+    {
+      "device": "cpu",
+      "task": "m2",
+      "method": "closed_linear",
+      "identity": {
+        "benchmark_source_sha256": "45c9a876b3a7c47cbe04cef94674f6e2bea4cf66b193f8b4c11892271368d7c9",
+        "checkpoint_sha256": "ed7de3ea05da21f43ec0e7e314afbefaa68c2f1f879c09f3c52455c4be07a34c",
+        "configuration": {
+          "lam": 30.0
+        },
+        "implementation_sha256": {
+          "engine.py": "4c87437e6c2b91d030064f466e5713d82b2b571f4906fc3e7317c92eac2c6ae9",
+          "run.py": "2b0910864355e37d1e41551d20f086934a4f972899f6bc4595a13e44fbfbbcac",
+          "model.py": "ab88ac37b410bea1a1113524995a971d36b973293de7d5f89881ea7d7cee3e9b",
+          "data.py": "89297f58c577f6649915dab21ff8e20cdb73f28ce3dfe6ee9cf60c819370ba9c"
+        },
+        "prefix_cache_sha256": "ef1439bd61dd59ebb432132eed965508a5ee6775d2207dbe80154f323e38c6fa",
+        "prefix_manifest_sha256": "388efa7c3b4456a1edf6830ca3904d301ef874c736b17281e23571e9598dce67",
+        "selection_file_sha256": "7d40a483bbad5a7f772b46fe2ab5b531c20028a22f70dd34f49ca531493c28f3",
+        "software_versions": {
+          "python": "3.10.20",
+          "numpy": "2.2.6",
+          "torch": "2.5.1+cu124",
+          "cuda_runtime": "12.4"
+        },
+        "solver_source_sha256": "ebf0b68c4d6c02998b72a8fc7503d4afb7e0fbf28cd08a346726ddda3b20d1be",
+        "timing_source_sha256": "79c331e19bef17f16014b68eae4658c1846e75d9883463ad2952a85d0bc0ac87"
+      }
+    },
+    {
+      "device": "cpu",
+      "task": "m2",
+      "method": "hdc",
+      "identity": {
+        "benchmark_source_sha256": "45c9a876b3a7c47cbe04cef94674f6e2bea4cf66b193f8b4c11892271368d7c9",
+        "checkpoint_sha256": "ed7de3ea05da21f43ec0e7e314afbefaa68c2f1f879c09f3c52455c4be07a34c",
+        "configuration": {
+          "source": "state",
+          "dimension": 2048,
+          "scale": 1.0,
+          "lam": 1000.0
+        },
+        "implementation_sha256": {
+          "engine.py": "4c87437e6c2b91d030064f466e5713d82b2b571f4906fc3e7317c92eac2c6ae9",
+          "run.py": "2b0910864355e37d1e41551d20f086934a4f972899f6bc4595a13e44fbfbbcac",
+          "model.py": "ab88ac37b410bea1a1113524995a971d36b973293de7d5f89881ea7d7cee3e9b",
+          "data.py": "89297f58c577f6649915dab21ff8e20cdb73f28ce3dfe6ee9cf60c819370ba9c"
+        },
+        "prefix_cache_sha256": "ef1439bd61dd59ebb432132eed965508a5ee6775d2207dbe80154f323e38c6fa",
+        "prefix_manifest_sha256": "388efa7c3b4456a1edf6830ca3904d301ef874c736b17281e23571e9598dce67",
+        "selection_file_sha256": "7d40a483bbad5a7f772b46fe2ab5b531c20028a22f70dd34f49ca531493c28f3",
+        "software_versions": {
+          "python": "3.10.20",
+          "numpy": "2.2.6",
+          "torch": "2.5.1+cu124",
+          "cuda_runtime": "12.4"
+        },
+        "solver_source_sha256": "ebf0b68c4d6c02998b72a8fc7503d4afb7e0fbf28cd08a346726ddda3b20d1be",
+        "timing_source_sha256": "79c331e19bef17f16014b68eae4658c1846e75d9883463ad2952a85d0bc0ac87"
+      }
+    },
+    {
+      "device": "cpu",
+      "task": "m2",
+      "method": "readout_tag",
+      "identity": {
+        "benchmark_source_sha256": "45c9a876b3a7c47cbe04cef94674f6e2bea4cf66b193f8b4c11892271368d7c9",
+        "checkpoint_sha256": "ed7de3ea05da21f43ec0e7e314afbefaa68c2f1f879c09f3c52455c4be07a34c",
+        "configuration": {
+          "lr": 0.003,
+          "epochs": 10
+        },
+        "implementation_sha256": {
+          "engine.py": "4c87437e6c2b91d030064f466e5713d82b2b571f4906fc3e7317c92eac2c6ae9",
+          "run.py": "2b0910864355e37d1e41551d20f086934a4f972899f6bc4595a13e44fbfbbcac",
+          "model.py": "ab88ac37b410bea1a1113524995a971d36b973293de7d5f89881ea7d7cee3e9b",
+          "data.py": "89297f58c577f6649915dab21ff8e20cdb73f28ce3dfe6ee9cf60c819370ba9c"
+        },
+        "prefix_cache_sha256": "ef1439bd61dd59ebb432132eed965508a5ee6775d2207dbe80154f323e38c6fa",
+        "prefix_manifest_sha256": "388efa7c3b4456a1edf6830ca3904d301ef874c736b17281e23571e9598dce67",
+        "selection_file_sha256": "7d40a483bbad5a7f772b46fe2ab5b531c20028a22f70dd34f49ca531493c28f3",
+        "software_versions": {
+          "python": "3.10.20",
+          "numpy": "2.2.6",
+          "torch": "2.5.1+cu124",
+          "cuda_runtime": "12.4"
+        },
+        "solver_source_sha256": "ebf0b68c4d6c02998b72a8fc7503d4afb7e0fbf28cd08a346726ddda3b20d1be",
+        "timing_source_sha256": "79c331e19bef17f16014b68eae4658c1846e75d9883463ad2952a85d0bc0ac87"
+      }
+    },
+    {
+      "device": "cuda",
+      "task": "h1",
+      "method": "closed_linear",
+      "identity": {
+        "benchmark_source_sha256": "45c9a876b3a7c47cbe04cef94674f6e2bea4cf66b193f8b4c11892271368d7c9",
+        "checkpoint_sha256": "b3dcbccd8f7d1ecadf3ebb09b6218f1ddbaa799e1ac7f0a9cfb90df3162bca39",
+        "configuration": {
+          "lam": 300.0
+        },
+        "implementation_sha256": {
+          "engine.py": "4c87437e6c2b91d030064f466e5713d82b2b571f4906fc3e7317c92eac2c6ae9",
+          "run.py": "2b0910864355e37d1e41551d20f086934a4f972899f6bc4595a13e44fbfbbcac",
+          "model.py": "ab88ac37b410bea1a1113524995a971d36b973293de7d5f89881ea7d7cee3e9b",
+          "data.py": "89297f58c577f6649915dab21ff8e20cdb73f28ce3dfe6ee9cf60c819370ba9c"
+        },
+        "prefix_cache_sha256": "109ce76054342b1f00a9709a9ac213c30942da05cffbe9f74dd7392c91ab6bfb",
+        "prefix_manifest_sha256": "a19f4647a53a08d6fd2b2542f533c969e2ec4d6e82e16cb24adf675b30902552",
+        "selection_file_sha256": "0fb81ac4430b7f1a78727248bb295e51f3a9ef38b8ff08ac47b5270e181cf2c0",
+        "software_versions": {
+          "python": "3.10.20",
+          "numpy": "2.2.6",
+          "torch": "2.5.1+cu124",
+          "cuda_runtime": "12.4"
+        },
+        "solver_source_sha256": "ebf0b68c4d6c02998b72a8fc7503d4afb7e0fbf28cd08a346726ddda3b20d1be",
+        "timing_source_sha256": "79c331e19bef17f16014b68eae4658c1846e75d9883463ad2952a85d0bc0ac87"
+      }
+    },
+    {
+      "device": "cuda",
+      "task": "h1",
+      "method": "finetune_full",
+      "identity": {
+        "benchmark_source_sha256": "45c9a876b3a7c47cbe04cef94674f6e2bea4cf66b193f8b4c11892271368d7c9",
+        "checkpoint_sha256": "b3dcbccd8f7d1ecadf3ebb09b6218f1ddbaa799e1ac7f0a9cfb90df3162bca39",
+        "configuration": {
+          "lr": 1e-05,
+          "epochs": 20
+        },
+        "implementation_sha256": {
+          "engine.py": "4c87437e6c2b91d030064f466e5713d82b2b571f4906fc3e7317c92eac2c6ae9",
+          "run.py": "2b0910864355e37d1e41551d20f086934a4f972899f6bc4595a13e44fbfbbcac",
+          "model.py": "ab88ac37b410bea1a1113524995a971d36b973293de7d5f89881ea7d7cee3e9b",
+          "data.py": "89297f58c577f6649915dab21ff8e20cdb73f28ce3dfe6ee9cf60c819370ba9c"
+        },
+        "prefix_cache_sha256": "109ce76054342b1f00a9709a9ac213c30942da05cffbe9f74dd7392c91ab6bfb",
+        "prefix_manifest_sha256": "a19f4647a53a08d6fd2b2542f533c969e2ec4d6e82e16cb24adf675b30902552",
+        "selection_file_sha256": "0fb81ac4430b7f1a78727248bb295e51f3a9ef38b8ff08ac47b5270e181cf2c0",
+        "software_versions": {
+          "python": "3.10.20",
+          "numpy": "2.2.6",
+          "torch": "2.5.1+cu124",
+          "cuda_runtime": "12.4"
+        },
+        "solver_source_sha256": "ebf0b68c4d6c02998b72a8fc7503d4afb7e0fbf28cd08a346726ddda3b20d1be",
+        "timing_source_sha256": "79c331e19bef17f16014b68eae4658c1846e75d9883463ad2952a85d0bc0ac87"
+      }
+    },
+    {
+      "device": "cuda",
+      "task": "h1",
+      "method": "hdc_primal",
+      "identity": {
+        "benchmark_source_sha256": "45c9a876b3a7c47cbe04cef94674f6e2bea4cf66b193f8b4c11892271368d7c9",
+        "checkpoint_sha256": "b3dcbccd8f7d1ecadf3ebb09b6218f1ddbaa799e1ac7f0a9cfb90df3162bca39",
+        "configuration": {
+          "source": "state",
+          "dimension": 2048,
+          "scale": 1.0,
+          "lam": 3000.0
+        },
+        "implementation_sha256": {
+          "engine.py": "4c87437e6c2b91d030064f466e5713d82b2b571f4906fc3e7317c92eac2c6ae9",
+          "run.py": "2b0910864355e37d1e41551d20f086934a4f972899f6bc4595a13e44fbfbbcac",
+          "model.py": "ab88ac37b410bea1a1113524995a971d36b973293de7d5f89881ea7d7cee3e9b",
+          "data.py": "89297f58c577f6649915dab21ff8e20cdb73f28ce3dfe6ee9cf60c819370ba9c"
+        },
+        "prefix_cache_sha256": "109ce76054342b1f00a9709a9ac213c30942da05cffbe9f74dd7392c91ab6bfb",
+        "prefix_manifest_sha256": "a19f4647a53a08d6fd2b2542f533c969e2ec4d6e82e16cb24adf675b30902552",
+        "selection_file_sha256": "0fb81ac4430b7f1a78727248bb295e51f3a9ef38b8ff08ac47b5270e181cf2c0",
+        "software_versions": {
+          "python": "3.10.20",
+          "numpy": "2.2.6",
+          "torch": "2.5.1+cu124",
+          "cuda_runtime": "12.4"
+        },
+        "solver_source_sha256": "ebf0b68c4d6c02998b72a8fc7503d4afb7e0fbf28cd08a346726ddda3b20d1be",
+        "timing_source_sha256": "79c331e19bef17f16014b68eae4658c1846e75d9883463ad2952a85d0bc0ac87"
+      }
+    },
+    {
+      "device": "cuda",
+      "task": "h1",
+      "method": "hdc",
+      "identity": {
+        "benchmark_source_sha256": "45c9a876b3a7c47cbe04cef94674f6e2bea4cf66b193f8b4c11892271368d7c9",
+        "checkpoint_sha256": "b3dcbccd8f7d1ecadf3ebb09b6218f1ddbaa799e1ac7f0a9cfb90df3162bca39",
+        "configuration": {
+          "source": "state",
+          "dimension": 2048,
+          "scale": 1.0,
+          "lam": 3000.0
+        },
+        "implementation_sha256": {
+          "engine.py": "4c87437e6c2b91d030064f466e5713d82b2b571f4906fc3e7317c92eac2c6ae9",
+          "run.py": "2b0910864355e37d1e41551d20f086934a4f972899f6bc4595a13e44fbfbbcac",
+          "model.py": "ab88ac37b410bea1a1113524995a971d36b973293de7d5f89881ea7d7cee3e9b",
+          "data.py": "89297f58c577f6649915dab21ff8e20cdb73f28ce3dfe6ee9cf60c819370ba9c"
+        },
+        "prefix_cache_sha256": "109ce76054342b1f00a9709a9ac213c30942da05cffbe9f74dd7392c91ab6bfb",
+        "prefix_manifest_sha256": "a19f4647a53a08d6fd2b2542f533c969e2ec4d6e82e16cb24adf675b30902552",
+        "selection_file_sha256": "0fb81ac4430b7f1a78727248bb295e51f3a9ef38b8ff08ac47b5270e181cf2c0",
+        "software_versions": {
+          "python": "3.10.20",
+          "numpy": "2.2.6",
+          "torch": "2.5.1+cu124",
+          "cuda_runtime": "12.4"
+        },
+        "solver_source_sha256": "ebf0b68c4d6c02998b72a8fc7503d4afb7e0fbf28cd08a346726ddda3b20d1be",
+        "timing_source_sha256": "79c331e19bef17f16014b68eae4658c1846e75d9883463ad2952a85d0bc0ac87"
+      }
+    },
+    {
+      "device": "cuda",
+      "task": "h1",
+      "method": "readout_tag",
+      "identity": {
+        "benchmark_source_sha256": "45c9a876b3a7c47cbe04cef94674f6e2bea4cf66b193f8b4c11892271368d7c9",
+        "checkpoint_sha256": "b3dcbccd8f7d1ecadf3ebb09b6218f1ddbaa799e1ac7f0a9cfb90df3162bca39",
+        "configuration": {
+          "lr": 0.001,
+          "epochs": 20
+        },
+        "implementation_sha256": {
+          "engine.py": "4c87437e6c2b91d030064f466e5713d82b2b571f4906fc3e7317c92eac2c6ae9",
+          "run.py": "2b0910864355e37d1e41551d20f086934a4f972899f6bc4595a13e44fbfbbcac",
+          "model.py": "ab88ac37b410bea1a1113524995a971d36b973293de7d5f89881ea7d7cee3e9b",
+          "data.py": "89297f58c577f6649915dab21ff8e20cdb73f28ce3dfe6ee9cf60c819370ba9c"
+        },
+        "prefix_cache_sha256": "109ce76054342b1f00a9709a9ac213c30942da05cffbe9f74dd7392c91ab6bfb",
+        "prefix_manifest_sha256": "a19f4647a53a08d6fd2b2542f533c969e2ec4d6e82e16cb24adf675b30902552",
+        "selection_file_sha256": "0fb81ac4430b7f1a78727248bb295e51f3a9ef38b8ff08ac47b5270e181cf2c0",
+        "software_versions": {
+          "python": "3.10.20",
+          "numpy": "2.2.6",
+          "torch": "2.5.1+cu124",
+          "cuda_runtime": "12.4"
+        },
+        "solver_source_sha256": "ebf0b68c4d6c02998b72a8fc7503d4afb7e0fbf28cd08a346726ddda3b20d1be",
+        "timing_source_sha256": "79c331e19bef17f16014b68eae4658c1846e75d9883463ad2952a85d0bc0ac87"
+      }
+    },
+    {
+      "device": "cuda",
+      "task": "m1",
+      "method": "closed_linear",
+      "identity": {
+        "benchmark_source_sha256": "45c9a876b3a7c47cbe04cef94674f6e2bea4cf66b193f8b4c11892271368d7c9",
+        "checkpoint_sha256": "4d3ca7d2819d46426fde6563986d4ac3ece16512c9caed4d648913d90fcbbcc4",
+        "configuration": {
+          "lam": 30.0
+        },
+        "implementation_sha256": {
+          "engine.py": "4c87437e6c2b91d030064f466e5713d82b2b571f4906fc3e7317c92eac2c6ae9",
+          "run.py": "2b0910864355e37d1e41551d20f086934a4f972899f6bc4595a13e44fbfbbcac",
+          "model.py": "ab88ac37b410bea1a1113524995a971d36b973293de7d5f89881ea7d7cee3e9b",
+          "data.py": "89297f58c577f6649915dab21ff8e20cdb73f28ce3dfe6ee9cf60c819370ba9c"
+        },
+        "prefix_cache_sha256": "24c07d42e0979f768ad529603e8c9a3a70202ffdf07cb15b1af7e778e040cdcc",
+        "prefix_manifest_sha256": "b998820f169a14b0b9dbd14592fb8b6e7a8f0d793c24ad09c29a300fade29ee8",
+        "selection_file_sha256": "c2973ffa0b2c471bf4681e1615fca802f742919683ca1ee44792a1e37872be7d",
+        "software_versions": {
+          "python": "3.10.20",
+          "numpy": "2.2.6",
+          "torch": "2.5.1+cu124",
+          "cuda_runtime": "12.4"
+        },
+        "solver_source_sha256": "ebf0b68c4d6c02998b72a8fc7503d4afb7e0fbf28cd08a346726ddda3b20d1be",
+        "timing_source_sha256": "79c331e19bef17f16014b68eae4658c1846e75d9883463ad2952a85d0bc0ac87"
+      }
+    },
+    {
+      "device": "cuda",
+      "task": "m1",
+      "method": "finetune_full",
+      "identity": {
+        "benchmark_source_sha256": "45c9a876b3a7c47cbe04cef94674f6e2bea4cf66b193f8b4c11892271368d7c9",
+        "checkpoint_sha256": "4d3ca7d2819d46426fde6563986d4ac3ece16512c9caed4d648913d90fcbbcc4",
+        "configuration": {
+          "lr": 3e-05,
+          "epochs": 2
+        },
+        "implementation_sha256": {
+          "engine.py": "4c87437e6c2b91d030064f466e5713d82b2b571f4906fc3e7317c92eac2c6ae9",
+          "run.py": "2b0910864355e37d1e41551d20f086934a4f972899f6bc4595a13e44fbfbbcac",
+          "model.py": "ab88ac37b410bea1a1113524995a971d36b973293de7d5f89881ea7d7cee3e9b",
+          "data.py": "89297f58c577f6649915dab21ff8e20cdb73f28ce3dfe6ee9cf60c819370ba9c"
+        },
+        "prefix_cache_sha256": "24c07d42e0979f768ad529603e8c9a3a70202ffdf07cb15b1af7e778e040cdcc",
+        "prefix_manifest_sha256": "b998820f169a14b0b9dbd14592fb8b6e7a8f0d793c24ad09c29a300fade29ee8",
+        "selection_file_sha256": "c2973ffa0b2c471bf4681e1615fca802f742919683ca1ee44792a1e37872be7d",
+        "software_versions": {
+          "python": "3.10.20",
+          "numpy": "2.2.6",
+          "torch": "2.5.1+cu124",
+          "cuda_runtime": "12.4"
+        },
+        "solver_source_sha256": "ebf0b68c4d6c02998b72a8fc7503d4afb7e0fbf28cd08a346726ddda3b20d1be",
+        "timing_source_sha256": "79c331e19bef17f16014b68eae4658c1846e75d9883463ad2952a85d0bc0ac87"
+      }
+    },
+    {
+      "device": "cuda",
+      "task": "m1",
+      "method": "hdc_primal",
+      "identity": {
+        "benchmark_source_sha256": "45c9a876b3a7c47cbe04cef94674f6e2bea4cf66b193f8b4c11892271368d7c9",
+        "checkpoint_sha256": "4d3ca7d2819d46426fde6563986d4ac3ece16512c9caed4d648913d90fcbbcc4",
+        "configuration": {
+          "source": "state",
+          "dimension": 4096,
+          "scale": 1.0,
+          "lam": 1000.0
+        },
+        "implementation_sha256": {
+          "engine.py": "4c87437e6c2b91d030064f466e5713d82b2b571f4906fc3e7317c92eac2c6ae9",
+          "run.py": "2b0910864355e37d1e41551d20f086934a4f972899f6bc4595a13e44fbfbbcac",
+          "model.py": "ab88ac37b410bea1a1113524995a971d36b973293de7d5f89881ea7d7cee3e9b",
+          "data.py": "89297f58c577f6649915dab21ff8e20cdb73f28ce3dfe6ee9cf60c819370ba9c"
+        },
+        "prefix_cache_sha256": "24c07d42e0979f768ad529603e8c9a3a70202ffdf07cb15b1af7e778e040cdcc",
+        "prefix_manifest_sha256": "b998820f169a14b0b9dbd14592fb8b6e7a8f0d793c24ad09c29a300fade29ee8",
+        "selection_file_sha256": "c2973ffa0b2c471bf4681e1615fca802f742919683ca1ee44792a1e37872be7d",
+        "software_versions": {
+          "python": "3.10.20",
+          "numpy": "2.2.6",
+          "torch": "2.5.1+cu124",
+          "cuda_runtime": "12.4"
+        },
+        "solver_source_sha256": "ebf0b68c4d6c02998b72a8fc7503d4afb7e0fbf28cd08a346726ddda3b20d1be",
+        "timing_source_sha256": "79c331e19bef17f16014b68eae4658c1846e75d9883463ad2952a85d0bc0ac87"
+      }
+    },
+    {
+      "device": "cuda",
+      "task": "m1",
+      "method": "hdc",
+      "identity": {
+        "benchmark_source_sha256": "45c9a876b3a7c47cbe04cef94674f6e2bea4cf66b193f8b4c11892271368d7c9",
+        "checkpoint_sha256": "4d3ca7d2819d46426fde6563986d4ac3ece16512c9caed4d648913d90fcbbcc4",
+        "configuration": {
+          "source": "state",
+          "dimension": 4096,
+          "scale": 1.0,
+          "lam": 1000.0
+        },
+        "implementation_sha256": {
+          "engine.py": "4c87437e6c2b91d030064f466e5713d82b2b571f4906fc3e7317c92eac2c6ae9",
+          "run.py": "2b0910864355e37d1e41551d20f086934a4f972899f6bc4595a13e44fbfbbcac",
+          "model.py": "ab88ac37b410bea1a1113524995a971d36b973293de7d5f89881ea7d7cee3e9b",
+          "data.py": "89297f58c577f6649915dab21ff8e20cdb73f28ce3dfe6ee9cf60c819370ba9c"
+        },
+        "prefix_cache_sha256": "24c07d42e0979f768ad529603e8c9a3a70202ffdf07cb15b1af7e778e040cdcc",
+        "prefix_manifest_sha256": "b998820f169a14b0b9dbd14592fb8b6e7a8f0d793c24ad09c29a300fade29ee8",
+        "selection_file_sha256": "c2973ffa0b2c471bf4681e1615fca802f742919683ca1ee44792a1e37872be7d",
+        "software_versions": {
+          "python": "3.10.20",
+          "numpy": "2.2.6",
+          "torch": "2.5.1+cu124",
+          "cuda_runtime": "12.4"
+        },
+        "solver_source_sha256": "ebf0b68c4d6c02998b72a8fc7503d4afb7e0fbf28cd08a346726ddda3b20d1be",
+        "timing_source_sha256": "79c331e19bef17f16014b68eae4658c1846e75d9883463ad2952a85d0bc0ac87"
+      }
+    },
+    {
+      "device": "cuda",
+      "task": "m1",
+      "method": "readout_tag",
+      "identity": {
+        "benchmark_source_sha256": "45c9a876b3a7c47cbe04cef94674f6e2bea4cf66b193f8b4c11892271368d7c9",
+        "checkpoint_sha256": "4d3ca7d2819d46426fde6563986d4ac3ece16512c9caed4d648913d90fcbbcc4",
+        "configuration": {
+          "lr": 0.001,
+          "epochs": 40
+        },
+        "implementation_sha256": {
+          "engine.py": "4c87437e6c2b91d030064f466e5713d82b2b571f4906fc3e7317c92eac2c6ae9",
+          "run.py": "2b0910864355e37d1e41551d20f086934a4f972899f6bc4595a13e44fbfbbcac",
+          "model.py": "ab88ac37b410bea1a1113524995a971d36b973293de7d5f89881ea7d7cee3e9b",
+          "data.py": "89297f58c577f6649915dab21ff8e20cdb73f28ce3dfe6ee9cf60c819370ba9c"
+        },
+        "prefix_cache_sha256": "24c07d42e0979f768ad529603e8c9a3a70202ffdf07cb15b1af7e778e040cdcc",
+        "prefix_manifest_sha256": "b998820f169a14b0b9dbd14592fb8b6e7a8f0d793c24ad09c29a300fade29ee8",
+        "selection_file_sha256": "c2973ffa0b2c471bf4681e1615fca802f742919683ca1ee44792a1e37872be7d",
+        "software_versions": {
+          "python": "3.10.20",
+          "numpy": "2.2.6",
+          "torch": "2.5.1+cu124",
+          "cuda_runtime": "12.4"
+        },
+        "solver_source_sha256": "ebf0b68c4d6c02998b72a8fc7503d4afb7e0fbf28cd08a346726ddda3b20d1be",
+        "timing_source_sha256": "79c331e19bef17f16014b68eae4658c1846e75d9883463ad2952a85d0bc0ac87"
+      }
+    },
+    {
+      "device": "cuda",
+      "task": "m2",
+      "method": "closed_linear",
+      "identity": {
+        "benchmark_source_sha256": "45c9a876b3a7c47cbe04cef94674f6e2bea4cf66b193f8b4c11892271368d7c9",
+        "checkpoint_sha256": "ed7de3ea05da21f43ec0e7e314afbefaa68c2f1f879c09f3c52455c4be07a34c",
+        "configuration": {
+          "lam": 30.0
+        },
+        "implementation_sha256": {
+          "engine.py": "4c87437e6c2b91d030064f466e5713d82b2b571f4906fc3e7317c92eac2c6ae9",
+          "run.py": "2b0910864355e37d1e41551d20f086934a4f972899f6bc4595a13e44fbfbbcac",
+          "model.py": "ab88ac37b410bea1a1113524995a971d36b973293de7d5f89881ea7d7cee3e9b",
+          "data.py": "89297f58c577f6649915dab21ff8e20cdb73f28ce3dfe6ee9cf60c819370ba9c"
+        },
+        "prefix_cache_sha256": "ef1439bd61dd59ebb432132eed965508a5ee6775d2207dbe80154f323e38c6fa",
+        "prefix_manifest_sha256": "388efa7c3b4456a1edf6830ca3904d301ef874c736b17281e23571e9598dce67",
+        "selection_file_sha256": "7d40a483bbad5a7f772b46fe2ab5b531c20028a22f70dd34f49ca531493c28f3",
+        "software_versions": {
+          "python": "3.10.20",
+          "numpy": "2.2.6",
+          "torch": "2.5.1+cu124",
+          "cuda_runtime": "12.4"
+        },
+        "solver_source_sha256": "ebf0b68c4d6c02998b72a8fc7503d4afb7e0fbf28cd08a346726ddda3b20d1be",
+        "timing_source_sha256": "79c331e19bef17f16014b68eae4658c1846e75d9883463ad2952a85d0bc0ac87"
+      }
+    },
+    {
+      "device": "cuda",
+      "task": "m2",
+      "method": "finetune_full",
+      "identity": {
+        "benchmark_source_sha256": "45c9a876b3a7c47cbe04cef94674f6e2bea4cf66b193f8b4c11892271368d7c9",
+        "checkpoint_sha256": "ed7de3ea05da21f43ec0e7e314afbefaa68c2f1f879c09f3c52455c4be07a34c",
+        "configuration": {
+          "lr": 3e-06,
+          "epochs": 80
+        },
+        "implementation_sha256": {
+          "engine.py": "4c87437e6c2b91d030064f466e5713d82b2b571f4906fc3e7317c92eac2c6ae9",
+          "run.py": "2b0910864355e37d1e41551d20f086934a4f972899f6bc4595a13e44fbfbbcac",
+          "model.py": "ab88ac37b410bea1a1113524995a971d36b973293de7d5f89881ea7d7cee3e9b",
+          "data.py": "89297f58c577f6649915dab21ff8e20cdb73f28ce3dfe6ee9cf60c819370ba9c"
+        },
+        "prefix_cache_sha256": "ef1439bd61dd59ebb432132eed965508a5ee6775d2207dbe80154f323e38c6fa",
+        "prefix_manifest_sha256": "388efa7c3b4456a1edf6830ca3904d301ef874c736b17281e23571e9598dce67",
+        "selection_file_sha256": "7d40a483bbad5a7f772b46fe2ab5b531c20028a22f70dd34f49ca531493c28f3",
+        "software_versions": {
+          "python": "3.10.20",
+          "numpy": "2.2.6",
+          "torch": "2.5.1+cu124",
+          "cuda_runtime": "12.4"
+        },
+        "solver_source_sha256": "ebf0b68c4d6c02998b72a8fc7503d4afb7e0fbf28cd08a346726ddda3b20d1be",
+        "timing_source_sha256": "79c331e19bef17f16014b68eae4658c1846e75d9883463ad2952a85d0bc0ac87"
+      }
+    },
+    {
+      "device": "cuda",
+      "task": "m2",
+      "method": "hdc_primal",
+      "identity": {
+        "benchmark_source_sha256": "45c9a876b3a7c47cbe04cef94674f6e2bea4cf66b193f8b4c11892271368d7c9",
+        "checkpoint_sha256": "ed7de3ea05da21f43ec0e7e314afbefaa68c2f1f879c09f3c52455c4be07a34c",
+        "configuration": {
+          "source": "state",
+          "dimension": 2048,
+          "scale": 1.0,
+          "lam": 1000.0
+        },
+        "implementation_sha256": {
+          "engine.py": "4c87437e6c2b91d030064f466e5713d82b2b571f4906fc3e7317c92eac2c6ae9",
+          "run.py": "2b0910864355e37d1e41551d20f086934a4f972899f6bc4595a13e44fbfbbcac",
+          "model.py": "ab88ac37b410bea1a1113524995a971d36b973293de7d5f89881ea7d7cee3e9b",
+          "data.py": "89297f58c577f6649915dab21ff8e20cdb73f28ce3dfe6ee9cf60c819370ba9c"
+        },
+        "prefix_cache_sha256": "ef1439bd61dd59ebb432132eed965508a5ee6775d2207dbe80154f323e38c6fa",
+        "prefix_manifest_sha256": "388efa7c3b4456a1edf6830ca3904d301ef874c736b17281e23571e9598dce67",
+        "selection_file_sha256": "7d40a483bbad5a7f772b46fe2ab5b531c20028a22f70dd34f49ca531493c28f3",
+        "software_versions": {
+          "python": "3.10.20",
+          "numpy": "2.2.6",
+          "torch": "2.5.1+cu124",
+          "cuda_runtime": "12.4"
+        },
+        "solver_source_sha256": "ebf0b68c4d6c02998b72a8fc7503d4afb7e0fbf28cd08a346726ddda3b20d1be",
+        "timing_source_sha256": "79c331e19bef17f16014b68eae4658c1846e75d9883463ad2952a85d0bc0ac87"
+      }
+    },
+    {
+      "device": "cuda",
+      "task": "m2",
+      "method": "hdc",
+      "identity": {
+        "benchmark_source_sha256": "45c9a876b3a7c47cbe04cef94674f6e2bea4cf66b193f8b4c11892271368d7c9",
+        "checkpoint_sha256": "ed7de3ea05da21f43ec0e7e314afbefaa68c2f1f879c09f3c52455c4be07a34c",
+        "configuration": {
+          "source": "state",
+          "dimension": 2048,
+          "scale": 1.0,
+          "lam": 1000.0
+        },
+        "implementation_sha256": {
+          "engine.py": "4c87437e6c2b91d030064f466e5713d82b2b571f4906fc3e7317c92eac2c6ae9",
+          "run.py": "2b0910864355e37d1e41551d20f086934a4f972899f6bc4595a13e44fbfbbcac",
+          "model.py": "ab88ac37b410bea1a1113524995a971d36b973293de7d5f89881ea7d7cee3e9b",
+          "data.py": "89297f58c577f6649915dab21ff8e20cdb73f28ce3dfe6ee9cf60c819370ba9c"
+        },
+        "prefix_cache_sha256": "ef1439bd61dd59ebb432132eed965508a5ee6775d2207dbe80154f323e38c6fa",
+        "prefix_manifest_sha256": "388efa7c3b4456a1edf6830ca3904d301ef874c736b17281e23571e9598dce67",
+        "selection_file_sha256": "7d40a483bbad5a7f772b46fe2ab5b531c20028a22f70dd34f49ca531493c28f3",
+        "software_versions": {
+          "python": "3.10.20",
+          "numpy": "2.2.6",
+          "torch": "2.5.1+cu124",
+          "cuda_runtime": "12.4"
+        },
+        "solver_source_sha256": "ebf0b68c4d6c02998b72a8fc7503d4afb7e0fbf28cd08a346726ddda3b20d1be",
+        "timing_source_sha256": "79c331e19bef17f16014b68eae4658c1846e75d9883463ad2952a85d0bc0ac87"
+      }
+    },
+    {
+      "device": "cuda",
+      "task": "m2",
+      "method": "readout_tag",
+      "identity": {
+        "benchmark_source_sha256": "45c9a876b3a7c47cbe04cef94674f6e2bea4cf66b193f8b4c11892271368d7c9",
+        "checkpoint_sha256": "ed7de3ea05da21f43ec0e7e314afbefaa68c2f1f879c09f3c52455c4be07a34c",
+        "configuration": {
+          "lr": 0.003,
+          "epochs": 10
+        },
+        "implementation_sha256": {
+          "engine.py": "4c87437e6c2b91d030064f466e5713d82b2b571f4906fc3e7317c92eac2c6ae9",
+          "run.py": "2b0910864355e37d1e41551d20f086934a4f972899f6bc4595a13e44fbfbbcac",
+          "model.py": "ab88ac37b410bea1a1113524995a971d36b973293de7d5f89881ea7d7cee3e9b",
+          "data.py": "89297f58c577f6649915dab21ff8e20cdb73f28ce3dfe6ee9cf60c819370ba9c"
+        },
+        "prefix_cache_sha256": "ef1439bd61dd59ebb432132eed965508a5ee6775d2207dbe80154f323e38c6fa",
+        "prefix_manifest_sha256": "388efa7c3b4456a1edf6830ca3904d301ef874c736b17281e23571e9598dce67",
+        "selection_file_sha256": "7d40a483bbad5a7f772b46fe2ab5b531c20028a22f70dd34f49ca531493c28f3",
+        "software_versions": {
+          "python": "3.10.20",
+          "numpy": "2.2.6",
+          "torch": "2.5.1+cu124",
+          "cuda_runtime": "12.4"
+        },
+        "solver_source_sha256": "ebf0b68c4d6c02998b72a8fc7503d4afb7e0fbf28cd08a346726ddda3b20d1be",
+        "timing_source_sha256": "79c331e19bef17f16014b68eae4658c1846e75d9883463ad2952a85d0bc0ac87"
+      }
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "task": "m1",
+  "method": "closed_linear",
+  "device": "cpu",
+  "repetition": 2,
+  "configuration": {
+    "lam": 30.0
+  },
+  "benchmark_source_sha256": "45c9a876b3a7c47cbe04cef94674f6e2bea4cf66b193f8b4c11892271368d7c9",
+  "solver_source_sha256": "ebf0b68c4d6c02998b72a8fc7503d4afb7e0fbf28cd08a346726ddda3b20d1be",
+  "selection_file_sha256": "c2973ffa0b2c471bf4681e1615fca802f742919683ca1ee44792a1e37872be7d",
+  "prefix_manifest_sha256": "b998820f169a14b0b9dbd14592fb8b6e7a8f0d793c24ad09c29a300fade29ee8",
+  "implementation_sha256": {
+    "engine.py": "4c87437e6c2b91d030064f466e5713d82b2b571f4906fc3e7317c92eac2c6ae9",
+    "run.py": "2b0910864355e37d1e41551d20f086934a4f972899f6bc4595a13e44fbfbbcac",
+    "model.py": "ab88ac37b410bea1a1113524995a971d36b973293de7d5f89881ea7d7cee3e9b",
+    "data.py": "89297f58c577f6649915dab21ff8e20cdb73f28ce3dfe6ee9cf60c819370ba9c"
+  },
+  "checkpoint_sha256": "4d3ca7d2819d46426fde6563986d4ac3ece16512c9caed4d648913d90fcbbcc4",
+  "prefix_cache_sha256": "24c07d42e0979f768ad529603e8c9a3a70202ffdf07cb15b1af7e778e040cdcc",
+  "software_versions": {
+    "python": "3.10.20",
+    "numpy": "2.2.6",
+    "torch": "2.5.1+cu124",
+    "cuda_runtime": "12.4"
+  },
+  "timing_source_sha256": "79c331e19bef17f16014b68eae4658c1846e75d9883463ad2952a85d0bc0ac87",
+  "seed": 101,
+  "threads": 4,
+  "order": [
+    2,
+    0,
+    1
+  ],
+  "startup_first_forward_s": 0.6565172399859875,
+  "startup_gradient_s": 2.252057028003037,
+  "startup_solver_s": 0.398866567062214,
+  "rows": [
+    {
+      "name": "20121024",
+      "prefix_bins": 3336,
+      "labeled_bins": 517,
+      "session_index": 2,
+      "position": 0,
+      "seconds": 0.2770083309151232,
+      "process_rss_base_bytes": 574365696,
+      "process_rss_peak_bytes": 614555648,
+      "process_rss_increment_bytes": 40189952
+    },
+    {
+      "name": "20121004",
+      "prefix_bins": 1721,
+      "labeled_bins": 520,
+      "session_index": 0,
+      "position": 1,
+      "seconds": 0.18255012296140194,
+      "process_rss_base_bytes": 575324160,
+      "process_rss_peak_bytes": 624062464,
+      "process_rss_increment_bytes": 48738304
+    },
+    {
+      "name": "20121017",
+      "prefix_bins": 1671,
+      "labeled_bins": 523,
+      "session_index": 1,
+      "position": 2,
+      "seconds": 1.4271209549624473,
+      "process_rss_base_bytes": 575340544,
+      "process_rss_peak_bytes": 622727168,
+      "process_rss_increment_bytes": 47386624
+    }
+  ],
+  "platform": "Linux-7.0.0-28-generic-x86_64-with-glibc2.39",
+  "measurement_environment": {
+    "cpu_model": "Intel(R) Core(TM) i9-14900HX",
+    "cpu_affinity": [
+      0,
+      2,
+      4,
+      6
+    ]
+  },
+  "system_load_start": [
+    9.24462890625,
+    10.0654296875,
+    9.3076171875
+  ],
+  "system_load_end": [
+    9.70556640625,
+    10.1474609375,
+    9.33837890625
+  ],
+  "gpu": null,
+  "protocol": "fresh process; pretrained model; normalized prefixes prepared before timing; start-up pass on random arrays before the first timed session: two AdamW training steps on a model copy with a 256-bin batch (startup_gradient_s, of which startup_first_forward_s is the first forward pass), then FHRR encode, float64 Gram product, Cholesky factorization and solve of order 2048 (startup_solver_s); session order starts at repetition mod sessions and wraps; isolated session update; empty feature cache; prefix only; method initialization, forward pass and update timed; no evaluation suffix; data loading and normalization excluded equally for all methods"
+}

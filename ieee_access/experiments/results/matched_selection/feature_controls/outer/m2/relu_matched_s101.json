@@ -1,0 +1,155 @@
+{
+ "R": [
+  [
+   0.574310302734375,
+   0.43488383293151855,
+   0.4986698031425476,
+   0.506572961807251,
+   0.4954618811607361,
+   0.4757212996482849,
+   0.3640487790107727,
+   0.12195086479187012
+  ],
+  [
+   0.574310302734375,
+   0.43488383293151855,
+   0.4986698031425476,
+   0.506572961807251,
+   0.5266584753990173,
+   0.4757212996482849,
+   0.3640487790107727,
+   0.12195086479187012
+  ],
+  [
+   0.574310302734375,
+   0.43488383293151855,
+   0.4986698031425476,
+   0.506572961807251,
+   0.5266584753990173,
+   0.44263559579849243,
+   0.3640487790107727,
+   0.12195086479187012
+  ],
+  [
+   0.574310302734375,
+   0.43488383293151855,
+   0.4986698031425476,
+   0.506572961807251,
+   0.5266584753990173,
+   0.44263559579849243,
+   0.3924518823623657,
+   0.12195086479187012
+  ],
+  [
+   0.574310302734375,
+   0.43488383293151855,
+   0.4986698031425476,
+   0.506572961807251,
+   0.5266584753990173,
+   0.44263559579849243,
+   0.3924518823623657,
+   0.17061346769332886
+  ]
+ ],
+ "names": [
+  "20201019",
+  "20201020",
+  "20201027",
+  "20201028",
+  "20201030",
+  "20201118",
+  "20201119",
+  "20201124"
+ ],
+ "held_in": 4,
+ "adapt_macs": [
+  68802787718,
+  17234097638,
+  24381211238,
+  52090101905
+ ],
+ "legacy_primal_adapt_macs": [
+  195321763414,
+  143448685354,
+  153372230722,
+  181940012842
+ ],
+ "legacy_symmetric_adapt_macs": [
+  39860660555,
+  10655074025,
+  14749811837,
+  30433692564
+ ],
+ "adapt_seconds": [
+  2.3237765678204596,
+  0.8229277939535677,
+  1.0873565271031111,
+  1.9708558700513095
+ ],
+ "memory": [
+  2623302,
+  2639944,
+  2656586,
+  2673228
+ ],
+ "legacy_memory": [
+  2623044,
+  2639686,
+  2656328,
+  2672970
+ ],
+ "start_macs": 0,
+ "start_seconds": 0,
+ "task": "m2",
+ "seed": 101,
+ "split": "outer",
+ "method": "relu_matched",
+ "configuration": {
+  "kind": "relu_matched",
+  "lam": 100000.0,
+  "dimension": 4096,
+  "source": "state",
+  "relu_width": 8192,
+  "scale": 1.0
+ },
+ "algorithm": "prior-centered ridge; exact primal/dual solve chosen by min(N,d)",
+ "computation_note": "Analytic MACs count the implemented dense Gram product N*d*q, q=min(N,d). Retained scalars include the prior copy. Seconds are cached-feature analysis and are not deployment timings.",
+ "feature_cache": "ieee_access/experiments/results/feature_controls/features/m2/outer/s101",
+ "checkpoint_sha256": "ed7de3ea05da21f43ec0e7e314afbefaa68c2f1f879c09f3c52455c4be07a34c",
+ "extra_feature_parameters": 1835008,
+ "head_width": 8321,
+ "summary": {
+  "acc": 0.44334954023361206,
+  "acc_held_in": 0.503609225153923,
+  "acc_held_out": 0.3830898553133011,
+  "plasticity": 0.3830898553133011,
+  "bwt": 0.0,
+  "bwt_held_in": 0.0,
+  "bwt_held_out": 0.0,
+  "zero_shot_held_out": 0.36429570615291595,
+  "adapt_macs": 40627049624.75,
+  "adapt_seconds": 1.551229189732112,
+  "memory": 2673228.0
+ },
+ "rng_seed": 101,
+ "environment": {
+  "python": "3.10.20",
+  "torch": "2.5.1+cu124",
+  "numpy": "2.2.6",
+  "scipy": "1.15.3",
+  "device": "cuda",
+  "cuda": "12.4",
+  "gpu": "NVIDIA GeForce RTX 4080 Laptop GPU",
+  "runner_sha256": "24ac8cea128a0b78f94887fd5e78dd53779e7f0061ba449b537122d328501302",
+  "plan_sha256": "aae4cda7564ef1c0b93f3995562663a13017f15f7cea32bb93bcc9671a9649ab",
+  "helper_sha256": {
+   "assemble_revision": "5971d670671b82293d2ab0f6f5ef0057801d20850a668377d2335c42539d2298",
+   "baseline_robustness": "f4342964fa19494138276c79063acb19bc6f9d85ee359a8eb20a387d7c9501f3",
+   "efficient_closed_form": "ebf0b68c4d6c02998b72a8fc7503d4afb7e0fbf28cd08a346726ddda3b20d1be",
+   "feature_controls": "686441142685c1ba7c0b707e87e24f65eb512a94fa2afd9f59faf97240eed496"
+  },
+  "tf32_matmul": false,
+  "tf32_cudnn": false,
+  "cpu_threads": 4
+ }
+}

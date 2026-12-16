@@ -1,0 +1,61 @@
+{
+ "task": "m2",
+ "method": "replay",
+ "variant": "full",
+ "seed": 137,
+ "rng_seed": 137,
+ "config": {
+  "lr": 0.0003,
+  "epochs": 10
+ },
+ "selection_sha256": "7d40a483bbad5a7f772b46fe2ab5b531c20028a22f70dd34f49ca531493c28f3",
+ "checkpoint_sha256": "56024cc1a8168d4c562a2f75fb7d143bfc0cf2312e266e366d7bbbdac2ac9fc7",
+ "runner_sha256": "6d593a1e3004ad297f31aa846379063a7d73255cf0fb78f4fe03c93b06c576d5",
+ "implementation_sha256": {
+  "engine.py": "4c87437e6c2b91d030064f466e5713d82b2b571f4906fc3e7317c92eac2c6ae9",
+  "run.py": "2b0910864355e37d1e41551d20f086934a4f972899f6bc4595a13e44fbfbbcac",
+  "model.py": "ab88ac37b410bea1a1113524995a971d36b973293de7d5f89881ea7d7cee3e9b",
+  "data.py": "89297f58c577f6649915dab21ff8e20cdb73f28ce3dfe6ee9cf60c819370ba9c",
+  "efficient_closed_form.py": "ebf0b68c4d6c02998b72a8fc7503d4afb7e0fbf28cd08a346726ddda3b20d1be"
+ },
+ "software_versions": {
+  "python": "3.10.20",
+  "numpy": "2.2.6",
+  "torch": "2.5.1+cu124",
+  "cuda_runtime": "12.4",
+  "device": "cuda"
+ },
+ "data_manifest_sha256": "ad7e9284e1c835794a1464f6e9659a0b407439bd88e49a673d561eb85183672e",
+ "design": "labels",
+ "dose": [
+  0.125,
+  0.25,
+  0.5
+ ],
+ "acc_held_out": [
+  0.3759949207305908,
+  0.3703402578830719,
+  0.39807353913784027
+ ],
+ "acc": [
+  0.4002109616994858,
+  0.3954351767897606,
+  0.43342769145965576
+ ],
+ "adapt_macs": [
+  81266933760.0,
+  209583144960.0,
+  470492774400.0
+ ],
+ "stream_records_sha256": {
+  "stream/labels/m2/replay_p0.125_s137.json": "c6e5234144c35037c1b985a417a7e5dc6cd9f25ac49a289f53e5bbf1d6cadebc",
+  "stream/labels/m2/replay_p0.25_s137.json": "0c2886784463ce03ffc8984ae71defc6fd1cee884e382c419ec88b9afdff508a",
+  "stream/labels/m2/replay_p0.5_s137.json": "2873b33a45e3bd209d0be4743ae3348a2e9fd858af41d8992e29b15db435767a"
+ },
+ "main_stream": {
+  "source": "ieee_access/experiments/results/revised_study/stream/m2/full/replay_s137.json",
+  "sha256": "908d1dc6d5ae1e40a5d7c7c68c43101abb49e45e9e5e314ead4e817ecb6f93f9",
+  "max_abs_difference": 0.0,
+  "tolerance": 0.0001
+ }
+}

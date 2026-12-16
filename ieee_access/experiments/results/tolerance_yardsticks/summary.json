@@ -1,0 +1,1687 @@
+{
+  "analysis": "reference scales for the tolerance of the non-inferiority tests",
+  "tolerance": 0.03,
+  "seeds": [
+    101,
+    113,
+    127,
+    131,
+    137,
+    149,
+    157,
+    163,
+    173,
+    181
+  ],
+  "definitions": {
+    "acc": "mean final R2 over all sessions; held_out is the mean over held-out sessions only",
+    "seed_sd": "sample standard deviation over seeds of the per-seed mean",
+    "held_out_session_sd": "sample standard deviation over held-out sessions of the seed-mean final R2",
+    "tolerance_percent": "100 times the tolerance divided by the stated mean",
+    "held_out_gain_over_frozen": "held-out mean minus the held-out mean of frozen",
+    "ablation": "hdc held-out mean in the variant minus the full backbone at the same seeds",
+    "held_out_bounds": "held-out mean of the first method minus the second over the seeds, with the one-sided 95% lower confidence bound of the paired seed differences, Bonferroni-adjusted over 12 comparisons"
+  },
+  "variants_not_compared": {
+    "epochs25": "training budget",
+    "epochs100": "training budget",
+    "falcon": "reference decoders"
+  },
+  "tasks": {
+    "h1": {
+      "held_in": 6,
+      "held_out": 7,
+      "methods": {
+        "hdc": {
+          "acc_mean": 0.4977090156995333,
+          "held_out_mean": 0.35622733746256147,
+          "acc_seed_sd": 0.009871583820423413,
+          "held_out_seed_sd": 0.015553378793054799,
+          "held_out_session_sd": 0.16211142398476439,
+          "tolerance_percent_of_acc": 6.027618358055018,
+          "tolerance_percent_of_held_out": 8.42158836368164,
+          "held_out_gain_over_frozen": 0.014168239491326451
+        },
+        "full_tag": {
+          "acc_mean": 0.5027012430704557,
+          "held_out_mean": 0.36549861686570306,
+          "acc_seed_sd": 0.011175434590762461,
+          "held_out_seed_sd": 0.01749154107133639,
+          "held_out_session_sd": 0.15265868368204955,
+          "tolerance_percent_of_acc": 5.967759263287792,
+          "tolerance_percent_of_held_out": 8.207965397314497,
+          "held_out_gain_over_frozen": 0.023439518894468048
+        },
+        "readout_tag": {
+          "acc_mean": 0.49682250481385454,
+          "held_out_mean": 0.3545809601034437,
+          "acc_seed_sd": 0.014209639564537906,
+          "held_out_seed_sd": 0.022175992726418195,
+          "held_out_session_sd": 0.13451210985341888,
+          "tolerance_percent_of_acc": 6.0383738074103865,
+          "tolerance_percent_of_held_out": 8.46069117508395,
+          "held_out_gain_over_frozen": 0.012521862132208683
+        },
+        "finetune_full": {
+          "acc_mean": 0.5011678053782537,
+          "held_out_mean": 0.3932105081421988,
+          "acc_seed_sd": 0.00941621218958581,
+          "held_out_seed_sd": 0.013612477545144245,
+          "held_out_session_sd": 0.17640241458050668,
+          "tolerance_percent_of_acc": 5.986018989659095,
+          "tolerance_percent_of_held_out": 7.629501088803797,
+          "held_out_gain_over_frozen": 0.05115141017096381
+        },
+        "replay": {
+          "acc_mean": 0.5563782297647917,
+          "held_out_mean": 0.4592775617327009,
+          "acc_seed_sd": 0.01079838773327779,
+          "held_out_seed_sd": 0.020623773905015963,
+          "held_out_session_sd": 0.1740461308169567,
+          "tolerance_percent_of_acc": 5.392015430345373,
+          "tolerance_percent_of_held_out": 6.531997750297231,
+          "held_out_gain_over_frozen": 0.11721846376146589
+        },
+        "frozen": {
+          "acc_mean": 0.49007996366574214,
+          "held_out_mean": 0.342059097971235,
+          "acc_seed_sd": 0.007344218466819526,
+          "held_out_seed_sd": 0.010534360943782305,
+          "held_out_session_sd": 0.15967973495783885,
+          "tolerance_percent_of_acc": 6.1214500130965215,
+          "tolerance_percent_of_held_out": 8.7704142874524,
+          "held_out_gain_over_frozen": 0.0
+        }
+      },
+      "held_out_bounds": {
+        "frozen_minus_full_tag": {
+          "difference": -0.023439518894468037,
+          "lower_bound": -0.040792262559939146,
+          "within_tolerance": false
+        },
+        "frozen_minus_readout_tag": {
+          "difference": -0.0125218621322087,
+          "lower_bound": -0.030495832865716353,
+          "within_tolerance": false
+        },
+        "closed_linear_minus_full_tag": {
+          "difference": -0.003441320146833143,
+          "lower_bound": -0.021020210627335258,
+          "within_tolerance": true
+        },
+        "closed_linear_minus_readout_tag": {
+          "difference": 0.007476336615426194,
+          "lower_bound": -0.007872001269025541,
+          "within_tolerance": true
+        },
+        "hdc_minus_full_tag": {
+          "difference": -0.009271279403141552,
+          "lower_bound": -0.02605087506276841,
+          "within_tolerance": true
+        },
+        "hdc_minus_readout_tag": {
+          "difference": 0.0016463773591177844,
+          "lower_bound": -0.010136442436524314,
+          "within_tolerance": true
+        }
+      },
+      "ablation": {
+        "seeds": [
+          101,
+          113,
+          127,
+          131,
+          137
+        ],
+        "held_out_change": {
+          "linear": 0.036282578536442345,
+          "mlp": 0.0346145817211696,
+          "standard_gru": -0.004473081656864719,
+          "no_gru": -0.11498178584235055,
+          "no_online_norm": -0.05614987782069614,
+          "no_smoothing": -0.1208072543144226,
+          "no_refinement": -0.014958298206329379
+        },
+        "largest": {
+          "variant": "no_smoothing",
+          "change": -0.1208072543144226,
+          "absolute": 0.1208072543144226
+        }
+      }
+    },
+    "m1": {
+      "held_in": 4,
+      "held_out": 3,
+      "methods": {
+        "hdc": {
+          "acc_mean": 0.7380378246307373,
+          "held_out_mean": 0.6662412782510122,
+          "acc_seed_sd": 0.0059322909453750974,
+          "held_out_seed_sd": 0.013431815266494404,
+          "held_out_session_sd": 0.10064144090190266,
+          "tolerance_percent_of_acc": 4.064832316014415,
+          "tolerance_percent_of_held_out": 4.502873205147946,
+          "held_out_gain_over_frozen": 0.06901162465413413
+        },
+        "full_tag": {
+          "acc_mean": 0.7457333854266576,
+          "held_out_mean": 0.6841975808143616,
+          "acc_seed_sd": 0.004427356408946223,
+          "held_out_seed_sd": 0.010102449565282995,
+          "held_out_session_sd": 0.12527603932232173,
+          "tolerance_percent_of_acc": 4.022885469025375,
+          "tolerance_percent_of_held_out": 4.384698344634996,
+          "held_out_gain_over_frozen": 0.08696792721748348
+        },
+        "readout_tag": {
+          "acc_mean": 0.7407646434647697,
+          "held_out_mean": 0.6726038535435994,
+          "acc_seed_sd": 0.0060591206464644,
+          "held_out_seed_sd": 0.013723064825222854,
+          "held_out_session_sd": 0.09949021815156874,
+          "tolerance_percent_of_acc": 4.049869316073369,
+          "tolerance_percent_of_held_out": 4.460277746246267,
+          "held_out_gain_over_frozen": 0.07537419994672134
+        },
+        "finetune_full": {
+          "acc_mean": 0.7120014582361494,
+          "held_out_mean": 0.6229537963867188,
+          "acc_seed_sd": 0.005376530531832874,
+          "held_out_seed_sd": 0.010980627734713404,
+          "held_out_session_sd": 0.14265650905183105,
+          "tolerance_percent_of_acc": 4.213474516515654,
+          "tolerance_percent_of_held_out": 4.815766461976343,
+          "held_out_gain_over_frozen": 0.025724142789840698
+        },
+        "replay": {
+          "acc_mean": 0.7158421661172595,
+          "held_out_mean": 0.6597833693027496,
+          "acc_seed_sd": 0.008497129817908632,
+          "held_out_seed_sd": 0.01658396795051342,
+          "held_out_session_sd": 0.09954101001376026,
+          "tolerance_percent_of_acc": 4.190867962238174,
+          "tolerance_percent_of_held_out": 4.5469469822653465,
+          "held_out_gain_over_frozen": 0.06255371570587154
+        },
+        "frozen": {
+          "acc_mean": 0.7084614166191646,
+          "held_out_mean": 0.5972296535968781,
+          "acc_seed_sd": 0.006140404652934995,
+          "held_out_seed_sd": 0.01369814588769322,
+          "held_out_session_sd": 0.15512101116566,
+          "tolerance_percent_of_acc": 4.234528415557538,
+          "tolerance_percent_of_held_out": 5.023193309193852,
+          "held_out_gain_over_frozen": 0.0
+        }
+      },
+      "held_out_bounds": {
+        "frozen_minus_full_tag": {
+          "difference": -0.08696792721748352,
+          "lower_bound": -0.10376997184045682,
+          "within_tolerance": false
+        },
+        "frozen_minus_readout_tag": {
+          "difference": -0.07537419994672138,
+          "lower_bound": -0.09450512113099055,
+          "within_tolerance": false
+        },
+        "closed_linear_minus_full_tag": {
+          "difference": -0.06989660263061523,
+          "lower_bound": -0.08962020638891338,
+          "within_tolerance": false
+        },
+        "closed_linear_minus_readout_tag": {
+          "difference": -0.0583028753598531,
+          "lower_bound": -0.07153119925180088,
+          "within_tolerance": false
+        },
+        "hdc_minus_full_tag": {
+          "difference": -0.017956302563349402,
+          "lower_bound": -0.02650840929653815,
+          "within_tolerance": true
+        },
+        "hdc_minus_readout_tag": {
+          "difference": -0.006362575292587269,
+          "lower_bound": -0.013775068662727624,
+          "within_tolerance": true
+        }
+      },
+      "ablation": {
+        "seeds": [
+          101,
+          113,
+          127,
+          131,
+          137
+        ],
+        "held_out_change": {
+          "linear": -0.010173249244689875,
+          "mlp": -0.01571766932805374,
+          "standard_gru": -0.024341603120167976,
+          "no_gru": -0.10116725365320833,
+          "no_online_norm": -0.006463710467020656,
+          "no_smoothing": -0.04176189899444571,
+          "no_refinement": -0.03220168352127073
+        },
+        "largest": {
+          "variant": "no_gru",
+          "change": -0.10116725365320833,
+          "absolute": 0.10116725365320833
+        }
+      }
+    },
+    "m2": {
+      "held_in": 4,
+      "held_out": 4,
+      "methods": {
+        "hdc": {
+          "acc_mean": 0.4173511669039726,
+          "held_out_mean": 0.3336069419980049,
+          "acc_seed_sd": 0.005997642036247178,
+          "held_out_seed_sd": 0.012444686243596395,
+          "held_out_session_sd": 0.15134191808107822,
+          "tolerance_percent_of_acc": 7.188191235344655,
+          "tolerance_percent_of_held_out": 8.992618624878439,
+          "held_out_gain_over_frozen": -0.02634815573692323
+        },
+        "full_tag": {
+          "acc_mean": 0.39151241853833196,
+          "held_out_mean": 0.28192944526672364,
+          "acc_seed_sd": 0.005181287334874461,
+          "held_out_seed_sd": 0.012067393063116527,
+          "held_out_session_sd": 0.1529567240180189,
+          "tolerance_percent_of_acc": 7.66259218851899,
+          "tolerance_percent_of_held_out": 10.640960177684896,
+          "held_out_gain_over_frozen": -0.07802565246820448
+        },
+        "readout_tag": {
+          "acc_mean": 0.3900279484689236,
+          "held_out_mean": 0.2789605140686035,
+          "acc_seed_sd": 0.009770954306898241,
+          "held_out_seed_sd": 0.021316413431188664,
+          "held_out_session_sd": 0.17054820337129595,
+          "tolerance_percent_of_acc": 7.691756479956544,
+          "tolerance_percent_of_held_out": 10.754210179230682,
+          "held_out_gain_over_frozen": -0.08099458366632462
+        },
+        "finetune_full": {
+          "acc_mean": 0.42591567412018777,
+          "held_out_mean": 0.4014952629804611,
+          "acc_seed_sd": 0.005440102103365041,
+          "held_out_seed_sd": 0.00885792509432337,
+          "held_out_session_sd": 0.1497064021758659,
+          "tolerance_percent_of_acc": 7.043647797647004,
+          "tolerance_percent_of_held_out": 7.472068232461303,
+          "held_out_gain_over_frozen": 0.041540165245533
+        },
+        "replay": {
+          "acc_mean": 0.42995564043521883,
+          "held_out_mean": 0.39300282299518585,
+          "acc_seed_sd": 0.005119980790378821,
+          "held_out_seed_sd": 0.008024738664343133,
+          "held_out_session_sd": 0.1421860588747161,
+          "tolerance_percent_of_acc": 6.9774639936419405,
+          "tolerance_percent_of_held_out": 7.633532953112525,
+          "held_out_gain_over_frozen": 0.03304772526025773
+        },
+        "frozen": {
+          "acc_mean": 0.43052524477243426,
+          "held_out_mean": 0.3599550977349281,
+          "acc_seed_sd": 0.005725168976292472,
+          "held_out_seed_sd": 0.008734472306931841,
+          "held_out_session_sd": 0.17062411382763365,
+          "tolerance_percent_of_acc": 6.968232493743151,
+          "tolerance_percent_of_held_out": 8.33437286727693,
+          "held_out_gain_over_frozen": 0.0
+        }
+      },
+      "held_out_bounds": {
+        "frozen_minus_full_tag": {
+          "difference": 0.0780256524682045,
+          "lower_bound": 0.06242269267976169,
+          "within_tolerance": true
+        },
+        "frozen_minus_readout_tag": {
+          "difference": 0.08099458366632462,
+          "lower_bound": 0.05778656436059426,
+          "within_tolerance": true
+        },
+        "closed_linear_minus_full_tag": {
+          "difference": 0.026622307300567628,
+          "lower_bound": 0.006845975410787634,
+          "within_tolerance": true
+        },
+        "closed_linear_minus_readout_tag": {
+          "difference": 0.029591238498687743,
+          "lower_bound": 0.01061872929418162,
+          "within_tolerance": true
+        },
+        "hdc_minus_full_tag": {
+          "difference": 0.05167749673128128,
+          "lower_bound": 0.03265328807099671,
+          "within_tolerance": true
+        },
+        "hdc_minus_readout_tag": {
+          "difference": 0.0546464279294014,
+          "lower_bound": 0.042971011428058994,
+          "within_tolerance": true
+        }
+      },
+      "ablation": {
+        "seeds": [
+          101,
+          113,
+          127,
+          131,
+          137
+        ],
+        "held_out_change": {
+          "linear": 0.03178999423980716,
+          "mlp": 0.02107881605625156,
+          "standard_gru": -0.010738784074783292,
+          "no_gru": -0.10883288085460663,
+          "no_online_norm": -0.015500497817993175,
+          "no_smoothing": -0.049012792110443126,
+          "no_refinement": -0.02920161485671996
+        },
+        "largest": {
+          "variant": "no_gru",
+          "change": -0.10883288085460663,
+          "absolute": 0.10883288085460663
+        }
+      }
+    }
+  },
+  "sources": [
+    {
+      "path": "ieee_access/experiments/tolerance_yardsticks.py",
+      "sha256": "6cbf80165c110d8944c68315b436fe4032afdf1c764c03b48e6b5e964de27253"
+    }
+  ],
+  "inputs": [
+    {
+      "path": "ieee_access/experiments/results/revised_study/stats/h1_ablation.json",
+      "sha256": "7e1dd91d2bc3d7fe42ffdff3bf1f20833e4b9acb00acb41facf797d898e4f6dc"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stats/h1_aggregate.json",
+      "sha256": "76281d26f47c3ca281e084de0fcb7f1c43acbdeef424e63dd1047f85f56b5b0d"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stats/m1_ablation.json",
+      "sha256": "fd55e033eefce44b6d46b474f454c23d4ec409a26d4fc92d71ff5c7f066231e9"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stats/m1_aggregate.json",
+      "sha256": "a8277930dbcd1534e0326a76609a0457947adc111d976e91a38b82baa54c32dd"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stats/m2_ablation.json",
+      "sha256": "2ba8cb5ff84e02c04b3a669c3827c7716b14d18d7a3acb4d6453a5805c6f8cbb"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stats/m2_aggregate.json",
+      "sha256": "551e9392c26dd118c4619e1d116217b9edf8b5302937eb59a213b263e07828cb"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/h1/full/closed_linear_s101.json",
+      "sha256": "94928025033fec655eaece9003205fef8377d55514221723f8013384dfb90b6e"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/h1/full/closed_linear_s113.json",
+      "sha256": "bb62cdbd919ff72429fbd2ae7d9ef0a539bc49da94f029925aeb4a902c4cca19"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/h1/full/closed_linear_s127.json",
+      "sha256": "84ecb653d59532cd9da6ab132b1310bd3178892a17c037a8cbb6347abd07017b"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/h1/full/closed_linear_s131.json",
+      "sha256": "a7772f23a732eebfdc4d78ac2f4705eda92266c8e7f27b17d6c43d598ab2322e"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/h1/full/closed_linear_s137.json",
+      "sha256": "de08c36e4b6ef83e7ebae5d7587e299c9b47bb390b02d85710eff5dd39847f9b"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/h1/full/closed_linear_s149.json",
+      "sha256": "46bb5a8891d5b36b7802a0a33036f41d1a8ac6a08fee3daf09a1fef265d592ad"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/h1/full/closed_linear_s157.json",
+      "sha256": "d6be22ad041fff4b5904a5efb73cd3234a8c096d2eb4c2eb6ed6993a80b23fdc"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/h1/full/closed_linear_s163.json",
+      "sha256": "3a287c10666dc8b727205b3cdb57fa36061accdcfe7a62263645db54055549e7"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/h1/full/closed_linear_s173.json",
+      "sha256": "496269d56b1297b9d2bdfa3fcdfb6398f3170ffa15ad5edb78d73640ce740cc2"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/h1/full/closed_linear_s181.json",
+      "sha256": "a42c4d3db4b7d103fbbf45fd09edb76c37f85246ffe36b2751a7139667d1d31f"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/h1/full/finetune_full_s101.json",
+      "sha256": "cb17437ded98fe619d0d938f5165d180d718c36058cb949e3c5455405bca8fc3"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/h1/full/finetune_full_s113.json",
+      "sha256": "037c6bbb62973d0c3d9d690df722c7fb8d92066e70c9d70f08c18ee4dc710d10"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/h1/full/finetune_full_s127.json",
+      "sha256": "2e25705af6be93cf9664fc48ca8147c3cbae5021dc9c4b758b68b00980266a53"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/h1/full/finetune_full_s131.json",
+      "sha256": "984fff69bb2dc669a7b36ab7d3227bba769e6a9474a94a91df10b60f4ccbb17d"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/h1/full/finetune_full_s137.json",
+      "sha256": "35e7427b470c15aa19b5c154e107492b264d8dc6716be60c5366849553c317d6"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/h1/full/finetune_full_s149.json",
+      "sha256": "aa62f688e53acb37d3d8447a2abc61c82771427f17e941c141225e63decabe60"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/h1/full/finetune_full_s157.json",
+      "sha256": "fd0ab2b0ce4f6ba91b5eb9b0feac244c64de54d82920b3b83cdf9ccd065ca9c2"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/h1/full/finetune_full_s163.json",
+      "sha256": "2a8e48072163b3f5894215145a77f838c746737632351eb8622ba634baa34fbd"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/h1/full/finetune_full_s173.json",
+      "sha256": "1da60a8e03c7abf9a87203c9acc98b87e8dfed8fb7fed2653f3fa70434105a60"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/h1/full/finetune_full_s181.json",
+      "sha256": "776f8b3e556c6a2016fc54b30e5ad24d4b07f6b3d92d098afd3a4e4d487334e6"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/h1/full/frozen_s101.json",
+      "sha256": "c200ed34fc4f274b4745c1f163f6ccdf0e9020c190350b56ff44fa0237df958f"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/h1/full/frozen_s113.json",
+      "sha256": "13fb26d9c1c52a38a02e64eca3c9e95ff6f46e1ad40ce4a2fdf5ae9a45e4c71f"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/h1/full/frozen_s127.json",
+      "sha256": "ce35c6a9f41be5f3cad985323c91d98a31b09a834b1c2e613f96a9d3ba72d2e9"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/h1/full/frozen_s131.json",
+      "sha256": "39499a6d1631909e81c29d1cbaddb616ea8f1b42389681d5829c23ea9964f872"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/h1/full/frozen_s137.json",
+      "sha256": "0adc30e808e6d811955ead94bedb9593fe8e646ca30a16ff8ce22cfa1a14c502"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/h1/full/frozen_s149.json",
+      "sha256": "b1efcb5f4645bbd8c1d7bd5a588d41d608af4a52701a9e93412474b1c3256638"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/h1/full/frozen_s157.json",
+      "sha256": "3f1f11b4265b6c909eec4bd9e2f5730f81591f86d81d810ed2b13c5558cd1e97"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/h1/full/frozen_s163.json",
+      "sha256": "d2265b8e567e11235f5487f89736a4c1713526c0c90149dee6803c9e38a43d46"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/h1/full/frozen_s173.json",
+      "sha256": "6e79328178124e994ef9ee5130b5447d899657fcf511634509de2f071c4c27ca"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/h1/full/frozen_s181.json",
+      "sha256": "01b448be0bf597b295ea4981e6c0b6adbd7f249c998742fcd8c61a327f4ef76f"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/h1/full/full_tag_s101.json",
+      "sha256": "67ac0fdcba4789b56cc26ffa1502e4a292337b3687c1cadbe1274112459a3043"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/h1/full/full_tag_s113.json",
+      "sha256": "3b0accebf5f389f1261476ed4086e4abc72c312420c5591d8f4fdf1e8e09d034"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/h1/full/full_tag_s127.json",
+      "sha256": "af96fb6269c0a1e31f712cb7aa065dd8cd19e6b9acfa91542bab1cac287bd595"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/h1/full/full_tag_s131.json",
+      "sha256": "6fc6210d9c82da8b77e622ba27fdfb89b97a4373738a5434dd5829bd79d7189f"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/h1/full/full_tag_s137.json",
+      "sha256": "4c94a61c420b582c49321774f35b132f714d06ddb12601b1df7cad528094e439"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/h1/full/full_tag_s149.json",
+      "sha256": "61cde011262aa69b2804fa0cc36f6b4000fef806a81a06756df8431993f6e86a"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/h1/full/full_tag_s157.json",
+      "sha256": "5a440ae479373d126612a5c04b17258d55c2f62bf59d0e3922c2bf407aedb523"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/h1/full/full_tag_s163.json",
+      "sha256": "6a7ae73bc75c737bd175bea4480fd58c8f0be9f4c78e8eea7dff02b927d5f085"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/h1/full/full_tag_s173.json",
+      "sha256": "86af34a33f274db08b289bfca75df2f0905abfbe4faae706680d6241f2c4d9e0"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/h1/full/full_tag_s181.json",
+      "sha256": "6eedc4bd15c1d7bac5270d0e15f33f83ccff404467d8dfb9d5545131d6210bcc"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/h1/full/hdc_s101.json",
+      "sha256": "cda240a5b9777d9f7747a8bcd3fa13835d3aeb48cd52afa740442208ddb34baa"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/h1/full/hdc_s113.json",
+      "sha256": "eb0e427169190f5d26485af8d433d9a5e43611369e0f7964ef3700a7b102e2ed"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/h1/full/hdc_s127.json",
+      "sha256": "41d6b17a9bed8c4e33f89549a79bf7f6ca0887c2f1d6c5ca4270f9a8fcbd2c37"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/h1/full/hdc_s131.json",
+      "sha256": "2f4ce53cbc8a947079907bc1ff8478b406e570f2015c01b81a1c83b550b3072a"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/h1/full/hdc_s137.json",
+      "sha256": "aa19cd161407439069e5efa2a8ff7d7d1d4f853a6ae54aae60d46f2ab4907394"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/h1/full/hdc_s149.json",
+      "sha256": "3715740ae0d4751d8ccee9ff164a68e98e05d803a70fd0bf84263f27a54976b7"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/h1/full/hdc_s157.json",
+      "sha256": "6c7661f0772a34ea855bfff1f051a088c61a4ee2f7eede12d248228db64c4168"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/h1/full/hdc_s163.json",
+      "sha256": "551907a519782d7be0abad5adb7415dcd90fdf08856416506695bd18f8fcf4d3"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/h1/full/hdc_s173.json",
+      "sha256": "81f32b0650f3c80ccf71812d134d096c24fb35adb6902738c745437a0a9641ba"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/h1/full/hdc_s181.json",
+      "sha256": "aeb0478284cf5fd16b490d1ae2ca84eff26b47b7c9951130cb734075b6b9686e"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/h1/full/readout_tag_s101.json",
+      "sha256": "655b60a127cc79397daaeacdcc504b826acfcfe8d531785cc7240fca080f2a73"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/h1/full/readout_tag_s113.json",
+      "sha256": "f6cbf7c80d77e6c47abc2cda5f77616056b1e6d12302ffcd332119a12408dae9"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/h1/full/readout_tag_s127.json",
+      "sha256": "9f2f21cb14fa0f604db4ccc9a4aef6a0419d072d7234cb25f36126518cbf0f1e"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/h1/full/readout_tag_s131.json",
+      "sha256": "ed2344ca1a4d965cb6abb1bbbd3bc9ee4e33904b9a0b3114949c4dd00de95c16"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/h1/full/readout_tag_s137.json",
+      "sha256": "083fdb9b50a98444dd6922f2702aeebf3b81fd33e52d35560190f52ca7e53567"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/h1/full/readout_tag_s149.json",
+      "sha256": "c45d9ff830a1d53f48618d55b2f552778365d91270c7bfb1accaf0af2f887f16"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/h1/full/readout_tag_s157.json",
+      "sha256": "a29e28ddc6ca51e9af9bc675e1d4e748c86e83500ed11a1866a26cb0ef07fb95"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/h1/full/readout_tag_s163.json",
+      "sha256": "0cd11f61b978ac4a22d9482719a870bc594a01742ec70685423f213dd8e32389"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/h1/full/readout_tag_s173.json",
+      "sha256": "a987771e5923073a51403ee9582d3d4760ebabc78e63b0862413ede810218f13"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/h1/full/readout_tag_s181.json",
+      "sha256": "fba206919dbfcf0ecabb1cf981ec5a59ce9a4c66572b46683d93ab034748076a"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/h1/full/replay_s101.json",
+      "sha256": "27a59cb89fcb7e8a77773a7b5b819166f2f9c6aafda1928b0638da8eae735375"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/h1/full/replay_s113.json",
+      "sha256": "8aac822babaef9aaae12d8062f803b250845b75ebc1f7f8066e7f83f29d414c1"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/h1/full/replay_s127.json",
+      "sha256": "d2321d66271e3da1a4f2e2280d5fb82b0859f25d32186d4da007b47e2dc95936"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/h1/full/replay_s131.json",
+      "sha256": "e0e395190e3b901e15565e4bd66c4650d6954ddac9b2e8d08d7f34d4eaa98ef8"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/h1/full/replay_s137.json",
+      "sha256": "e575a91b62f2b68f0aedcfb1282cd6ba4fdf9c7ca5f62b96c993e0bd350f67ba"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/h1/full/replay_s149.json",
+      "sha256": "c1de34880b48753c95002578c7534163f90b6c928591b33a5063b60a3ca35539"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/h1/full/replay_s157.json",
+      "sha256": "331d775c9530242f35d8e88b937dbac82c50324d0a1a476b55ce332ee964e3d3"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/h1/full/replay_s163.json",
+      "sha256": "4f78e3503864184c21487fd55440c32704268280bde619a50c9afea4728bcbb7"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/h1/full/replay_s173.json",
+      "sha256": "765ce1a090a0c8b87557a08fadce1c23b72ad06035fa12072dd640fa43dc4f92"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/h1/full/replay_s181.json",
+      "sha256": "b197dea41d3c08e524a142c818d3a34b93b294150d665e3dc7b6f5387d70a119"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/h1/linear/hdc_s101.json",
+      "sha256": "fcd8f19c0e5d67fc5753452d808b3f1a84401d2de0c766dda2b1dc9196215870"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/h1/linear/hdc_s113.json",
+      "sha256": "ea94539caeaee8c7912295b8665912bbc0f56dde80d8b49e17db996d152b304e"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/h1/linear/hdc_s127.json",
+      "sha256": "98b64f74e33fe2d70d580adac3cab7185e0bd4b6c964aae02d4062052bd74b72"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/h1/linear/hdc_s131.json",
+      "sha256": "783475c18dedc50a6662e32aee9daaee18d01d2f9fd569cdf2b3893c3ae449f3"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/h1/linear/hdc_s137.json",
+      "sha256": "48c8e70f2e5cbf3253efae2dfe2be2363ef308866efb84f8c12a5b9f57060b45"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/h1/mlp/hdc_s101.json",
+      "sha256": "04cad9dfe2a2a5820ac59368310542b0a7356d6e5db007c751fd182585a25d33"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/h1/mlp/hdc_s113.json",
+      "sha256": "a210f843d25c001d047cc54a0f00ff2bfb0866347468fcab9d33868718e017f8"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/h1/mlp/hdc_s127.json",
+      "sha256": "1d3aab818d10e0ed3cdab6a0309670fb78ee3a9719c553b7375d7e8eb3bccbf5"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/h1/mlp/hdc_s131.json",
+      "sha256": "0531aaecd0891c53cc76a7212e18bead69a472a2809885cb2670432dbd049b7d"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/h1/mlp/hdc_s137.json",
+      "sha256": "6b3b5282edfffcecaee15b544f32fbbf75ce48187b5aced0ab268007fa751bd2"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/h1/no_gru/hdc_s101.json",
+      "sha256": "3561c3a54348464068a48251f180d3667bca6800ca2e1e96e2226f43a420da31"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/h1/no_gru/hdc_s113.json",
+      "sha256": "01b8a2af074ea099f2d8293af2d5955bd7842a76249f64467a64874f2e589b2d"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/h1/no_gru/hdc_s127.json",
+      "sha256": "8fcc9bd7664c7ee59a17f7f05111429c7a21f817f351827afbcb11384a2b61bc"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/h1/no_gru/hdc_s131.json",
+      "sha256": "f724bad26003144df23eac13a54ac5a9bc0959f80892d54a5677520b944993e7"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/h1/no_gru/hdc_s137.json",
+      "sha256": "abb0a1dcbfcc7d90f29796332fa5af652486bc6f5252310d065fb3aee4554d18"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/h1/no_online_norm/hdc_s101.json",
+      "sha256": "7f641a0f4e4dfcebc26b938d7ba65513354389a8b8af578e56d6f43742593649"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/h1/no_online_norm/hdc_s113.json",
+      "sha256": "f1f85565acadfe630b987f1c8a8fe9d29075c4890c99d90d6ccb3578f900716a"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/h1/no_online_norm/hdc_s127.json",
+      "sha256": "68e65e2a87adacde2dd11962df4b8c270355c9f24a69bfb0ec240c88e3e59a4a"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/h1/no_online_norm/hdc_s131.json",
+      "sha256": "bb0b06636cdb508960414608434812369fd3c44099689cf3fda41fed97fb0aff"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/h1/no_online_norm/hdc_s137.json",
+      "sha256": "b6ebacacb6a0bfe51cfaeb4f00bf385fa0a5a589f39370d0055e5ff51dbb4390"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/h1/no_refinement/hdc_s101.json",
+      "sha256": "5484660e3eccff3b5870818eecba4718e7a30545614ae625a018692ecba4232e"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/h1/no_refinement/hdc_s113.json",
+      "sha256": "58edab8cd263d8cfa2d4547e62b1eae36f96b91263d08b01db09db6fb507cdc0"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/h1/no_refinement/hdc_s127.json",
+      "sha256": "a2f91c2d6353c0f3aa8956bfb48ec70386acba3c577d6400d47d52335b17cfc7"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/h1/no_refinement/hdc_s131.json",
+      "sha256": "e99313e08d9703da2ab734de50d71de53c3f1d53316e00688631532178b41c97"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/h1/no_refinement/hdc_s137.json",
+      "sha256": "718c7a64acd3e724007eac61e40348f354b5050dd0c9d056728d6d23a32cb9f3"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/h1/no_smoothing/hdc_s101.json",
+      "sha256": "c033588be88f53692906c7455acae8061921fe5e67439b228d3c2870b1cec35a"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/h1/no_smoothing/hdc_s113.json",
+      "sha256": "00e3a350d22cc499a2d561f69352532a1bf9b313d531ace0473f9db36094fd0b"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/h1/no_smoothing/hdc_s127.json",
+      "sha256": "e4c0d82082539af19e05aac29e962e9078e4f640d5a79988a14562b8c3389add"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/h1/no_smoothing/hdc_s131.json",
+      "sha256": "9a72897d5f2eb454f65cfcd145a826044697844ae3c7237f3ccc22591a43ea29"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/h1/no_smoothing/hdc_s137.json",
+      "sha256": "e5fa53e84c196d19d770974f1c9bc60522b049e82cd02cdc957297822ae9b97f"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/h1/standard_gru/hdc_s101.json",
+      "sha256": "513c8d8ba3f07bc8a33951c85aaa29e0389c0556f1c4a5d2feac0b8fd12020ec"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/h1/standard_gru/hdc_s113.json",
+      "sha256": "eb9da3cc473945f797ccff9c7dfda2fdc0b45a3f69147218a9fad7c0db0741a7"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/h1/standard_gru/hdc_s127.json",
+      "sha256": "00d06b1a17a995e614cdf78bdcfa80c01a4ce2a0e1182c5eb053d40fc289000a"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/h1/standard_gru/hdc_s131.json",
+      "sha256": "1d68f8b93f59ad86a37cbc382c74440fb8d6800f65f1a4f4381a3443ad69150d"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/h1/standard_gru/hdc_s137.json",
+      "sha256": "ede50a463e9b24b1d161726f767f1204d39fd35dc8baa29945073d171513243f"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m1/full/closed_linear_s101.json",
+      "sha256": "627d7562c0288b1c97ca91bd7dd89737de0edf2456180a7bcde077099e0848b5"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m1/full/closed_linear_s113.json",
+      "sha256": "df3b3c0137f1856e65381c0d6c49c7c60d49d10436d98ffea59dee50cab211ae"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m1/full/closed_linear_s127.json",
+      "sha256": "be50d73ddebeb3cb3b8dfa65a39c332dfebc5d534353d807be20c82366f8ef76"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m1/full/closed_linear_s131.json",
+      "sha256": "f950f422046871a0403e2745714d2bd5924e9a33b3885f95f58e72adcd429428"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m1/full/closed_linear_s137.json",
+      "sha256": "eb2e774f531b0ca19af345d6af7d98aa3f8c44db3a9401f1927138dbe5974f88"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m1/full/closed_linear_s149.json",
+      "sha256": "9fb3877d57dba1df5babf853bd8300433cb47fb6d2f8e7da74cc01fad8731102"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m1/full/closed_linear_s157.json",
+      "sha256": "732ac806fd88e10244c8f5c11dfe2476d5573d628bba31cb8f593fd20e6636e0"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m1/full/closed_linear_s163.json",
+      "sha256": "a46faacd006f49435129d5f99d8e98515a47552f22e89e6e1ff30849137bc89c"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m1/full/closed_linear_s173.json",
+      "sha256": "c0e792bd3ea4486951ec5b3f2c5877b0690fc0cdf453afb598c12047e8ed46da"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m1/full/closed_linear_s181.json",
+      "sha256": "3d66007ebf3002f51ab31a5e88cb4346a993e2d8e9e0c2a9465a7a986f38dd5f"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m1/full/finetune_full_s101.json",
+      "sha256": "e2b063781fdb7c50d388637f0cc2e53f80a724885686548622721fa1a809ab91"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m1/full/finetune_full_s113.json",
+      "sha256": "fbb7f683052f15c6134ff2e0a727a63f18511d444ac45b53cd5c84e38ad42bbe"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m1/full/finetune_full_s127.json",
+      "sha256": "186ea92bd68473c0205c4d2a256b3f0006688f9b37432098779175d42e60b04c"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m1/full/finetune_full_s131.json",
+      "sha256": "72efeed6ce8dda261f853af132f5eb6378d57a04d0fb725d61bbc39ebcabaf8b"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m1/full/finetune_full_s137.json",
+      "sha256": "3c02d50c57143a8e50302560b4040c140bd0cad14956bd99984b2d55a3b76683"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m1/full/finetune_full_s149.json",
+      "sha256": "56126fe5c972dead8bdd27c23e0f03ade3cb40dd6fe53d47b088931af8c76961"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m1/full/finetune_full_s157.json",
+      "sha256": "4d45ea8707ad3bc2312b4df29d1c3243a65f8fdac8f1e16947de8594f0d8f27a"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m1/full/finetune_full_s163.json",
+      "sha256": "1de65542cc2b0faf8b9b02bf30eb3c1d87383f9e5683cd1d119cc1d4c23fd779"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m1/full/finetune_full_s173.json",
+      "sha256": "006d4a621cb0a893e88245f7d56dc6784d80d5ca9d34d5779c28184192f8cc2b"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m1/full/finetune_full_s181.json",
+      "sha256": "2c0c673d8d36324c082c35fae8d6d74b186eb9f97425cbe988cce72abac7b3ad"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m1/full/frozen_s101.json",
+      "sha256": "35aefe77d60f8831f5c3f3fe59d46870363acf22ef6e2d1245cca4ccc3d1196b"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m1/full/frozen_s113.json",
+      "sha256": "dc7f36eed00290eb5b285ccfbca0bfa118f00a3f62cd8d8d7432e8af77b11e9c"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m1/full/frozen_s127.json",
+      "sha256": "47807293b0843c15fefa6497796d3e8fd85921ec09c78685a84b71f5d8d63945"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m1/full/frozen_s131.json",
+      "sha256": "8fd2d26c59eb592f29619ccf63a1bca5708f596a333aa047e29f9a56da0d9524"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m1/full/frozen_s137.json",
+      "sha256": "e83a973b77bb943e881ef2c591c63a1a291f3b8e39321c68ae795c763dec9cbe"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m1/full/frozen_s149.json",
+      "sha256": "0afa2162538b4f34fca2150f8045163e8c637b068b52ee924cb84ed64e97ce7c"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m1/full/frozen_s157.json",
+      "sha256": "7f2db66fb4bd7ae1aa39a2e4129aa3c47898df4bcd32b8a7bc18dcfc904de49d"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m1/full/frozen_s163.json",
+      "sha256": "f8d24d467d191e5c6173edb3c4afb09cc0898f200281fe2c02a2479f34da2102"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m1/full/frozen_s173.json",
+      "sha256": "d431b352edcd597dbd2152c363f1f8e1eb2fbdc96964b610df633c0e46bedf7e"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m1/full/frozen_s181.json",
+      "sha256": "8f0ef6c351f28db8be77732fadada97e85a59014a285e7bbff422e5df0ae5a20"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m1/full/full_tag_s101.json",
+      "sha256": "d2df1e76ffd274c39e27740561996741c3296d4417b2529512ddf79f1a30629f"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m1/full/full_tag_s113.json",
+      "sha256": "17f9540cbf00b7deb2e469908acf93ce64e06be2a53925fe4c8823e4dabf5ccb"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m1/full/full_tag_s127.json",
+      "sha256": "7242fe02004c527d19e56490b56ee36826034ebca19235949cc6bf2b12176e09"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m1/full/full_tag_s131.json",
+      "sha256": "f386bd9d07705ec33eabd5b468f858d1f87b51c659d8595018882f352b98503c"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m1/full/full_tag_s137.json",
+      "sha256": "3a5bf267d991ea1ddb0d5388e250cc866dd13cb1f687fa8f891a4075a3737fc8"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m1/full/full_tag_s149.json",
+      "sha256": "3866257428d557444d69b51a7b7f18bab0a86216842efbda1760112542e9ad6a"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m1/full/full_tag_s157.json",
+      "sha256": "449bc59a2b160b5b2a693483e9830e1488d8d6a6ede309ee498db08e88087d18"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m1/full/full_tag_s163.json",
+      "sha256": "65b40df0bd13277acfaa4f81ee97b706a87726726dc8812823f06f41f199d09e"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m1/full/full_tag_s173.json",
+      "sha256": "0293220c84d823ae0629a37e31a1a48d92d552032509e0125492f50e252c3c61"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m1/full/full_tag_s181.json",
+      "sha256": "71af2854aeec300c1f237e5000f94f095a2f2f3bc1ae39f72655d9f0ea02b875"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m1/full/hdc_s101.json",
+      "sha256": "01e23c3edb122f3fd91f6a0186e74b25be38843335194061aca2ca1f2dad1f6a"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m1/full/hdc_s113.json",
+      "sha256": "c293f72c79a68062861aa4381ad778fbcbf3c8b4b5701f9f779dcbdccdfdc706"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m1/full/hdc_s127.json",
+      "sha256": "fd6fc0aeeb7f023f99cc7d9c485911f5b65afebd78132ad7da0fb47b0162a4c2"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m1/full/hdc_s131.json",
+      "sha256": "e5c60910ed40ecf50193a00f428641caed15cd13a015870a475c1a3a2d39eb0a"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m1/full/hdc_s137.json",
+      "sha256": "668415c2d8b75661237d77d4a7894f761b226e858f765f349645618d4b486940"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m1/full/hdc_s149.json",
+      "sha256": "b68a31942feffc97c4bb649188058e8ad5072f1f7ea481334a54727beb2a2e01"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m1/full/hdc_s157.json",
+      "sha256": "191111716b8df4ca99004ab90993688ff88a2a658785ab578b176641acc9d88f"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m1/full/hdc_s163.json",
+      "sha256": "ef2667cb0cb3c2415802f1d0ac64cbefc1968cae5518166282a7edff2ebb6f88"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m1/full/hdc_s173.json",
+      "sha256": "9b4aa0ec072b6a21af4ece5a17755899d0b7937d030df11f3627e206bc8034ad"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m1/full/hdc_s181.json",
+      "sha256": "9c8a6faa13a2db77019c3eb1a7c488b841d483571fd272732e8fe3d01554d6a0"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m1/full/readout_tag_s101.json",
+      "sha256": "6051eebb9000af19498e2319dbff14411a3c0f70fc3538ee57bb2c4ff8cd6d1b"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m1/full/readout_tag_s113.json",
+      "sha256": "8271ecb8f360e402d068f8d9209343174452e0f8e225a792705b7a13d53f4521"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m1/full/readout_tag_s127.json",
+      "sha256": "1325f8dea3115c3479933c1d1bed69b27a989cef1cfb7bc17075a31b17a356c4"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m1/full/readout_tag_s131.json",
+      "sha256": "239889287932e7a9fe98d1f2bcc6ebcbcdb86d03295a63e62bab63d005838432"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m1/full/readout_tag_s137.json",
+      "sha256": "62d75b35d51b3bcfab719aa46ba412aefe9bfdedf90d1f601925d0b84edfc02a"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m1/full/readout_tag_s149.json",
+      "sha256": "22267b0a00901340dad7d1014ad978d17123a1f98c61660c9fd3071ac7b99186"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m1/full/readout_tag_s157.json",
+      "sha256": "f27036d8bd528500a571bc343b5e5242e7ea03397418fff42cb7c6709e072656"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m1/full/readout_tag_s163.json",
+      "sha256": "32ef3b578121d10b74329cdce696c2f88bc67196e51df6f481f3dd7a39b25d0f"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m1/full/readout_tag_s173.json",
+      "sha256": "fce7d5b905355e8a796997e71f24efdac124d73c077dda5cdf43df6e1cedbf4a"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m1/full/readout_tag_s181.json",
+      "sha256": "2657502e69ed217303785b599f63c31d22301aaf7ee1e7a6720943880b9bcb0d"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m1/full/replay_s101.json",
+      "sha256": "136f7f14cff13741aa87bd9f80b89b1b3a97fc8a86cb0a86fa4c529ae19ce971"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m1/full/replay_s113.json",
+      "sha256": "d4cb099c39f6553a7beb9d3016975651e647168739912ab81ca01b3b7e4bec82"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m1/full/replay_s127.json",
+      "sha256": "1035d9c3ee802c5112c321ffcb004fe4c9d86e5fa61944da014b9a0cdd1339d1"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m1/full/replay_s131.json",
+      "sha256": "40adeac016245c83a2a2a95c1a8fcb1f873a7d09f213748079186727a81b7aa2"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m1/full/replay_s137.json",
+      "sha256": "84b1e5967bc6c7607ab81910adbc2eee0bcba34fabf462dc5878aef4907dfea7"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m1/full/replay_s149.json",
+      "sha256": "75f849a7af3c2a39ed1cd28707e48a4fc7905f14945d7ba0567058fdc76b9a26"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m1/full/replay_s157.json",
+      "sha256": "93e4e6b01fba206a83f2599f62c1fa1010842556c668d0eef29de1c0351a096d"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m1/full/replay_s163.json",
+      "sha256": "d15f1eea74a878c2370a1c88aa21d4c6431a2bb80a0d43e418fc280b44a1708d"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m1/full/replay_s173.json",
+      "sha256": "283c937d8714b9c40fd0a957c2396d410e336753e40dad50d7c2b7a1a67cbd89"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m1/full/replay_s181.json",
+      "sha256": "aff2ff15a9f442081bc561d4b8dd87d9e8ed69bb8d96e2e53cd0d8731db191a7"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m1/linear/hdc_s101.json",
+      "sha256": "79c2386b3b0d0d669d18d2a229860374ab9e770fd318869d23337cc9c6f785b3"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m1/linear/hdc_s113.json",
+      "sha256": "da2edcf17a96d0f9a647921385cedeab76cfd0d220fb6c8754e9d26e1af02c1c"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m1/linear/hdc_s127.json",
+      "sha256": "33eab4688168113d01792ca85c6638bf03ba6c856ca5aa9def9ef3071074b35c"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m1/linear/hdc_s131.json",
+      "sha256": "10ccfc96ca3a660ec20bc5e44fcc3575f2c8194085b95eba0b81a357b1b6b35f"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m1/linear/hdc_s137.json",
+      "sha256": "0c6c60e50f2334b000f2df1e42c45f2e528908223a4aae9e33db14e8862b5ee0"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m1/mlp/hdc_s101.json",
+      "sha256": "cee02e06ccc7a9963ac1a075786958f768521812303d0f8ba7052603bfd3d700"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m1/mlp/hdc_s113.json",
+      "sha256": "8a479ad65e948b1551f50a2d3c7f9cb1d5b86d5dd88fd08afd016e762ed823b2"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m1/mlp/hdc_s127.json",
+      "sha256": "870a125a8a2cc8d1cb00981d93dae224941074380c8aa1f798e68c73cc96173e"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m1/mlp/hdc_s131.json",
+      "sha256": "15cd34b434015bec61bdbf65b020f7a3366ad5f04c51d27b868a027dccad8eb0"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m1/mlp/hdc_s137.json",
+      "sha256": "c6fcf41f84b820df25757d58aa7f2510effe3d3ddde34fc0025fec74edee0572"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m1/no_gru/hdc_s101.json",
+      "sha256": "a74cf87861dccfd47166f831c7a1e54ab07841c5a2a2154b3364832760f865a8"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m1/no_gru/hdc_s113.json",
+      "sha256": "7911db030b22db8ccbb8ea71d0dcd9671aadb47efac6e7d19981c59c9554f4f3"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m1/no_gru/hdc_s127.json",
+      "sha256": "1480168a8d3dd903f345c8dbd0a0b23c2404a2e9068685dd7c520a6d5bc8d0d8"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m1/no_gru/hdc_s131.json",
+      "sha256": "38ab597310abd47a8886ed4a2797120e17e1345772a6ee0961c35ef1bf1a925d"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m1/no_gru/hdc_s137.json",
+      "sha256": "c5875101a417f78f8d1cac53563fa2adc5167fadf136c743b83d0816d54d7139"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m1/no_online_norm/hdc_s101.json",
+      "sha256": "3f7d715dd080eb09d3d3bade7851ea768cb0704765d6ee0b6173e1b5b7dd6a08"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m1/no_online_norm/hdc_s113.json",
+      "sha256": "7a7c0d1cbd6b15f2aeab73c26524e07e26b6d21cd3aca582d117c619ee50d159"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m1/no_online_norm/hdc_s127.json",
+      "sha256": "2401dd2fe4662110623b56d9384a7a4a028587dbfa616eb640b6d7c91c4cb77d"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m1/no_online_norm/hdc_s131.json",
+      "sha256": "84579a9604962c828a9470720c1e8c4709ba7b0d1cca88613ac1717006d80007"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m1/no_online_norm/hdc_s137.json",
+      "sha256": "66aa735539d7a2ec8edadabc84637f478e0d84e677f8a9bac1d8e4440bb3dc80"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m1/no_refinement/hdc_s101.json",
+      "sha256": "b99e571bb2f387a8a45289829b66058290dba8fc43dc1ec3879bdf00cfad7a0f"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m1/no_refinement/hdc_s113.json",
+      "sha256": "831736e772604e633cb520125666e09a851a977b141aa82a8fdbc1f4f0f0b0ca"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m1/no_refinement/hdc_s127.json",
+      "sha256": "72a7e1bb55876c4eb4e42bc0c4c857a7fca4e8ef0c0d7b479374380d5b53e064"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m1/no_refinement/hdc_s131.json",
+      "sha256": "2a162057cf33688dfbb3b08d66e035abd768c1754008aef16bf700ca2ef77750"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m1/no_refinement/hdc_s137.json",
+      "sha256": "e04da774b89ed0e4983c07036b875264dfc0e7a849a17cc14e91d39522932b14"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m1/no_smoothing/hdc_s101.json",
+      "sha256": "b849ecae309503bb3f262a059df665faf3e014935d6586831eec0089a5e33f78"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m1/no_smoothing/hdc_s113.json",
+      "sha256": "eb5ba4c0de35b46f1f1498a64605d0c0aabd41f3a46d09cc672867527a8bde6a"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m1/no_smoothing/hdc_s127.json",
+      "sha256": "7525468eefec977b3fce7a8c7dae84921f4914c9a7749b41dee6c9563ca66904"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m1/no_smoothing/hdc_s131.json",
+      "sha256": "2816ebdb9785d2f39ba82089935f874a9eac120dfbd9336e5cc8b96f8bf54cd1"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m1/no_smoothing/hdc_s137.json",
+      "sha256": "b8b521ea8ea3f475ba012c0dded435fb99a091d3f232de9592b280304424e13c"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m1/standard_gru/hdc_s101.json",
+      "sha256": "f28f841fa81dc4c1e5f1f4e78e018dec66031f5445bd6084419b838b937dc911"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m1/standard_gru/hdc_s113.json",
+      "sha256": "a7d2d9d2ca7830a91daf18c0f3c8a8c8022cc2457a4f762361c905c774641057"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m1/standard_gru/hdc_s127.json",
+      "sha256": "8cd66c69fda755260cec489068aef5f94a131c64b61a11a65c2d064b0f7f4c11"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m1/standard_gru/hdc_s131.json",
+      "sha256": "ed9913f4739e94d4bcf295d513bd89c7b9acab3803a5d3d3b250e6c589ba56ea"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m1/standard_gru/hdc_s137.json",
+      "sha256": "c20eb307a4015a7827ca583eb1e3870e041ae3532c2775a8c6200199d53968c9"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m2/full/closed_linear_s101.json",
+      "sha256": "4b881daf13bef572c236752a22c30cb43e70820eef5f421a3184fbaec9da6768"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m2/full/closed_linear_s113.json",
+      "sha256": "28a4d523c22771ee1f144e106a2225a12586497a6c802bfe4a43522a5047ed26"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m2/full/closed_linear_s127.json",
+      "sha256": "c9744ae742d1ea3cb74aca7f651d93184716fd2ed4afa8d2c72781b80d9b04e8"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m2/full/closed_linear_s131.json",
+      "sha256": "acff7fbe1396effa00e4decfd7aae931d188bce5bc5dcac7b5abd6a4ea92b763"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m2/full/closed_linear_s137.json",
+      "sha256": "5bc6b9aa6707e6243f37c7018eeb0908db0ad3f182226afec818a087b9a61ad9"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m2/full/closed_linear_s149.json",
+      "sha256": "0fa4383d47359c03c585d76c4e30828c6911daecb7f30596993bd8df399295bc"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m2/full/closed_linear_s157.json",
+      "sha256": "baed013e7f803adcc90cf7e9b3649cfbe767359feaeecf0b356b434dc1335100"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m2/full/closed_linear_s163.json",
+      "sha256": "d8fc37bd25786b15255ff5f0fd7febec5744c88bd7d9f10e6ff2abfd5f6e2acb"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m2/full/closed_linear_s173.json",
+      "sha256": "225a1124bcda6ff6a270992a6c1dbb3c0c9a62d961c5a82edb307325d37dabeb"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m2/full/closed_linear_s181.json",
+      "sha256": "f69aafc64c629137f0e8621913937ed340f555bb1c87ff172287a950c4e3e40e"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m2/full/finetune_full_s101.json",
+      "sha256": "fca701b780ca8e0c8974b40c7ca1bd411672b2dd9cb773a00eda42dc258082d6"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m2/full/finetune_full_s113.json",
+      "sha256": "bcc7b6b8315af88c6ca40915a977c618413b965c49069cb7ac8235cf7793730b"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m2/full/finetune_full_s127.json",
+      "sha256": "2ecf8b6b1e5cc223e616721adf5b10618022f405e6d745d7134332a555f57ce4"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m2/full/finetune_full_s131.json",
+      "sha256": "0ad5d5982625719cd4da76dbdb650c980c8e485b20b0e6a70e0c800454d00420"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m2/full/finetune_full_s137.json",
+      "sha256": "fade30eb37d27b077cc3fd4ff1145257f74159a9f4e443bc96b7e1592c4921a1"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m2/full/finetune_full_s149.json",
+      "sha256": "37963e7fa366bb72f3f01f20155b91e4d09e2c33126982f95b9328ec2fc32a9f"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m2/full/finetune_full_s157.json",
+      "sha256": "19e5094953ded2ccfa8e358cacd8d04c978617291ae763f3e75a0c481b261945"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m2/full/finetune_full_s163.json",
+      "sha256": "831eab2f73a32f25caa6e303d099e3a310c39b74ed2f8a099fdb88bc99bdd439"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m2/full/finetune_full_s173.json",
+      "sha256": "d3f58787088698977362b9516af9276ef2c76797c2323bc9a33418023e7bfc01"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m2/full/finetune_full_s181.json",
+      "sha256": "a4777c8b4fd1d7ee63b6a4fe316b83725a13ffb321d99b4bea8238706516e196"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m2/full/frozen_s101.json",
+      "sha256": "b536ba6860895562fe95e0220152512f4dd26b960a75a9f1f2aa711ff1eca022"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m2/full/frozen_s113.json",
+      "sha256": "deb53ce9e163db12049c8fb5b60e43bf63b4073a0fcef13fd8d2722958a693f1"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m2/full/frozen_s127.json",
+      "sha256": "1dce543ad74561e5ca66a835e9c3319374bff87fbf147213630ab61868f5f3f8"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m2/full/frozen_s131.json",
+      "sha256": "3b0b64b67de8acbf77559e416b9a6d17b8d8121edb6a1fee1088bd0ec1e5fa26"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m2/full/frozen_s137.json",
+      "sha256": "688046cfb98ba08091b4f8062f4aaea5057bccbe17f067b2f7eb00d219168758"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m2/full/frozen_s149.json",
+      "sha256": "1a853aca1af6bd11b3c4b4c001df8140bd64e61da0b542249e3beb9a53fdb1a9"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m2/full/frozen_s157.json",
+      "sha256": "4387206f61a0fc26f787438bf20911b8d0b1d76dfcff7853a8e0e031391fb0c6"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m2/full/frozen_s163.json",
+      "sha256": "933f7830857410bb78a0169c08576835a9d0a519e67e590044d258f182bd3679"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m2/full/frozen_s173.json",
+      "sha256": "62fe7ca5a3ec5a170bf8665e340e88e61d0d121ae4215d46feb3a35414e253e4"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m2/full/frozen_s181.json",
+      "sha256": "995e758db344bfeb4f957315e14d6d16b51e57405977ab0e77080367928212ea"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m2/full/full_tag_s101.json",
+      "sha256": "6a797ed3b26905d5fbea07ed61a30171cc6d647ac6954cf6fa4544a4d87bb4b7"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m2/full/full_tag_s113.json",
+      "sha256": "fee075eb5ac64b65f828945e1c033da188425d4228868a013f45c255da9ede0e"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m2/full/full_tag_s127.json",
+      "sha256": "dd934163663e1cda35caf543752dabdddcdca45e7b1f6b1aabdd14b06e21fcc9"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m2/full/full_tag_s131.json",
+      "sha256": "fb705a232719422527d49f0a5999c31570156cb3dd3be8a7cb816a99e287b1ab"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m2/full/full_tag_s137.json",
+      "sha256": "ee646feb3bd6a26a81fa3a63856a138525fae329c57f6682f5bed4a43d52a496"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m2/full/full_tag_s149.json",
+      "sha256": "b47ca9e480f592d719afeb1109f15c362e4d21bc0c781a7d53c7b3594d225089"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m2/full/full_tag_s157.json",
+      "sha256": "67a29e1e607b2f425df89997200aa2df54c26c5fde25d8fdbce682d6e462d8af"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m2/full/full_tag_s163.json",
+      "sha256": "0ddfb2d1aecf698db85958e9501505544e830f8ef4d34321317c64f6f03e1ba2"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m2/full/full_tag_s173.json",
+      "sha256": "fcddc3bf2c19c2a793d5c65df747e235479d6e705e820b1c88d9734c98e430f9"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m2/full/full_tag_s181.json",
+      "sha256": "e236fd86b61db4cfb265ad614588956a6931ff1816929336553e72c8dba9eec8"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m2/full/hdc_s101.json",
+      "sha256": "ccdcd77e24c838b6bed8c3301afbdb572613cc56ec1d783e10d76c4892a0a033"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m2/full/hdc_s113.json",
+      "sha256": "92f414458aeda450df760fbd65f2d2d673abdf90972d44a22861732fc2e09362"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m2/full/hdc_s127.json",
+      "sha256": "e083425ffaf1cf8a6a2db1424583c2e7ed2e267a4aa332ffcbd82fb0cd337855"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m2/full/hdc_s131.json",
+      "sha256": "ce8e4c0ffea56a79f37ed905591abe0e046e1857c7f7ebed258004694c8b237b"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m2/full/hdc_s137.json",
+      "sha256": "3f7cd7291ba092b8ee1c67c322ce7eba85400e6f8b02a58704f99881b7126027"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m2/full/hdc_s149.json",
+      "sha256": "c75e2eea07ba98956a4e55be79da95377873260e16eefbc35f68e5ae4104fa99"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m2/full/hdc_s157.json",
+      "sha256": "00c87ee6b6f94932bba91ed20534a3c01afc3ca126d697c2a4f8959fdb4677bd"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m2/full/hdc_s163.json",
+      "sha256": "2df920d61995bb538f6dc6b951fa433eb8b2a1bff0202b5906527f48cf2a48d1"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m2/full/hdc_s173.json",
+      "sha256": "b4797fbe23815882f21e4a17e93cead8b8a6915bc96ae44b28e8fefc1130acd4"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m2/full/hdc_s181.json",
+      "sha256": "4545e23e1a8bc01993c55097d2f17129db21bbfef3cec02a162033443ccfacb4"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m2/full/readout_tag_s101.json",
+      "sha256": "a27e8bb95ebf465eca0e07ff28b3d0c3ae587d3da9eb74aa8522e72ff7205220"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m2/full/readout_tag_s113.json",
+      "sha256": "4ea9493d11126b831b535e353779d93698f6e68f88c8b04fdae7160d2fe9b6e6"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m2/full/readout_tag_s127.json",
+      "sha256": "58e37d5e95540ebd95f7ab6f4563138b836fbb5cd2e04a401c33afd10beeecf8"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m2/full/readout_tag_s131.json",
+      "sha256": "23a653e88a09561684104211d18ad916ac829ee78cf844c77928a1cd21d0095e"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m2/full/readout_tag_s137.json",
+      "sha256": "6640c29978da5e9c65fdeb002cbc7ef4b92a6c1b6b3644b929a7ca5bb3f9bb6a"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m2/full/readout_tag_s149.json",
+      "sha256": "b414029933c0c812eec3711ef56530eeef91ac78f051799e662bce2d368cc370"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m2/full/readout_tag_s157.json",
+      "sha256": "1104e87fafac4f390fdbb95d3c415a9ff69b5551f18f23b1dbe7c7cd4fc2b42e"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m2/full/readout_tag_s163.json",
+      "sha256": "26fc9557d21a751838ea4959e957e23dc9a56aacee829767684c8b7289b0052c"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m2/full/readout_tag_s173.json",
+      "sha256": "085d4120e9e33c474abaac6ef87a33cc3df9805c2c71ce59ecf08f25e67e0e91"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m2/full/readout_tag_s181.json",
+      "sha256": "8397c28fb28132806119416142992b72dfdaa3f2c24503427c1e91de69b444ce"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m2/full/replay_s101.json",
+      "sha256": "62c2b9933a3e140d949db34af7f37c1e24fc6fdd37218c1bbbc4abbc500bf155"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m2/full/replay_s113.json",
+      "sha256": "9ca44d22cd310414dc6e1d556051da3b9364a3d13ae56a4ed01425bc21f3c239"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m2/full/replay_s127.json",
+      "sha256": "0cd99a87fbc200bb067c278ad7e0b5e93ffb611a50fbc459da1c7f98d0b28e37"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m2/full/replay_s131.json",
+      "sha256": "53c56d19e598ae09c62ec3bf6445b925b3bcafd954557b92310d3b1d5fd472f9"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m2/full/replay_s137.json",
+      "sha256": "908d1dc6d5ae1e40a5d7c7c68c43101abb49e45e9e5e314ead4e817ecb6f93f9"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m2/full/replay_s149.json",
+      "sha256": "46abf5416f20b549016747c37da10eb291307c55726ee69dfdd45b912da9e401"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m2/full/replay_s157.json",
+      "sha256": "3a160f917f2562fa7c294e3d7e540bf1bb73ec8efa2b23e3708df1861ffd3f83"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m2/full/replay_s163.json",
+      "sha256": "7158763d91d636a678e787a3943f16d2102cd9b0e6f6370a03dafbf1373bdff3"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m2/full/replay_s173.json",
+      "sha256": "c1e989ddc767638bcbe7324a9d40768e63e628ba3be816a85149b77ae00089c3"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m2/full/replay_s181.json",
+      "sha256": "11665bef159bf5c7efa55a087b3c1695abfcb86ce9553faec0c182b016608d4f"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m2/linear/hdc_s101.json",
+      "sha256": "fa66836549d586ce5dc18b3289f4d9056142d5bd64342d8cf6bf913daba204a1"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m2/linear/hdc_s113.json",
+      "sha256": "774bf86c39a3f6e086031ea852828dc6d616b701c4d20d33af85cf85fc47cc8e"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m2/linear/hdc_s127.json",
+      "sha256": "20a7085d468c9f4e60e05d7bd395341fd8aca709910c93638f4f3e9ef496fb6c"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m2/linear/hdc_s131.json",
+      "sha256": "db9073108ebdbaea33ba528c0c25c0e360007517d2c72c2186384bc84b916172"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m2/linear/hdc_s137.json",
+      "sha256": "4d0aa1f7ee8ccc7bda08cd4cf65c0e6f6176be1009e9eddbae83aa8bb4bc7b56"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m2/mlp/hdc_s101.json",
+      "sha256": "3ca28919b48affd8152578fdf03934463b958bd69c1ae783900ed9585adeee23"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m2/mlp/hdc_s113.json",
+      "sha256": "b2586ea138f13638245533212f043c39a6fd7c40622c442cd6276ed22fbec955"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m2/mlp/hdc_s127.json",
+      "sha256": "47a635a55bf17136eaf06807628aa2c7f72bcb3983edcbf5c3e0a36212b7473c"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m2/mlp/hdc_s131.json",
+      "sha256": "c320b3ebd9a93ba3ce056478d8c450df448f035733e53659d45881d431f7dbec"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m2/mlp/hdc_s137.json",
+      "sha256": "441bfb500012c275f0abc1c1240df4ae911965a2be595db410e3fef2467bdde9"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m2/no_gru/hdc_s101.json",
+      "sha256": "d5433a63d397f69e007fd8c6f02ba6c162a8964f1495157631f49b08eba105b6"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m2/no_gru/hdc_s113.json",
+      "sha256": "0c5cec101c7ddebf90f97785335039ef13dc3b9d70b05628c40a3ac08f148ae9"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m2/no_gru/hdc_s127.json",
+      "sha256": "f2171582406ff5f6886d9a03b69ab65ab64b1a2bee0e46dc686e141544d37cd1"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m2/no_gru/hdc_s131.json",
+      "sha256": "d90ca18eec70867e7463a2286c93c78c9609712ed82b20ca84f49c147a6d0db9"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m2/no_gru/hdc_s137.json",
+      "sha256": "105214e3bb7a35bb46d2dae6abe1460ed4b2ed05426bcd3d56546fbe817c17f4"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m2/no_online_norm/hdc_s101.json",
+      "sha256": "c463dd9a4a7c334b27f8aa03946dc1c49a8bcee2f835f135df621904af3c3397"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m2/no_online_norm/hdc_s113.json",
+      "sha256": "286f221093a200f779a134bfaea86025c3a901f1c3c2f420c2d332e50ea6f6ef"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m2/no_online_norm/hdc_s127.json",
+      "sha256": "c2fa14d24793bee34cc9e137d1e7e72ebdf313412f9ef46176ac9dc1814a17c4"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m2/no_online_norm/hdc_s131.json",
+      "sha256": "50086559bb73450b72f88bf86ddcdd0c2bd10579f693ac36aba3f87727962a36"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m2/no_online_norm/hdc_s137.json",
+      "sha256": "11ffe689e96275b88f4aff11aa28c7a11265be1e0a7667ad95660cbfe2469ba0"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m2/no_refinement/hdc_s101.json",
+      "sha256": "63273b745121fef916c963afe692154bf056d6661e98c2ca0db38aa1eae2755f"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m2/no_refinement/hdc_s113.json",
+      "sha256": "2adbce835f5f26816a0df4d88d1aaedb71fdc902b2425ad06e88494c5fcd170c"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m2/no_refinement/hdc_s127.json",
+      "sha256": "07c4b0d7862075177f681d9562a1fc19fc61ec5f8da8e6122c20d7e325efe0a5"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m2/no_refinement/hdc_s131.json",
+      "sha256": "e30864659e0fa8d58516c3103b48a05cb9fa37d97e1b5940b5bdc967564f49cf"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m2/no_refinement/hdc_s137.json",
+      "sha256": "932ef3c0f896845cc00a81758cd17ed746feea21145be0b3ddf8b3618a55420f"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m2/no_smoothing/hdc_s101.json",
+      "sha256": "38dbed1ef8bf4a7134305d785a552d277994d9054acd89ab0b9bb5f6a05cb1fc"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m2/no_smoothing/hdc_s113.json",
+      "sha256": "dcdd1c6593944a2a0b8c06e8daccc129e43233d869951052a08c09492d532400"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m2/no_smoothing/hdc_s127.json",
+      "sha256": "a40ff72c743079423f219248d1f5e49370411fcec4e5f740d57faf2abeea6616"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m2/no_smoothing/hdc_s131.json",
+      "sha256": "5c46363258d2fdc2c05e51dea1111cabcb0a6a5636afdfd65c2436aaabcc6c24"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m2/no_smoothing/hdc_s137.json",
+      "sha256": "88475e08099aff067a257679ca44ef3226608d721948fff52975ca54c0cfceb8"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m2/standard_gru/hdc_s101.json",
+      "sha256": "6bc97ed8f68b9f2cac4a2f1eaf721b2caa7e745c36d18ff7776d6416706bb79d"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m2/standard_gru/hdc_s113.json",
+      "sha256": "60b32daa10435528fea216797ebf3d49a98e0c3dc39a8aa4db6244acde4a540b"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m2/standard_gru/hdc_s127.json",
+      "sha256": "d5c218789df99ecf11906eb0aa71961ab021b87ea86392b8db4793db701cfa79"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m2/standard_gru/hdc_s131.json",
+      "sha256": "b802d433cd3104dad390ef6c09fb7702dacc0fb0c9127f6d830086df9f0bec72"
+    },
+    {
+      "path": "ieee_access/experiments/results/revised_study/stream/m2/standard_gru/hdc_s137.json",
+      "sha256": "9fb54fefc20de701a38b7933004b8c127cb00d39a907cfbb0bac2115aeffedfa"
+    }
+  ]
+}

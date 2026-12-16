@@ -1,0 +1,262 @@
+{
+ "task": "m1",
+ "method": "hdc_shared",
+ "seed": 137,
+ "rng_seed": 137,
+ "variant": "full",
+ "backbone": {
+  "macs": {
+   "encode": 820736,
+   "head": 83968
+  },
+  "info": {
+   "losses": [
+    0.24108965694904327,
+    0.1715887188911438,
+    0.14832016825675964,
+    0.13687391579151154,
+    0.130275160074234,
+    0.1259126514196396,
+    0.12283477187156677,
+    0.11982197314500809,
+    0.11743044853210449,
+    0.11566158384084702,
+    0.11376015841960907,
+    0.11248067766427994,
+    0.1109750047326088,
+    0.1095053181052208,
+    0.10849855095148087,
+    0.10727179795503616,
+    0.10663637518882751,
+    0.10553716123104095,
+    0.10455242544412613,
+    0.10385779291391373,
+    0.10307424515485764,
+    0.10210341960191727,
+    0.10130283236503601,
+    0.10070488601922989,
+    0.10029251128435135,
+    0.09967059642076492,
+    0.09890856593847275,
+    0.09844845533370972,
+    0.09774494916200638,
+    0.09748591482639313,
+    0.09711499512195587,
+    0.09674306958913803,
+    0.09660372883081436,
+    0.09624157845973969,
+    0.09587261080741882,
+    0.09568073600530624,
+    0.0954744964838028,
+    0.09517192840576172,
+    0.09491103887557983,
+    0.09495602548122406,
+    0.0947609394788742,
+    0.09461436420679092,
+    0.09442277252674103,
+    0.09426967799663544,
+    0.0942189022898674,
+    0.09424281120300293,
+    0.09428240358829498,
+    0.0944020226597786,
+    0.09421531856060028,
+    0.0941067710518837
+   ],
+   "seconds": 167.3579683341086,
+   "bins_processed": 80793600,
+   "parameters": 611216
+  }
+ },
+ "timing_scope": "No deployment timing in this record; use results/resources for isolated prefix-inclusive timing.",
+ "config": {
+  "source": "state",
+  "dimension": 2048,
+  "scale": 1.0,
+  "lam": 30000.0
+ },
+ "candidate_id": "4ef72410f189",
+ "checkpoint_sha256": "0c95bfe9940bfe2fe408171a7062beb2f4b8af50740290b92d7ebe442a3e1b5f",
+ "environment": {
+  "python": "3.10.20",
+  "torch": "2.5.1+cu124",
+  "numpy": "2.2.6",
+  "scipy": "1.15.3",
+  "device": "cuda",
+  "cuda": "12.4",
+  "gpu": "NVIDIA GeForce RTX 4080 Laptop GPU",
+  "runner_sha256": "24ac8cea128a0b78f94887fd5e78dd53779e7f0061ba449b537122d328501302",
+  "plan_sha256": "aae4cda7564ef1c0b93f3995562663a13017f15f7cea32bb93bcc9671a9649ab",
+  "helper_sha256": {
+   "assemble_revision": "5971d670671b82293d2ab0f6f5ef0057801d20850a668377d2335c42539d2298",
+   "baseline_robustness": "f4342964fa19494138276c79063acb19bc6f9d85ee359a8eb20a387d7c9501f3",
+   "efficient_closed_form": "ebf0b68c4d6c02998b72a8fc7503d4afb7e0fbf28cd08a346726ddda3b20d1be",
+   "feature_controls": "686441142685c1ba7c0b707e87e24f65eb512a94fa2afd9f59faf97240eed496"
+  },
+  "tf32_matmul": false,
+  "tf32_cudnn": false,
+  "cpu_threads": 4
+ },
+ "wall_seconds": 16.055584317073226,
+ "summary": {
+  "acc": 0.7178465638841901,
+  "acc_held_in": 0.7742030769586563,
+  "acc_held_out": 0.6427045464515686,
+  "plasticity": 0.6465671062469482,
+  "bwt": -0.013233373562494913,
+  "bwt_held_in": -0.01695314049720764,
+  "bwt_held_out": -0.005793839693069458,
+  "zero_shot_held_out": 0.6061274409294128,
+  "adapt_macs": 24406323928.0,
+  "memory": 18994369
+ },
+ "R": [
+  [
+   0.7605886459350586,
+   0.8090257048606873,
+   0.7931205630302429,
+   0.801889955997467,
+   0.7418021559715271,
+   0.6355253458023071,
+   0.4410548210144043
+  ],
+  [
+   0.7396480441093445,
+   0.7781682014465332,
+   0.7711889743804932,
+   0.7739334106445312,
+   0.7773240804672241,
+   0.6185899972915649,
+   0.4213547110557556
+  ],
+  [
+   0.7423961162567139,
+   0.7906768321990967,
+   0.7704788446426392,
+   0.7817555069923401,
+   0.7738246321678162,
+   0.6686939001083374,
+   0.4499444365501404
+  ],
+  [
+   0.7433993220329285,
+   0.7916606664657593,
+   0.7711919546127319,
+   0.7905603647232056,
+   0.7621620297431946,
+   0.672268271446228,
+   0.4936833381652832
+  ]
+ ],
+ "names": [
+  "20120924",
+  "20120926",
+  "20120927",
+  "20120928",
+  "20121004",
+  "20121017",
+  "20121024"
+ ],
+ "held_in": 4,
+ "adapt_macs": [
+  23934370008,
+  23944069131,
+  25340532645
+ ],
+ "memory": [
+  18994369,
+  18994369,
+  18994369
+ ],
+ "start_macs": 0,
+ "solver_records": [
+  {
+   "session": "20121004",
+   "N": 520,
+   "d": 4225,
+   "q": 4225,
+   "solver": "primal_shared",
+   "analytic_macs": 23934370008
+  },
+  {
+   "session": "20121017",
+   "N": 523,
+   "d": 4225,
+   "q": 4225,
+   "solver": "primal_shared",
+   "analytic_macs": 23944069131
+  },
+  {
+   "session": "20121024",
+   "N": 517,
+   "d": 4225,
+   "q": 4225,
+   "solver": "primal_shared",
+   "analytic_macs": 25340532645
+  }
+ ],
+ "legacy_symmetric_primal_adapt_macs": [
+  19294306008,
+  19277235531,
+  20727238245
+ ],
+ "native_memory": [
+  18924705,
+  18924705,
+  18924705
+ ],
+ "memory_accounting": {
+  "native_memory": [
+   18924705,
+   18924705,
+   18924705
+  ],
+  "memory": [
+   18994369,
+   18994369,
+   18994369
+  ],
+  "added_scalars": [
+   69664,
+   69664,
+   69664
+  ],
+  "prior_copy_scalars": 2064,
+  "shared_head_scalars": 67600,
+  "bound_key_scalars_per_session": 0,
+  "model_parameters": 611216,
+  "full_readout_parameters": 84368,
+  "last_layer_parameters": 2064,
+  "added_components": [
+   {
+    "prior_copy": 2064,
+    "shared_head": 67600,
+    "bound_keys": 0,
+    "redundant_pretrained_model": 0,
+    "unused_tagged_shared_head": 0,
+    "copied_frozen_readout": 0,
+    "replay_fit_masks": 0
+   },
+   {
+    "prior_copy": 2064,
+    "shared_head": 67600,
+    "bound_keys": 0,
+    "redundant_pretrained_model": 0,
+    "unused_tagged_shared_head": 0,
+    "copied_frozen_readout": 0,
+    "replay_fit_masks": 0
+   },
+   {
+    "prior_copy": 2064,
+    "shared_head": 67600,
+    "bound_keys": 0,
+    "redundant_pretrained_model": 0,
+    "unused_tagged_shared_head": 0,
+    "copied_frozen_readout": 0,
+    "replay_fit_masks": 0
+   }
+  ],
+  "definition": "Actually retained model copies/adaptation tensors and replay prefixes/fit masks; disposable offline dataset/feature cache and gradient/optimizer working space excluded"
+ },
+ "source_result": "ieee_access/experiments/results/matched_selection/outer/m1/hdc_shared_s137.json",
+ "source_sha256": "9b0511b7b4dc7c38c840fb679773905cd933332492f3c67a89c26d5e645d7c50"
+}

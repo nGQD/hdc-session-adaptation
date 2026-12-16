@@ -1,0 +1,81 @@
+{
+ "task": "h1",
+ "method": "hdc",
+ "seed": 101,
+ "dose": [
+  0.125,
+  0.25,
+  0.5
+ ],
+ "acc_held_out": [
+  0.2553972601890564,
+  0.300274704183851,
+  0.34335330554417204
+ ],
+ "acc": [
+  0.44285781108416045,
+  0.46702258861981905,
+  0.49021875858306885
+ ],
+ "source_result": "ieee_access/experiments/results/revised_study/dose/h1/hdc_s101.json",
+ "source_sha256": "e701094f54ea1859a0702a314ca1fb44b5091a851f682785156cf6d788975285",
+ "design": "duration",
+ "variant": "full",
+ "config": {
+  "kind": "hdc",
+  "source": "state",
+  "dimension": 2048,
+  "scale": 1.0,
+  "lam": 3000.0
+ },
+ "checkpoint_sha256": "b3dcbccd8f7d1ecadf3ebb09b6218f1ddbaa799e1ac7f0a9cfb90df3162bca39",
+ "main_summary": {
+  "source": "ieee_access/experiments/results/revised_study/stream/h1/full/hdc_s101.json",
+  "sha256": "cda240a5b9777d9f7747a8bcd3fa13835d3aeb48cd52afa740442208ddb34baa",
+  "max_abs_difference": 0.0,
+  "tolerance": 1e-06
+ },
+ "reproduction": {
+  "dose": [
+   0.125,
+   0.25,
+   0.5
+  ],
+  "acc_held_out": [
+   0.2553972601890564,
+   0.300274704183851,
+   0.34335330554417204
+  ],
+  "acc": [
+   0.44285781108416045,
+   0.46702258861981905,
+   0.49021875858306885
+  ],
+  "adapt_macs": [
+   2933638100.857143,
+   9077986092.0,
+   32269970226.857143
+  ],
+  "stream_records_sha256": {
+   "stream/duration/h1/hdc_p0.125_s101.json": "f51a453882e88fc3ec3e01734fa3722deac321cd0b36d9c37fa3b72d28e94fbf",
+   "stream/duration/h1/hdc_p0.25_s101.json": "a48d5dcca55acbf7a373733f4c344584c43ec1962279368e42fbbf7ff773fd2c",
+   "stream/duration/h1/hdc_p0.5_s101.json": "1e9fccb79a022373b601339154b5c1b4fc4e291aac82f42f0df63f44aa62a643"
+  },
+  "main_stream": {
+   "source": "ieee_access/experiments/results/revised_study/stream/h1/full/hdc_s101.json",
+   "sha256": "cda240a5b9777d9f7747a8bcd3fa13835d3aeb48cd52afa740442208ddb34baa",
+   "max_abs_difference": 0.0,
+   "tolerance": 1e-06
+  },
+  "max_abs_difference": 0.0,
+  "tolerance": 1e-06,
+  "runner_sha256": "6d593a1e3004ad297f31aa846379063a7d73255cf0fb78f4fe03c93b06c576d5",
+  "software_versions": {
+   "python": "3.10.20",
+   "numpy": "2.2.6",
+   "torch": "2.5.1+cu124",
+   "cuda_runtime": "12.4",
+   "device": "cuda"
+  }
+ }
+}

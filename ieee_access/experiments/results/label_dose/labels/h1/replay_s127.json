@@ -1,0 +1,61 @@
+{
+ "task": "h1",
+ "method": "replay",
+ "variant": "full",
+ "seed": 127,
+ "rng_seed": 127,
+ "config": {
+  "lr": 0.003,
+  "epochs": 80
+ },
+ "selection_sha256": "0fb81ac4430b7f1a78727248bb295e51f3a9ef38b8ff08ac47b5270e181cf2c0",
+ "checkpoint_sha256": "adef165e355e7e7672cdd2229072a84e0049a74cf93cb4b9ad8aa66435f298c1",
+ "runner_sha256": "6d593a1e3004ad297f31aa846379063a7d73255cf0fb78f4fe03c93b06c576d5",
+ "implementation_sha256": {
+  "engine.py": "4c87437e6c2b91d030064f466e5713d82b2b571f4906fc3e7317c92eac2c6ae9",
+  "run.py": "2b0910864355e37d1e41551d20f086934a4f972899f6bc4595a13e44fbfbbcac",
+  "model.py": "ab88ac37b410bea1a1113524995a971d36b973293de7d5f89881ea7d7cee3e9b",
+  "data.py": "89297f58c577f6649915dab21ff8e20cdb73f28ce3dfe6ee9cf60c819370ba9c",
+  "efficient_closed_form.py": "ebf0b68c4d6c02998b72a8fc7503d4afb7e0fbf28cd08a346726ddda3b20d1be"
+ },
+ "software_versions": {
+  "python": "3.10.20",
+  "numpy": "2.2.6",
+  "torch": "2.5.1+cu124",
+  "cuda_runtime": "12.4",
+  "device": "cuda"
+ },
+ "data_manifest_sha256": "1ace6f9cbb3fe2a1a535e514bc75110b17717cad1e9c280a83de8df4c2634c15",
+ "design": "labels",
+ "dose": [
+  0.125,
+  0.25,
+  0.5
+ ],
+ "acc_held_out": [
+  0.34659260511398315,
+  0.384969242981502,
+  0.47690387283052715
+ ],
+ "acc": [
+  0.4849125834611746,
+  0.5089799624222976,
+  0.5684452744630667
+ ],
+ "adapt_macs": [
+  1456809106285.7144,
+  3408933308708.5713,
+  7342317895680.0
+ ],
+ "stream_records_sha256": {
+  "stream/labels/h1/replay_p0.125_s127.json": "b3133a744e1b07e18e67d4973bd2820cfe5d5a1d2294d0af241cb02ebe9c0fae",
+  "stream/labels/h1/replay_p0.25_s127.json": "89ae37d8a3eb51fcf329c365064f63c9354e41bf62917edb9d036ef3d56a5143",
+  "stream/labels/h1/replay_p0.5_s127.json": "26beb34bffeabf26b6425a250a5ba5c54218e01ed41504135c5cb0887167bba8"
+ },
+ "main_stream": {
+  "source": "ieee_access/experiments/results/revised_study/stream/h1/full/replay_s127.json",
+  "sha256": "d2321d66271e3da1a4f2e2280d5fb82b0859f25d32186d4da007b47e2dc95936",
+  "max_abs_difference": 0.0,
+  "tolerance": 0.0001
+ }
+}

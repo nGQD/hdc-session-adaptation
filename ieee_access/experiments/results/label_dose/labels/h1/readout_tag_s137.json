@@ -1,0 +1,61 @@
+{
+ "task": "h1",
+ "method": "readout_tag",
+ "variant": "full",
+ "seed": 137,
+ "rng_seed": 137,
+ "config": {
+  "lr": 0.001,
+  "epochs": 20
+ },
+ "selection_sha256": "0fb81ac4430b7f1a78727248bb295e51f3a9ef38b8ff08ac47b5270e181cf2c0",
+ "checkpoint_sha256": "c9c7dfa4bd02d920b1ff2d240eafdb921415e922bc2c5ecf9bf1f8ea742c59e0",
+ "runner_sha256": "6d593a1e3004ad297f31aa846379063a7d73255cf0fb78f4fe03c93b06c576d5",
+ "implementation_sha256": {
+  "engine.py": "4c87437e6c2b91d030064f466e5713d82b2b571f4906fc3e7317c92eac2c6ae9",
+  "run.py": "2b0910864355e37d1e41551d20f086934a4f972899f6bc4595a13e44fbfbbcac",
+  "model.py": "ab88ac37b410bea1a1113524995a971d36b973293de7d5f89881ea7d7cee3e9b",
+  "data.py": "89297f58c577f6649915dab21ff8e20cdb73f28ce3dfe6ee9cf60c819370ba9c",
+  "efficient_closed_form.py": "ebf0b68c4d6c02998b72a8fc7503d4afb7e0fbf28cd08a346726ddda3b20d1be"
+ },
+ "software_versions": {
+  "python": "3.10.20",
+  "numpy": "2.2.6",
+  "torch": "2.5.1+cu124",
+  "cuda_runtime": "12.4",
+  "device": "cuda"
+ },
+ "data_manifest_sha256": "1ace6f9cbb3fe2a1a535e514bc75110b17717cad1e9c280a83de8df4c2634c15",
+ "design": "labels",
+ "dose": [
+  0.125,
+  0.25,
+  0.5
+ ],
+ "acc_held_out": [
+  0.29673331124441965,
+  0.3034782409667969,
+  0.3532703859465463
+ ],
+ "acc": [
+  0.4622565462039067,
+  0.4658884314390329,
+  0.4926995864281288
+ ],
+ "adapt_macs": [
+  4919532836.571428,
+  9853178660.571428,
+  19837054902.857143
+ ],
+ "stream_records_sha256": {
+  "stream/labels/h1/readout_tag_p0.125_s137.json": "b943feb0f94adf69b2c9328b39ba33d7149fc9a0cfca0a1c855bdb79b290cd17",
+  "stream/labels/h1/readout_tag_p0.25_s137.json": "57f971d9fc6425007543efdd675016ab7c855a9df046e0f0d50c2607aa1feb7e",
+  "stream/labels/h1/readout_tag_p0.5_s137.json": "cb27cab61b986182461a97349f52b5b8d506041b96dd1748165a67b29c9268c8"
+ },
+ "main_stream": {
+  "source": "ieee_access/experiments/results/revised_study/stream/h1/full/readout_tag_s137.json",
+  "sha256": "083fdb9b50a98444dd6922f2702aeebf3b81fd33e52d35560190f52ca7e53567",
+  "max_abs_difference": 0.0,
+  "tolerance": 0.0001
+ }
+}

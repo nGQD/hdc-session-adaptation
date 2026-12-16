@@ -1,0 +1,134 @@
+{
+ "R": [
+  [
+   0.767831563949585,
+   0.8068016767501831,
+   0.7913491725921631,
+   0.7983439564704895,
+   0.7407653331756592,
+   0.6285155415534973,
+   0.4279070496559143
+  ],
+  [
+   0.767831563949585,
+   0.8068016767501831,
+   0.7913491725921631,
+   0.7983439564704895,
+   0.795589804649353,
+   0.6285155415534973,
+   0.4279070496559143
+  ],
+  [
+   0.767831563949585,
+   0.8068016767501831,
+   0.7913491725921631,
+   0.7983439564704895,
+   0.795589804649353,
+   0.6684426069259644,
+   0.4279070496559143
+  ],
+  [
+   0.767831563949585,
+   0.8068016767501831,
+   0.7913491725921631,
+   0.7983439564704895,
+   0.795589804649353,
+   0.6684426069259644,
+   0.5168976783752441
+  ]
+ ],
+ "names": [
+  "20120924",
+  "20120926",
+  "20120927",
+  "20120928",
+  "20121004",
+  "20121017",
+  "20121024"
+ ],
+ "held_in": 4,
+ "adapt_macs": [
+  3171293290,
+  3142298220,
+  4616231139
+ ],
+ "legacy_primal_adapt_macs": [
+  19498778328,
+  19482887499,
+  20930530917
+ ],
+ "legacy_symmetric_adapt_macs": [
+  2601171790,
+  2565573045,
+  4052675289
+ ],
+ "adapt_seconds": [
+  0.07087935996241868,
+  0.09623733395710588,
+  0.10312878806143999
+ ],
+ "memory": [
+  1467312,
+  1534912,
+  1602512
+ ],
+ "legacy_memory": [
+  1465248,
+  1532848,
+  1600448
+ ],
+ "start_macs": 0,
+ "start_seconds": 0,
+ "task": "m1",
+ "seed": 163,
+ "split": "outer",
+ "method": "relu_matched",
+ "configuration": {
+  "kind": "relu_matched",
+  "lam": 100000.0,
+  "dimension": 2048,
+  "source": "state",
+  "relu_width": 4096,
+  "scale": 1.0
+ },
+ "algorithm": "prior-centered ridge; exact primal/dual solve chosen by min(N,d)",
+ "computation_note": "Analytic MACs count the implemented dense Gram product N*d*q, q=min(N,d). Retained scalars include the prior copy. Seconds are cached-feature analysis and are not deployment timings.",
+ "feature_cache": "ieee_access/experiments/results/feature_controls/features/m1/outer/s163",
+ "checkpoint_sha256": "f945934e2d539bb6635fd2f52561282f27c35ef7582cbb6a2bf96adc033d8f4a",
+ "extra_feature_parameters": 786432,
+ "head_width": 4225,
+ "summary": {
+  "acc": 0.7350366371018546,
+  "acc_held_in": 0.7910815924406052,
+  "acc_held_out": 0.6603100299835205,
+  "plasticity": 0.6603100299835205,
+  "bwt": 0.0,
+  "bwt_held_in": 0.0,
+  "bwt_held_out": 0.0,
+  "zero_shot_held_out": 0.5990626414616903,
+  "adapt_macs": 3643274216.3333335,
+  "adapt_seconds": 0.09008182732698818,
+  "memory": 1602512.0
+ },
+ "rng_seed": 163,
+ "environment": {
+  "python": "3.10.20",
+  "torch": "2.5.1+cu124",
+  "numpy": "2.2.6",
+  "scipy": "1.15.3",
+  "device": "cuda",
+  "cuda": "12.4",
+  "gpu": "NVIDIA GeForce RTX 4080 Laptop GPU",
+  "runner_sha256": "24ac8cea128a0b78f94887fd5e78dd53779e7f0061ba449b537122d328501302",
+  "plan_sha256": "aae4cda7564ef1c0b93f3995562663a13017f15f7cea32bb93bcc9671a9649ab",
+  "helper_sha256": {
+   "assemble_revision": "5971d670671b82293d2ab0f6f5ef0057801d20850a668377d2335c42539d2298",
+   "baseline_robustness": "f4342964fa19494138276c79063acb19bc6f9d85ee359a8eb20a387d7c9501f3",
+   "efficient_closed_form": "ebf0b68c4d6c02998b72a8fc7503d4afb7e0fbf28cd08a346726ddda3b20d1be",
+   "feature_controls": "686441142685c1ba7c0b707e87e24f65eb512a94fa2afd9f59faf97240eed496"
+  },
+  "tf32_matmul": false,
+  "tf32_cudnn": false,
+  "cpu_threads": 4
+ }
+}

@@ -1,0 +1,117 @@
+{
+ "task": "m1",
+ "method": "wf_continual",
+ "seed": 131,
+ "rng_seed": 131,
+ "variant": "falcon",
+ "backbone": {
+  "macs": {
+   "encode": 0,
+   "head": 5136
+  },
+  "info": {
+   "lags": 5,
+   "lam": 0.01
+  }
+ },
+ "timing_scope": "No deployment timing in this record; use results/resources for isolated prefix-inclusive timing.",
+ "config": {
+  "lam": 0.01
+ },
+ "candidate_id": "00e41b2690d2",
+ "checkpoint_sha256": null,
+ "environment": {
+  "python": "3.10.20",
+  "torch": "2.5.1+cu124",
+  "numpy": "2.2.6",
+  "scipy": "1.15.3",
+  "device": "cuda",
+  "cuda": "12.4",
+  "gpu": "NVIDIA GeForce RTX 4080 Laptop GPU",
+  "runner_sha256": "24ac8cea128a0b78f94887fd5e78dd53779e7f0061ba449b537122d328501302",
+  "plan_sha256": "aae4cda7564ef1c0b93f3995562663a13017f15f7cea32bb93bcc9671a9649ab",
+  "helper_sha256": {
+   "assemble_revision": "5971d670671b82293d2ab0f6f5ef0057801d20850a668377d2335c42539d2298",
+   "baseline_robustness": "f4342964fa19494138276c79063acb19bc6f9d85ee359a8eb20a387d7c9501f3",
+   "efficient_closed_form": "ebf0b68c4d6c02998b72a8fc7503d4afb7e0fbf28cd08a346726ddda3b20d1be",
+   "feature_controls": "686441142685c1ba7c0b707e87e24f65eb512a94fa2afd9f59faf97240eed496"
+  },
+  "tf32_matmul": false,
+  "tf32_cudnn": false,
+  "cpu_threads": 4
+ },
+ "wall_seconds": 6.384144152048975,
+ "summary": {
+  "acc": 0.5496660556112017,
+  "acc_held_in": 0.5797444432973862,
+  "acc_held_out": 0.5095615386962891,
+  "plasticity": 0.5204359491666158,
+  "bwt": -0.03031221032142639,
+  "bwt_held_in": -0.03731250762939453,
+  "bwt_held_out": -0.016311615705490112,
+  "zero_shot_held_out": 0.4526511033376058,
+  "adapt_macs": 36706189.0,
+  "memory": 113313.0
+ },
+ "R": [
+  [
+   0.5915088057518005,
+   0.6292858123779297,
+   0.6123461723327637,
+   0.6350870132446289,
+   0.536155104637146,
+   0.42951762676239014,
+   0.39228057861328125
+  ],
+  [
+   0.5842950344085693,
+   0.6124048233032227,
+   0.5928550958633423,
+   0.6187065243721008,
+   0.6178361177444458,
+   0.4492371082305908,
+   0.3891223073005676
+  ],
+  [
+   0.5736455917358398,
+   0.610602855682373,
+   0.5858677625656128,
+   0.6061847805976868,
+   0.6214291453361511,
+   0.4921824336051941,
+   0.39389246702194214
+  ],
+  [
+   0.5634816884994507,
+   0.5953187942504883,
+   0.5699306726455688,
+   0.5902466177940369,
+   0.6082755327224731,
+   0.4691197872161865,
+   0.4512892961502075
+  ]
+ ],
+ "names": [
+  "20120924",
+  "20120926",
+  "20120927",
+  "20120928",
+  "20121004",
+  "20121017",
+  "20121024"
+ ],
+ "held_in": 4,
+ "adapt_macs": [
+  36706189,
+  36876640,
+  36535738
+ ],
+ "memory": [
+  113313,
+  113313,
+  113313
+ ],
+ "start_macs": 9962920174,
+ "source_result": "ieee_access/experiments/results/matched_selection/outer/m1/wf_continual_s131.json",
+ "source_sha256": "81755af19e97275536affd50dec5613d5d8b623af39493c443edf9f24df712e5"
+}

@@ -1,0 +1,140 @@
+{
+ "task": "m2",
+ "seed": 131,
+ "rng_seed": 131,
+ "variant": "full",
+ "selection_sha256": "7d40a483bbad5a7f772b46fe2ab5b531c20028a22f70dd34f49ca531493c28f3",
+ "checkpoint_sha256": "234aa7010aa0294d5111aeeb2d5270cf1f1a305673a932cfbd21dad43a71aff2",
+ "data_manifest_sha256": "ad7e9284e1c835794a1464f6e9659a0b407439bd88e49a673d561eb85183672e",
+ "runner_sha256": "deda7ec085f3b9a7553b03385531b367d01d699c9b5d11745e3ee9ab58d44fea",
+ "implementation_sha256": {
+  "engine.py": "4c87437e6c2b91d030064f466e5713d82b2b571f4906fc3e7317c92eac2c6ae9",
+  "run.py": "2b0910864355e37d1e41551d20f086934a4f972899f6bc4595a13e44fbfbbcac",
+  "model.py": "ab88ac37b410bea1a1113524995a971d36b973293de7d5f89881ea7d7cee3e9b",
+  "data.py": "89297f58c577f6649915dab21ff8e20cdb73f28ce3dfe6ee9cf60c819370ba9c",
+  "baseline_robustness.py": "f4342964fa19494138276c79063acb19bc6f9d85ee359a8eb20a387d7c9501f3",
+  "efficient_closed_form.py": "ebf0b68c4d6c02998b72a8fc7503d4afb7e0fbf28cd08a346726ddda3b20d1be"
+ },
+ "software_versions": {
+  "python": "3.10.20",
+  "numpy": "2.2.6",
+  "scipy": "1.15.3",
+  "torch": "2.5.1+cu124",
+  "cuda_runtime": "12.4",
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 4080 Laptop GPU"
+ },
+ "stage": "reuse",
+ "held_in": [
+  "20201019",
+  "20201020",
+  "20201027",
+  "20201028"
+ ],
+ "held_out": [
+  "20201030",
+  "20201118",
+  "20201119",
+  "20201124"
+ ],
+ "configuration": {
+  "frozen": {},
+  "hdc": {
+   "kind": "hdc",
+   "source": "state",
+   "dimension": 2048,
+   "scale": 1.0,
+   "lam": 1000.0
+  },
+  "closed_linear": {
+   "kind": "linear",
+   "lam": 30.0
+  }
+ },
+ "stream_check": {
+  "frozen": {
+   "max_abs_deviation": 0.0,
+   "tolerance": 1e-06,
+   "within_tolerance": true,
+   "stream_record_sha256": "3b0b64b67de8acbf77559e416b9a6d17b8d8121edb6a1fee1088bd0ec1e5fa26"
+  },
+  "hdc": {
+   "max_abs_deviation": 0.0,
+   "tolerance": 1e-06,
+   "within_tolerance": true,
+   "stream_record_sha256": "ce8e4c0ffea56a79f37ed905591abe0e046e1857c7f7ebed258004694c8b237b"
+  },
+  "closed_linear": {
+   "max_abs_deviation": 0.0,
+   "tolerance": 1e-06,
+   "within_tolerance": true,
+   "stream_record_sha256": "acff7fbe1396effa00e4decfd7aae931d188bce5bc5dcac7b5abd6a4ea92b763"
+  }
+ },
+ "sessions": {
+  "20201118": {
+   "source": "20201030",
+   "scored_bins": 1003
+  },
+  "20201119": {
+   "source": "20201118",
+   "scored_bins": 1267
+  },
+  "20201124": {
+   "source": "20201119",
+   "scored_bins": 2026
+  }
+ },
+ "methods": {
+  "hdc": {
+   "sessions": {
+    "20201118": {
+     "frozen": 0.41823244094848633,
+     "own": 0.31068354845046997,
+     "previous": 0.42993247509002686,
+     "previous_minus_own": 0.11924892663955688,
+     "previous_minus_frozen": 0.011700034141540527
+    },
+    "20201119": {
+     "frozen": 0.3686257600784302,
+     "own": 0.38657236099243164,
+     "previous": 0.3195021152496338,
+     "previous_minus_own": -0.06707024574279785,
+     "previous_minus_frozen": -0.04912364482879639
+    },
+    "20201124": {
+     "frozen": 0.08195561170578003,
+     "own": 0.0984417200088501,
+     "previous": 0.1065639853477478,
+     "previous_minus_own": 0.008122265338897705,
+     "previous_minus_frozen": 0.024608373641967773
+    }
+   }
+  },
+  "closed_linear": {
+   "sessions": {
+    "20201118": {
+     "frozen": 0.41823244094848633,
+     "own": 0.34972095489501953,
+     "previous": 0.4040376543998718,
+     "previous_minus_own": 0.054316699504852295,
+     "previous_minus_frozen": -0.014194786548614502
+    },
+    "20201119": {
+     "frozen": 0.3686257600784302,
+     "own": 0.28753846883773804,
+     "previous": 0.29943788051605225,
+     "previous_minus_own": 0.011899411678314209,
+     "previous_minus_frozen": -0.06918787956237793
+    },
+    "20201124": {
+     "frozen": 0.08195561170578003,
+     "own": 0.03709298372268677,
+     "previous": 0.0913381576538086,
+     "previous_minus_own": 0.054245173931121826,
+     "previous_minus_frozen": 0.009382545948028564
+    }
+   }
+  }
+ }
+}

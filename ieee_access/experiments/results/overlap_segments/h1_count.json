@@ -1,0 +1,333 @@
+{
+ "task": "h1",
+ "split": "held-in-calib",
+ "test_fraction": 0.2,
+ "gap_bins": 256,
+ "sessions": [
+  {
+   "session": "S0",
+   "files": [
+    {
+     "file": "sub-HumanPitt-held-in-minival_ses-19250101T111740.nwb",
+     "sha256": "a95585515b1a12a61603fb3170843351d2fb6551ba6e0456c483570b085e68f3",
+     "calibration_file": "sub-HumanPitt-held-in-calib_ses-19250101T111740.nwb",
+     "calibration_sha256": "f8af652a31228f08b26ff8a7ecfd2a6bd05a345e368da8c98be649229f80adb2",
+     "bins": 1503,
+     "duplicated": 1503
+    },
+    {
+     "file": "sub-HumanPitt-held-in-minival_ses-19250101T112404.nwb",
+     "sha256": "e3177a65ffad2d5472c05737e6ff71ef98879bfb744c55608bda18afb11efe60",
+     "calibration_file": "sub-HumanPitt-held-in-calib_ses-19250101T112404.nwb",
+     "calibration_sha256": "b946c4cf49f00c2ea8f0051481765ed090294e3e1e5a035cc5716ad93aa052b2",
+     "bins": 1714,
+     "duplicated": 1714
+    }
+   ],
+   "bins": 17275,
+   "cut": 13820,
+   "duplicated": 3217,
+   "pretraining": 3217,
+   "gap": 0,
+   "test": 0,
+   "scored_test": 0,
+   "scored_bins": 3070,
+   "share": 0.0,
+   "scored_test_index": []
+  },
+  {
+   "session": "S1",
+   "files": [
+    {
+     "file": "sub-HumanPitt-held-in-minival_ses-19250108T110520.nwb",
+     "sha256": "99fb1997035c4f9b0dd0a97be093042f9b7cf10af55cb2a3dc83eea7e35b4d0e",
+     "calibration_file": "sub-HumanPitt-held-in-calib_ses-19250108T110520.nwb",
+     "calibration_sha256": "8a09f6ead8a44776d2cee62850ff489bd16b1323799c986cad070dad784a2b83",
+     "bins": 1691,
+     "duplicated": 1691
+    },
+    {
+     "file": "sub-HumanPitt-held-in-minival_ses-19250108T111022.nwb",
+     "sha256": "0831e7fb7f262faabc1520237bf8dfeea47dd02211642fac75c5257a24d5bc3f",
+     "calibration_file": "sub-HumanPitt-held-in-calib_ses-19250108T111022.nwb",
+     "calibration_sha256": "9398f27c6164e84a379c4a0b8d40d8acf642659c175b9411d4573147881c0e68",
+     "bins": 1831,
+     "duplicated": 1831
+    },
+    {
+     "file": "sub-HumanPitt-held-in-minival_ses-19250108T111455.nwb",
+     "sha256": "052423d5963899ebfc669d56ada6bc7ab4c060f023616a870c804c1b24f1418e",
+     "calibration_file": "sub-HumanPitt-held-in-calib_ses-19250108T111455.nwb",
+     "calibration_sha256": "3a093dd558a7c5b3dbb38eaa1bb1699742a4b865066a336e65c5fe3abdfdd861",
+     "bins": 1761,
+     "duplicated": 1761
+    }
+   ],
+   "bins": 25524,
+   "cut": 20419,
+   "duplicated": 5283,
+   "pretraining": 4922,
+   "gap": 256,
+   "test": 105,
+   "scored_test": 105,
+   "scored_bins": 4700,
+   "share": 0.022340425531914895,
+   "scored_test_index": [
+    20675,
+    20676,
+    20677,
+    20678,
+    20679,
+    20680,
+    20681,
+    20682,
+    20683,
+    20684,
+    20685,
+    20686,
+    20687,
+    20688,
+    20689,
+    20690,
+    20691,
+    20692,
+    20693,
+    20694,
+    20695,
+    20696,
+    20697,
+    20698,
+    20699,
+    20700,
+    20701,
+    20702,
+    20703,
+    20704,
+    20705,
+    20706,
+    20707,
+    20708,
+    20709,
+    20710,
+    20711,
+    20712,
+    20713,
+    20714,
+    20715,
+    20716,
+    20717,
+    20718,
+    20719,
+    20720,
+    20721,
+    20722,
+    20723,
+    20724,
+    20725,
+    20726,
+    20727,
+    20728,
+    20729,
+    20730,
+    20731,
+    20732,
+    20733,
+    20734,
+    20735,
+    20736,
+    20737,
+    20738,
+    20739,
+    20740,
+    20741,
+    20742,
+    20743,
+    20744,
+    20745,
+    20746,
+    20747,
+    20748,
+    20749,
+    20750,
+    20751,
+    20752,
+    20753,
+    20754,
+    20755,
+    20756,
+    20757,
+    20758,
+    20759,
+    20760,
+    20761,
+    20762,
+    20763,
+    20764,
+    20765,
+    20766,
+    20767,
+    20768,
+    20769,
+    20770,
+    20771,
+    20772,
+    20773,
+    20774,
+    20775,
+    20776,
+    20777,
+    20778,
+    20779
+   ]
+  },
+  {
+   "session": "S2",
+   "files": [
+    {
+     "file": "sub-HumanPitt-held-in-minival_ses-19250113T120811.nwb",
+     "sha256": "8fcaf8bf0030556ccccd1ff8133b45728409b4972ab8fcf0f554b9ad8befc41e",
+     "calibration_file": "sub-HumanPitt-held-in-calib_ses-19250113T120811.nwb",
+     "calibration_sha256": "477410e16b8c1ccfcb3caba9403169ec21ab8bee35c4846376bae781003c5f92",
+     "bins": 1530,
+     "duplicated": 1530
+    },
+    {
+     "file": "sub-HumanPitt-held-in-minival_ses-19250113T121303.nwb",
+     "sha256": "8842d94cda42a92e71fb6d611cb97534263887441458086261110f9c3f363b5a",
+     "calibration_file": "sub-HumanPitt-held-in-calib_ses-19250113T121303.nwb",
+     "calibration_sha256": "29d01954747e028dc8b91f82ece28ef11b95a1a33ab3a57e55eb5f967706419f",
+     "bins": 1536,
+     "duplicated": 1536
+    }
+   ],
+   "bins": 23378,
+   "cut": 18702,
+   "duplicated": 3066,
+   "pretraining": 3066,
+   "gap": 0,
+   "test": 0,
+   "scored_test": 0,
+   "scored_bins": 4327,
+   "share": 0.0,
+   "scored_test_index": []
+  },
+  {
+   "session": "S3",
+   "files": [
+    {
+     "file": "sub-HumanPitt-held-in-minival_ses-19250115T110633.nwb",
+     "sha256": "d4616e5bca7d1b4581bfca0796e7a6b2c0fc1d2f2b0f1b24171d63818922fec7",
+     "calibration_file": "sub-HumanPitt-held-in-calib_ses-19250115T110633.nwb",
+     "calibration_sha256": "ed0760aaa946e42f8ad812d3aef7f5faf66b21b5f2804aa77574c7f7ee853451",
+     "bins": 1547,
+     "duplicated": 1547
+    },
+    {
+     "file": "sub-HumanPitt-held-in-minival_ses-19250115T111328.nwb",
+     "sha256": "dd320a6352e312cdbd89eed3a0a8f0729b49c5c6f24101fd00d3fc334d91671c",
+     "calibration_file": "sub-HumanPitt-held-in-calib_ses-19250115T111328.nwb",
+     "calibration_sha256": "022956ab01c8cb645e19327ba3457f2a065b30dd402bb4541e51c684d6a46e20",
+     "bins": 1530,
+     "duplicated": 1530
+    }
+   ],
+   "bins": 22338,
+   "cut": 17870,
+   "duplicated": 3077,
+   "pretraining": 3077,
+   "gap": 0,
+   "test": 0,
+   "scored_test": 0,
+   "scored_bins": 4094,
+   "share": 0.0,
+   "scored_test_index": []
+  },
+  {
+   "session": "S4",
+   "files": [
+    {
+     "file": "sub-HumanPitt-held-in-minival_ses-19250119T113543.nwb",
+     "sha256": "5c5ce0f17fdacfb89d0361eec46bc00ef8472fb8bd1018a124fe28ae8ab8fb54",
+     "calibration_file": "sub-HumanPitt-held-in-calib_ses-19250119T113543.nwb",
+     "calibration_sha256": "f176ad4e1221843a94b67f87e0676bbcb83b7b1f5e49a58b2ae1d85b30e445d6",
+     "bins": 1583,
+     "duplicated": 1583
+    },
+    {
+     "file": "sub-HumanPitt-held-in-minival_ses-19250119T114045.nwb",
+     "sha256": "da99134321f3fbd0702791cc76deb46e468260fa24568bc297fb7ba7b7c7ee2e",
+     "calibration_file": "sub-HumanPitt-held-in-calib_ses-19250119T114045.nwb",
+     "calibration_sha256": "a9548924522750f6217409a9797b37389d22c9a0fe3ef145b87343192ff7d6ac",
+     "bins": 1657,
+     "duplicated": 1657
+    }
+   ],
+   "bins": 23973,
+   "cut": 19178,
+   "duplicated": 3240,
+   "pretraining": 3240,
+   "gap": 0,
+   "test": 0,
+   "scored_test": 0,
+   "scored_bins": 4425,
+   "share": 0.0,
+   "scored_test_index": []
+  },
+  {
+   "session": "S5",
+   "files": [
+    {
+     "file": "sub-HumanPitt-held-in-minival_ses-19250120T115044.nwb",
+     "sha256": "9b4420f19793bcbe8ed2bb242e1fdc55e223dc20ad6c8c5ed49a4a61fbb11dc4",
+     "calibration_file": "sub-HumanPitt-held-in-calib_ses-19250120T115044.nwb",
+     "calibration_sha256": "34e0f0d229942516aec6148d2deaf0bbeabda3d10b86cd889fedf0563366c084",
+     "bins": 1517,
+     "duplicated": 1517
+    },
+    {
+     "file": "sub-HumanPitt-held-in-minival_ses-19250120T115537.nwb",
+     "sha256": "666047a942c82919bbb6b7bb6dda6c7222091c2051cbe12213b1a493610ae179",
+     "calibration_file": "sub-HumanPitt-held-in-calib_ses-19250120T115537.nwb",
+     "calibration_sha256": "df0ba7830d01e82b716d7a1eaac0b0400ebc84e8cbf0c9e2e047437a31c43e70",
+     "bins": 1520,
+     "duplicated": 1520
+    }
+   ],
+   "bins": 23503,
+   "cut": 18802,
+   "duplicated": 3037,
+   "pretraining": 3037,
+   "gap": 0,
+   "test": 0,
+   "scored_test": 0,
+   "scored_bins": 4322,
+   "share": 0.0,
+   "scored_test_index": []
+  }
+ ],
+ "total": {
+  "duplicated": 20920,
+  "pretraining": 20559,
+  "gap": 256,
+  "test": 105,
+  "scored_test": 105,
+  "scored_bins": 24938,
+  "share": 0.004210441895901837
+ },
+ "stored_overlap": {
+  "source": "mjcs/results/provenance/minival_overlap.json",
+  "sha256": "421a639ca3e7cc7dfbabf08f52a149a81f65ce3a04e10fb757642accac89a497"
+ },
+ "runner_sha256": "08057382165ea5c01cba6ec8fe6e98d4b9c50b34b09d0491de42032f20b08026",
+ "implementation_sha256": {
+  "data.py": "89297f58c577f6649915dab21ff8e20cdb73f28ce3dfe6ee9cf60c819370ba9c",
+  "minival_overlap.py": "e8a23987e23841fbd55f4b37c6db53c2beabb5ba9a9967160efc77a83ec25bc7"
+ },
+ "data_manifest_sha256": "1ace6f9cbb3fe2a1a535e514bc75110b17717cad1e9c280a83de8df4c2634c15",
+ "software_versions": {
+  "python": "3.10.20",
+  "numpy": "2.2.6",
+  "pynwb": "3.1.3",
+  "h5py": "3.16.0"
+ }
+}

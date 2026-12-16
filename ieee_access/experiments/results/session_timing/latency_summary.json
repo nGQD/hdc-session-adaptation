@@ -1,0 +1,398 @@
+[
+  {
+    "device": "cpu",
+    "task": "h1",
+    "method": "hdc",
+    "session": "S6",
+    "threads": 4,
+    "bins": 2000,
+    "warm_bins": 200,
+    "timed_bins": 1800,
+    "median_ms": 1.7355915,
+    "p95_ms": 1.9233193499999999,
+    "max_abs_offline_difference": 1.3232041737865075e-06,
+    "measurement_environment": {
+      "cpu_model": "Intel(R) Core(TM) i9-14900HX",
+      "cpu_affinity": [
+        0,
+        2,
+        4,
+        6
+      ]
+    },
+    "system_load_start": [
+      10.16162109375,
+      10.4501953125,
+      10.0556640625
+    ],
+    "system_load_end": [
+      10.38916015625,
+      10.49267578125,
+      10.07177734375
+    ],
+    "record_sha256": "ca1ed5c1e6718d5d07f3df4153a2d2dcd9294715b1e1546791a028120fe31e01"
+  },
+  {
+    "device": "cpu",
+    "task": "h1",
+    "method": "pretrained",
+    "session": "S6",
+    "threads": 4,
+    "bins": 2000,
+    "warm_bins": 200,
+    "timed_bins": 1800,
+    "median_ms": 1.3441515,
+    "p95_ms": 1.9929107,
+    "max_abs_offline_difference": 1.9848062038363423e-06,
+    "measurement_environment": {
+      "cpu_model": "Intel(R) Core(TM) i9-14900HX",
+      "cpu_affinity": [
+        0,
+        2,
+        4,
+        6
+      ]
+    },
+    "system_load_start": [
+      9.90625,
+      10.4140625,
+      10.0400390625
+    ],
+    "system_load_end": [
+      9.9140625,
+      10.40673828125,
+      10.03955078125
+    ],
+    "record_sha256": "8e3b50b8bb87b05f445a072fa141dce0529db6dc0da759ef6f88cb26f39119af"
+  },
+  {
+    "device": "cpu",
+    "task": "m1",
+    "method": "hdc",
+    "session": "20121004",
+    "threads": 4,
+    "bins": 1465,
+    "warm_bins": 200,
+    "timed_bins": 1265,
+    "median_ms": 1.654807,
+    "p95_ms": 2.2151432,
+    "max_abs_offline_difference": 2.187480731663527e-06,
+    "measurement_environment": {
+      "cpu_model": "Intel(R) Core(TM) i9-14900HX",
+      "cpu_affinity": [
+        0,
+        2,
+        4,
+        6
+      ]
+    },
+    "system_load_start": [
+      9.9765625,
+      10.388671875,
+      10.0439453125
+    ],
+    "system_load_end": [
+      9.9765625,
+      10.388671875,
+      10.0439453125
+    ],
+    "record_sha256": "94ec855674e397180f99de3cc8364f0f411cee8a256ebdc67cdabbb32e83e4cf"
+  },
+  {
+    "device": "cpu",
+    "task": "m1",
+    "method": "pretrained",
+    "session": "20121004",
+    "threads": 4,
+    "bins": 1465,
+    "warm_bins": 200,
+    "timed_bins": 1265,
+    "median_ms": 1.186855,
+    "p95_ms": 1.4775706,
+    "max_abs_offline_difference": 2.695483090064954e-06,
+    "measurement_environment": {
+      "cpu_model": "Intel(R) Core(TM) i9-14900HX",
+      "cpu_affinity": [
+        0,
+        2,
+        4,
+        6
+      ]
+    },
+    "system_load_start": [
+      9.80029296875,
+      10.361328125,
+      10.033203125
+    ],
+    "system_load_end": [
+      9.80029296875,
+      10.361328125,
+      10.033203125
+    ],
+    "record_sha256": "fb4c7e64dcc82faf48e9a8482537e00044bac704d45a4423e86ec9bc29c0873b"
+  },
+  {
+    "device": "cpu",
+    "task": "m2",
+    "method": "hdc",
+    "session": "20201030",
+    "threads": 4,
+    "bins": 2000,
+    "warm_bins": 200,
+    "timed_bins": 1800,
+    "median_ms": 1.6340530000000002,
+    "p95_ms": 2.2792393,
+    "max_abs_offline_difference": 2.139745447493624e-06,
+    "measurement_environment": {
+      "cpu_model": "Intel(R) Core(TM) i9-14900HX",
+      "cpu_affinity": [
+        0,
+        2,
+        4,
+        6
+      ]
+    },
+    "system_load_start": [
+      11.01025390625,
+      10.5986328125,
+      10.11865234375
+    ],
+    "system_load_end": [
+      11.169921875,
+      10.638671875,
+      10.13427734375
+    ],
+    "record_sha256": "5e8a91ff4004d14338fdf21b9610863f7a6c72eb5c8ebf747312935ae96fa4ca"
+  },
+  {
+    "device": "cpu",
+    "task": "m2",
+    "method": "pretrained",
+    "session": "20201030",
+    "threads": 4,
+    "bins": 2000,
+    "warm_bins": 200,
+    "timed_bins": 1800,
+    "median_ms": 1.293754,
+    "p95_ms": 1.9718543499999996,
+    "max_abs_offline_difference": 1.783121092557849e-06,
+    "measurement_environment": {
+      "cpu_model": "Intel(R) Core(TM) i9-14900HX",
+      "cpu_affinity": [
+        0,
+        2,
+        4,
+        6
+      ]
+    },
+    "system_load_start": [
+      10.66259765625,
+      10.52392578125,
+      10.09228515625
+    ],
+    "system_load_end": [
+      10.66259765625,
+      10.52392578125,
+      10.09228515625
+    ],
+    "record_sha256": "230a50cc3cc4f43c6bd8cd8978a7d37434560541881c8e2ee8ddcc3405f8211f"
+  },
+  {
+    "device": "cuda",
+    "task": "h1",
+    "method": "hdc",
+    "session": "S6",
+    "threads": 4,
+    "bins": 2000,
+    "warm_bins": 200,
+    "timed_bins": 1800,
+    "median_ms": 2.1434854999999997,
+    "p95_ms": 2.60266025,
+    "max_abs_offline_difference": 1.6540052456548437e-06,
+    "measurement_environment": {
+      "cpu_model": "Intel(R) Core(TM) i9-14900HX",
+      "cpu_affinity": [
+        0,
+        2,
+        4,
+        6
+      ]
+    },
+    "system_load_start": [
+      10.92626953125,
+      10.767578125,
+      10.13037109375
+    ],
+    "system_load_end": [
+      10.92626953125,
+      10.767578125,
+      10.13037109375
+    ],
+    "record_sha256": "470e7b56c343eb80166070f1fbeb04ea6634bc9af32465a63bd8f5c3cdf6616e"
+  },
+  {
+    "device": "cuda",
+    "task": "h1",
+    "method": "pretrained",
+    "session": "S6",
+    "threads": 4,
+    "bins": 2000,
+    "warm_bins": 200,
+    "timed_bins": 1800,
+    "median_ms": 1.7966915,
+    "p95_ms": 2.44180925,
+    "max_abs_offline_difference": 1.6540052456548437e-06,
+    "measurement_environment": {
+      "cpu_model": "Intel(R) Core(TM) i9-14900HX",
+      "cpu_affinity": [
+        0,
+        2,
+        4,
+        6
+      ]
+    },
+    "system_load_start": [
+      10.23193359375,
+      10.62548828125,
+      10.07763671875
+    ],
+    "system_load_end": [
+      10.23193359375,
+      10.62548828125,
+      10.07763671875
+    ],
+    "record_sha256": "314751c4bf7294a4f122e1cb68fe32ff84060dee8d78ca828c1a7fe3aac71e53"
+  },
+  {
+    "device": "cuda",
+    "task": "m1",
+    "method": "hdc",
+    "session": "20121004",
+    "threads": 4,
+    "bins": 1465,
+    "warm_bins": 200,
+    "timed_bins": 1265,
+    "median_ms": 2.214737,
+    "p95_ms": 3.75258,
+    "max_abs_offline_difference": 2.240000185338431e-06,
+    "measurement_environment": {
+      "cpu_model": "Intel(R) Core(TM) i9-14900HX",
+      "cpu_affinity": [
+        0,
+        2,
+        4,
+        6
+      ]
+    },
+    "system_load_start": [
+      9.65283203125,
+      10.4892578125,
+      10.0517578125
+    ],
+    "system_load_end": [
+      9.35986328125,
+      10.41455078125,
+      10.02978515625
+    ],
+    "record_sha256": "0c68162a5375e663764cccef6ba60677c052c82c6036f9e0b605a9f0755b78b5"
+  },
+  {
+    "device": "cuda",
+    "task": "m1",
+    "method": "pretrained",
+    "session": "20121004",
+    "threads": 4,
+    "bins": 1465,
+    "warm_bins": 200,
+    "timed_bins": 1265,
+    "median_ms": 1.768133,
+    "p95_ms": 2.3523386,
+    "max_abs_offline_difference": 1.9600001905928366e-06,
+    "measurement_environment": {
+      "cpu_model": "Intel(R) Core(TM) i9-14900HX",
+      "cpu_affinity": [
+        0,
+        2,
+        4,
+        6
+      ]
+    },
+    "system_load_start": [
+      9.88427734375,
+      10.54833984375,
+      10.068359375
+    ],
+    "system_load_end": [
+      9.88427734375,
+      10.54833984375,
+      10.068359375
+    ],
+    "record_sha256": "89db5f19746dabc1d7e1d3cc045b88ed225455ed7dbdcdf4e91f2dfdaf907982"
+  },
+  {
+    "device": "cuda",
+    "task": "m2",
+    "method": "hdc",
+    "session": "20201030",
+    "threads": 4,
+    "bins": 2000,
+    "warm_bins": 200,
+    "timed_bins": 1800,
+    "median_ms": 2.062329,
+    "p95_ms": 2.3866909,
+    "max_abs_offline_difference": 1.4408709603230818e-06,
+    "measurement_environment": {
+      "cpu_model": "Intel(R) Core(TM) i9-14900HX",
+      "cpu_affinity": [
+        0,
+        2,
+        4,
+        6
+      ]
+    },
+    "system_load_start": [
+      8.9765625,
+      10.27880859375,
+      9.9912109375
+    ],
+    "system_load_end": [
+      9.21875,
+      10.3076171875,
+      10.00244140625
+    ],
+    "record_sha256": "d56d5ec07e630770029dc1b531eb49f99d6ff7eeb57edba23d7d5a8450e67d16"
+  },
+  {
+    "device": "cuda",
+    "task": "m2",
+    "method": "pretrained",
+    "session": "20201030",
+    "threads": 4,
+    "bins": 2000,
+    "warm_bins": 200,
+    "timed_bins": 1800,
+    "median_ms": 1.6815605,
+    "p95_ms": 2.47923865,
+    "max_abs_offline_difference": 1.5309253740269924e-06,
+    "measurement_environment": {
+      "cpu_model": "Intel(R) Core(TM) i9-14900HX",
+      "cpu_affinity": [
+        0,
+        2,
+        4,
+        6
+      ]
+    },
+    "system_load_start": [
+      9.01025390625,
+      10.32421875,
+      10.00244140625
+    ],
+    "system_load_end": [
+      9.41015625,
+      10.38525390625,
+      10.02392578125
+    ],
+    "record_sha256": "feed11747c41e587ff7c5f4c67b2a5e19007a3420ad18c651ff1d8148707ceb9"
+  }
+]
